@@ -793,3 +793,236 @@ it's a good model
 - 是否有全文：是（post.text）
 
 RT @ericzakariasson: we're looking for small-medium business owners who are currently hiring for any role and want to take part in a hands…
+
+## 2026-11-25 23:53 北京时间 · 回复 · 赞 377
+- 链接：https://x.com/poteto/status/2125618997567885587
+- 是否有全文：是（post.text）
+
+@kr0der 🙏 lots more to improve
+
+## 2026-11-26 01:28 北京时间 · 回复 · 赞 141
+- 链接：https://x.com/poteto/status/2125642825387909580
+- 是否有全文：是（post.text）
+
+@rickyfm legendary
+
+## 2026-11-26 02:04 北京时间 · 回复 · 赞 222
+- 链接：https://x.com/poteto/status/2125651854877225455
+- 是否有全文：是（post.text）
+
+@anthony_barker @xai this has been fixed!
+
+## 2026-11-26 02:07 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2125652543087010302
+- 是否有全文：是（post.text）
+
+RT @TonyChanBuilds: By 2030 every company will have more bots than employees.
+
+## 2026-11-26 02:23 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2125656717728063491
+- 是否有全文：是（post.text）
+
+RT @Lethain: It took a while, but I finally got to 100 PRs deployed to production in a week of ~50% development time, albeit doing a fair n…
+
+## 2026-11-26 02:27 北京时间 · 引用帖 · 赞 2078
+- 链接：https://x.com/poteto/status/2125657724126138682
+- 是否有全文：是（post.text）
+
+this is a great read! it really comes down to periodically resurfacing and thinking about the bottlenecks or limiting step in your coding workflow where human review is still required, and then putting in the work to let the agent (or code) drive it https://t.co/aFuiXLKWGR
+
+## 2026-11-27 09:05 北京时间 · 帖子 · 赞 5506
+- 链接：https://x.com/poteto/status/2126120091318366369
+- 是否有全文：是（post.text）
+
+happy thanksgiving all who celebrate!
+
+may your day be filled with gratitude, turkey, and mashed potetos
+
+## 2026-11-28 01:57 北京时间 · 回复 · 赞 7
+- 链接：https://x.com/poteto/status/2126374995098288438
+- 是否有全文：是（post.text）
+
+@vinvan depends on the skill. if it’s updating something that’s stale it’s fine, otherwise i will make it run an eval first
+
+## 2026-11-28 03:06 北京时间 · 回复 · 赞 159
+- 链接：https://x.com/poteto/status/2126392354332659958
+- 是否有全文：是（post.text）
+
+@messedupfoods me too
+
+## 2026-11-28 08:16 北京时间 · 回复 · 赞 123
+- 链接：https://x.com/poteto/status/2126470231921140097
+- 是否有全文：是（post.text）
+
+@dillon_mulroy congrats!
+
+## 2026-11-29 01:32 北京时间 · 帖子 · 赞 2731
+- 链接：https://x.com/poteto/status/2126730970221236375
+- 是否有全文：是（post.text）
+
+woah earthquake
+
+## 2026-11-29 03:04 北京时间 · 帖子 · 赞 32346
+- 链接：https://x.com/poteto/status/2126754224843473374
+- 是否有全文：是（post.text）
+
+your prompts should feel a little delusional
+
+• make this 100x faster
+• delete half the codebase without breaking anything
+• turn every bug we've ever fixed into a property test
+• find all implicit invariants, formally prove them or find counterexamples
+
+## 2026-11-29 03:51 北京时间 · 回复 · 赞 34
+- 链接：https://x.com/poteto/status/2126766061781717219
+- 是否有全文：是（post.text）
+
+@trashh_dev truege
+
+## 2026-11-30 03:33 北京时间 · 回复 · 赞 69
+- 链接：https://x.com/poteto/status/2127123838144287018
+- 是否有全文：是（post.text）
+
+@threepointone @kitlangton @opencode mogged by greg-fart
+
+## 2026-11-30 07:32 北京时间 · 帖子 · 赞 8523
+- 链接：https://x.com/poteto/status/2127183911050690606
+- 是否有全文：是（post.text）
+
+it’s kind of a cheat code to sprinkle in “empirical(ly)” into your prompts
+
+• be empirical
+• prove empirically
+
+## 2026-11-30 09:25 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2127212504225116259
+- 是否有全文：是（post.text）
+
+RT @kwuchu: Wow, the second one actually worked. https://t.co/zjbE4Ke6c0
+
+## 2026-12-01 02:04 北京时间 · 回复 · 赞 25
+- 链接：https://x.com/poteto/status/2127463815721660475
+- 是否有全文：是（post.text）
+
+@kwuchu hell yeah
+
+## 2026-12-01 02:04 北京时间 · 回复 · 赞 69
+- 链接：https://x.com/poteto/status/2127463876241359093
+- 是否有全文：是（post.text）
+
+@rickyfm congrats!!
+
+## 2026-12-01 02:21 北京时间 · 回复 · 赞 23
+- 链接：https://x.com/poteto/status/2127468049443737635
+- 是否有全文：是（post.text）
+
+@techtalkjp very nice!
+
+## 2026-12-01 02:32 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2127470915625553997
+- 是否有全文：是（post.text）
+
+RT @build: Today, Cursor becomes Grok Build.
+
+We also rewrote it from scratch. It’s 3-10x faster and uses less memory. https://t.co/RhEnATs…
+
+## 2026-12-01 02:56 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2127476986209792017
+- 是否有全文：是（post.text）
+
+RT @mattyp: Today, Cursor becomes Grok @Build
+
+I was a Cursor user long before I joined SpaceXSI, so I know what the name means to those of…
+
+## 2026-12-01 03:04 北京时间 · 回复 · 赞 215
+- 链接：https://x.com/poteto/status/2127478838208950574
+- 是否有全文：是（post.text）
+
+@paulr_co also big shout out to @SirajChokshi for bringing grok build to web, it's so fast and good now
+
+## 2026-12-01 03:48 北京时间 · 回复 · 赞 68
+- 链接：https://x.com/poteto/status/2127489897342906833
+- 是否有全文：是（post.text）
+
+@dom_scholz @paulr_co no plans currently, i show you how you can build your own in my talk
+
+https://t.co/0FUipYz58n
+
+## 2026-12-01 04:03 北京时间 · 回复 · 赞 46
+- 链接：https://x.com/poteto/status/2127493806669090994
+- 是否有全文：是（post.text）
+
+@emilkowalski estack wen? 👀
+
+## 2026-12-01 04:40 北京时间 · 回复 · 赞 50
+- 链接：https://x.com/poteto/status/2127503031344435384
+- 是否有全文：是（post.text）
+
+@robbdiazz @SpaceX welcome!
+
+## 2026-12-01 06:09 北京时间 · 引用帖 · 赞 2982
+- 链接：https://x.com/poteto/status/2127525487660683349
+- 是否有全文：是（post.text）
+
+you can learn a lot about managing agents by reading High Output Management https://t.co/6mqwf827Kq
+
+## 2026-12-01 06:11 北京时间 · 回复 · 赞 271
+- 链接：https://x.com/poteto/status/2127525942105108961
+- 是否有全文：是（post.text）
+
+https://t.co/baxNigM1mV
+
+## 2026-12-01 06:17 北京时间 · 回复 · 赞 223
+- 链接：https://x.com/poteto/status/2127527512507093271
+- 是否有全文：是（post.text）
+
+@ThePrimeagen pen and paper
+
+## 2026-12-01 06:24 北京时间 · 回复 · 赞 197
+- 链接：https://x.com/poteto/status/2127529291139432667
+- 是否有全文：是（post.text）
+
+@thdxr easy, be like @bryan_johnson and don't die
+
+## 2026-12-01 06:57 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/poteto/status/2127537601586598376
+- 是否有全文：是（post.text）
+
+@ken100bands fair, i think i only did that for this post though
+
+## 2026-12-01 07:43 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2127549042041475578
+- 是否有全文：是（post.text）
+
+RT @spacexai: Coding at SpaceX is united as Grok Build. 
+
+The Cursor desktop app - rewritten for 3-10x better performance - is now Grok Bui…
+
+## 2026-12-01 08:38 北京时间 · 回复 · 赞 18
+- 链接：https://x.com/poteto/status/2127562961346875693
+- 是否有全文：是（post.text）
+
+@gao_zibo 🤍
+
+## 2026-12-01 08:41 北京时间 · 回复 · 赞 71
+- 链接：https://x.com/poteto/status/2127563642908676392
+- 是否有全文：是（post.text）
+
+@mscccc yep 
+
+https://t.co/Towr6qKdcs
+
+## 2026-12-01 08:41 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2127563736382910601
+- 是否有全文：是（post.text）
+
+RT @poteto: deleting the product
+it's funny how you can sometimes tell if a team culture is dysfunctional just by looking at how their app…
+
+## 2026-12-01 09:29 北京时间 · 回复 · 赞 108
+- 链接：https://x.com/poteto/status/2127575698886021334
+- 是否有全文：是（post.text）
+
+@hnshah we have much more to improve! really grateful for all the support and patience 🤍 
+
+and definitely heard on keeping it simple yet powerful. the team is a big fan of the idea of building blocks so you can build the bot team of your dreams

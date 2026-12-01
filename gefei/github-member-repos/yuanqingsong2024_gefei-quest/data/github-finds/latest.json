@@ -1,209 +1,214 @@
 {
-  "date": "2026-11-25",
-  "updated": "2026-11-25T09:55:00+08:00",
+  "date": "2026-12-01",
+  "updated": "2026-12-01T09:40:24+08:00",
   "weekday": "weekday",
   "items": [
     {
-      "id": "auriti-labs-geo-optimizer-skill",
+      "id": "jdevalk-specification-website",
       "rank": 1,
-      "name": "GEO Optimizer",
+      "name": "The Website Specification",
       "category": "项目",
-      "summary": "开源的 AI 回答引擎（GEO/AEO）就绪度审计工具，是托管产品 GeoReady（geoready.dev）背后的同一套引擎。一条命令给网站打 0–100 分（衡量技术就绪，不是「会被引用」的承诺），覆盖爬虫放行、结构化数据、内容与发现信号等 9 个评分项，并检查 27 种 AI 爬虫。可作 CLI、Python 库、MCP 或 GitHub Action；也有无需账号的网页版。geo fix 默认只预览补丁（robots.txt、llms.txt、JSON-LD 等），加 --apply 才写入。MIT。仓库最新正式版 v4.28.0（2026-11-24 发布）。",
-      "why": "对 autograph-ai（Vue3+Vite+FastAPI SEO/GEO 内容 SaaS）最有用：近期已推过构建期产物（aeo.js、agentmarkup）、发布后审计（squirrelscan）、智能体实拿内容与 Markdown 双胞胎（OpenGSO），以及用站点自己的 GSC/GA4 催收录（SEOMonster）。缺的是「对已发布 URL 做无密钥的技术就绪度评分，并在 CI 里当门禁」。可执行：1）用 uvx --from geo-optimizer-skill geo audit --url … 或 geoready.dev 网页版扫一篇已发布文章，重点看 JS Rendering（纯 CSR 的 Vue 壳会被打低分）以及 llms.txt/JSON-LD；2）按 README 把 Auriti-Labs/geo-optimizer-skill@v4.28.0 接进 GitHub Action，设 min-score，分数掉下去就失败，报告可出 SARIF；3）需要补文件时先跑 geo fix 看预览，再决定哪些规则收进自己的 Vite 构建，不要直接 --apply 覆盖仓库。官方框架集成目前是 Astro，不要指望现成的 Vue 插件。geo citations 才会去问回答引擎，需要自备密钥且另计费，和免费审计不是一回事；也不要和 OpenGSO 的双胞胎、Limelit 的引用追踪重复建设。",
-      "url": "https://github.com/Auriti-Labs/geo-optimizer-skill",
-      "repo": "Auriti-Labs/geo-optimizer-skill",
-      "stars": 1384,
+      "summary": "一份平台无关的网站规范：从 HTML 基础、无障碍、安全头、SEO、/.well-known/、Agent Readiness、性能、隐私、韧性到国际化，都收成「结果导向」的条目，而不是某个框架的教程。每页标注 Required / Recommended / Optional / Avoid，并引用 WHATWG、WCAG、IETF RFC、schema.org、llmstxt.org、Google Search Central 等一手来源。线上站点现有 10 个分类、187 个主题（Required 36、Recommended 92、Optional 53、Avoid 6，以清单页为准）。同一套内容提供清单、每页 Markdown、/llms.txt 与 /llms-full.txt，以及无需登录的只读 MCP（https://mcp.specification.website/mcp，工具含 search、list_topics、get_topic、get_checklist、get_categories、get_changes，另有 audit_url 提示）。代码 MIT；规范正文在 src/content/ 下为 CC BY 4.0，商用可改编但需署名并标明是否改动。由 Joost de Valk 与贡献者维护，约 928 星，2026-11-30 仍有推送。",
+      "why": "对 autograph-ai（Vue3+Vite+FastAPI SEO/GEO 内容 SaaS）最有用。近期已推过构建期产物（aeo.js、agentmarkup）、发布后单页审计（squirrelscan）、爬虫实抓（seo-geo-audit）和多类 GEO 技能清单；缺的是一份可引用、带状态标签、能给代理查询的「发布合同」，而不是又一把审计器。可执行：1）把只读 MCP 接到编码代理，对一篇已发布文章 URL 跑 audit_url，先看 SEO 与 Agent Readiness，不要用首页或栏目列表。2）把清单里的 Required，以及 SEO / Agent Readiness 中的 Recommended，收进发布门禁；规范标 Avoid 或已过时的项不要当成必过。3）写 llms.txt、结构化数据和空壳风险的产品口径时，引用对应规范页，而不是二手博客。不要把正文不署名地并进商业文档。条目会随标准更新，以站点清单和 get_changes 为准。技术合格不等于会被引用。",
+      "url": "https://github.com/jdevalk/specification.website",
+      "repo": "jdevalk/specification.website",
+      "stars": 928,
       "tags": [
+        "SEO",
         "GEO",
         "AEO",
-        "AI-SEO",
-        "CI",
+        "Agent Readiness",
         "MCP",
         "llms.txt",
         "autograph-ai"
       ],
       "steps": [
-        "先在 https://geoready.dev/ 粘一篇已发布的 autograph 文章 URL，或本地执行 uvx --from geo-optimizer-skill geo audit --url <文章URL>（无需账号和 API 密钥）",
-        "对照 JS Rendering、robots/AI 爬虫、llms.txt 与 JSON-LD 的分项，记下要补的项",
-        "确认预渲染或 SSR 策略后，再按 README 把 GitHub Action 钉到 v4.28.0（或以当时最新 release 为准），为预发/生产 URL 设 min-score；不要一上来跑 geo citations 或开通 GeoReady 付费监控"
+        "在编码代理中接入 https://mcp.specification.website/mcp（无需登录），对一篇已发布文章 URL 使用 audit_url，先看 SEO 与 Agent Readiness",
+        "把 https://specification.website/checklist/ 里的 Required，以及 SEO / Agent Readiness 的 Recommended，收进发布清单",
+        "规范正文是 CC BY 4.0，商用引用需署名并标明改动；不要把标为 Avoid 的项当成必过"
       ],
-      "risk": "分数衡量的是技术就绪，不保证 ChatGPT、Perplexity 或 Google AI Overviews 会引用你。对 Vue 纯 CSR 页面，JS Rendering 检查会暴露空壳问题，不能替代预渲染或 SSR。geo fix --apply 的分数提升是工具自评，写入前必须自己 diff。geo citations 与托管监控（GeoReady 账号，与本开源包分开）会涉及外部 API 或账号，可能产生费用。官方框架集成是 Astro，autograph 应继续走 CLI、Action 或 MCP。文档与 Action 版本还在迭代，以仓库 release 为准。",
+      "risk": "MCP 的 report_feedback 会开公开 GitHub issue，不要提交隐私或密钥。仓库内 MCP README 的页数可能滞后，以线上清单和 SKILL.md 的 187 个主题为准。规范只描述结果、不绑定 Vue/Vite 实现，CSR 空壳仍要自己处理。没有为 Hermes 写单独教程，但 MCP 与 Markdown 可被通用代理使用。",
       "sources": [
         {
           "title": "README.md",
-          "url": "https://github.com/Auriti-Labs/geo-optimizer-skill/blob/main/README.md"
+          "url": "https://github.com/jdevalk/specification.website/blob/main/README.md"
         },
         {
-          "title": "免费网页审计 GeoReady",
-          "url": "https://geoready.dev/"
+          "title": "线上站点与分类",
+          "url": "https://specification.website/"
         },
         {
-          "title": "PyPI: geo-optimizer-skill",
-          "url": "https://pypi.org/project/geo-optimizer-skill/"
+          "title": "清单（CC BY 4.0）",
+          "url": "https://specification.website/checklist/"
         },
         {
-          "title": "Release v4.28.0",
-          "url": "https://github.com/Auriti-Labs/geo-optimizer-skill/releases/tag/v4.28.0"
+          "title": "SKILL.md",
+          "url": "https://github.com/jdevalk/specification.website/blob/main/public/.well-known/agent-skills/specification-website/SKILL.md"
         },
         {
-          "title": "MCP Server 文档",
-          "url": "https://github.com/Auriti-Labs/geo-optimizer-skill/blob/main/docs/mcp-server.md"
+          "title": "MCP server README",
+          "url": "https://github.com/jdevalk/specification.website/blob/main/mcp/README.md"
+        },
+        {
+          "title": "LICENSE（代码 MIT，正文 CC BY 4.0）",
+          "url": "https://github.com/jdevalk/specification.website/blob/main/LICENSE"
         }
       ]
     },
     {
-      "id": "arcreel-arcreel",
+      "id": "manju-laoli-skill",
       "rank": 2,
-      "name": "ArcReel",
+      "name": "漫剧老李（manju-laoli-skill）",
       "category": "项目",
-      "summary": "开源、可自托管的 AI 视频工作台：把小说、成品剧本或商品素材，变成角色一致、过程可控、费用可追踪、还能继续编辑的短视频。工作流覆盖分集规划、脚本确认、角色/场景/道具资产、分镜图生视频或参考生视频、可选 TTS 配音、剪辑时间线，以及渲染成片或导出剪映国内版草稿（CapCut 兼容性尚未验证）。默认走远程模型 API，通常不必本机 GPU。Docker Compose 即可试用，默认 SQLite 适合试跑，生产建议 PostgreSQL。文档建议内存从 2 GB 起步。当前最新正式版 v0.37.0。AGPL-3.0，附加条款见 NOTICE。",
-      "why": "对 soloforge-storyfactory 最有用：近期推荐多为剧本机检、拆解方法、画布对照和 3D 预演，缺的是「跨镜头资产锁定 → 分镜/参考生视频 → 费用账本 → 剪映草稿」这一段出片管线，只能对照架构，不能并入产品。可执行：1）按文档在 deploy 目录复制 .env 后 docker compose up -d，打开 http://localhost:1241，先看只读演示项目（不必先消耗模型额度），对照分集、资产库、脚本确认与剪辑时间线字段；2）把「角色/场景/道具先锁定再批量出镜」「提交前费用预估、结束后在使用记录核对」映射到 StoryFactory 的角色锁和成本面板；3）若只试一条短剧本，再配置 Agent（需 Anthropic Messages 兼容接口）和媒体供应商密钥，导出剪映国内版草稿看字段。不要整仓并进商业产品。",
-      "url": "https://github.com/ArcReel/ArcReel",
-      "repo": "ArcReel/ArcReel",
-      "stars": 6745,
+      "summary": "给 AI 助手执行的 AIGC 短剧 / 漫剧全流程技能包，当前公开为 V8.2.0-SLIM：1 个总控 short-drama-director 加 10 个子技能，覆盖立项五道锁与画风锁、剧本门控、资产先锁后拍（角色/场景/道具台账与五宫格）、文武三轨分镜、七段式投喂提示词，以及 C1~C41 机检和投喂层闸门。含 53 份规则库。本包不持有参考图。官方写明适用 OpenClaw、WorkBuddy、豆包智能体 / 扣子、Dify 及通用 LLM；视频模型线强制在 Seedance 2.5 与 2.0 中二选一。可用 Python 做包级自检（check_package.py）、出稿闸门（gate_check.py）、契约核销和单文件离线看板。SLIM 版删去了海外剧剧本与解说叙事两条赛道。MIT。仓库描述写明是测试版，并二次修改整合了开源内容。约 3494 星，2026-11-26 仍有推送。与 11-23 已推过的 Short-Drama Factory 同一作者，但本包是可机检的技能与质检脚本，不是同一份工厂产品。",
+      "why": "对 soloforge-storyfactory（React+FastAPI AI 漫剧故事工厂）最有用。近期已对照过 Jellyfish 工作台、Wind Comic 的角色 DNA 与节奏门禁、LocalMiniDrama 的画布和场景库；缺的是生成前就能跑的投喂词结构与机检门禁。可执行：1）不要整包并仓。先拿一篇现有分镜或提示词稿，运行 python3 sd-feed-engine/scripts/gate_check.py <稿>.md --model 2.5 --aspect 16:9（按实际模型与画幅改），看 C 系 FAIL 能否变成 StoryFactory 的发布前检查。2）对照七段式字段和 CHR/SCN 资产台账，只抽出最小字段集，不要把规则库全文贴进产品。3）若已在用 OpenClaw，按官方把 11 个目录同级安装，主入口为 short-drama-director。机检过关不等于成片质量，也不等于平台审核通过。",
+      "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill",
+      "repo": "lixiaoxiao9888-create/manju-laoli-skill",
+      "stars": 3494,
       "tags": [
         "短剧",
+        "漫剧",
         "分镜",
-        "角色一致性",
-        "剪映",
-        "费用追踪",
-        "AGPL",
-        "soloforge-storyfactory"
+        "提示词质检",
+        "OpenClaw",
+        "Seedance",
+        "StoryFactory"
       ],
       "steps": [
-        "按官方入门在仓库 deploy 目录复制 .env.example 为 .env，用 Docker Compose 启动后打开 http://localhost:1241，先浏览只读演示项目，对照分集、资产库和剪辑/导出字段，先不要生成视频或配置付费模型"
+        "先不要并仓；用一篇现有分镜稿跑 python3 sd-feed-engine/scripts/gate_check.py <稿>.md --model 2.5 --aspect 16:9（按实际画幅修改），只看 FAIL 项",
+        "对照七段式投喂字段和资产台账，只抄最小数据结构",
+        "包内视频模型线只覆盖 Seedance 2.5/2.0，不要假设对其他视频模型同样有效"
       ],
-      "risk": "AGPL-3.0 另附 NOTICE：修改后仍提供用户界面的版本，必须在关于页、法律声明或页脚保留「Powered by ArcReel」及指向原仓库的可见链接；名称与标识不在授权范围内。不能把本项目作为主要功能并入商业产品、白标或再分发来规避开源义务，商业部署需另洽 support@arc-reel.com。文本、图片、视频和配音调用都可能产生费用，先看费用预估，最终以供应商账单为准。默认 Compose 把 1241 端口暴露在主机所有网卡，远程访问前要配好认证，并经 HTTPS 反代或 VPN。文档写明实例面向相互信任的使用者。剪映导出针对国内版，CapCut 兼容性尚未验证。自托管和模型编排成本高，只适合对照，不适合当「10 分钟接入」。",
+      "risk": "仓库自称测试版，并说明二次修改整合了开源内容。官方平台名单没有 Hermes；视频模型线仅 Seedance 2.5/2.0。README 中的赞助商链接不是使用推荐或分成说明。合规转译不承诺平台过审。MIT，但不要把整包贴进商业产品当卖点。",
       "sources": [
         {
           "title": "README.md",
-          "url": "https://github.com/ArcReel/ArcReel/blob/main/README.md"
+          "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/main/README.md"
         },
         {
-          "title": "入门教程",
-          "url": "https://docs.arc-reel.com/guide/getting-started"
+          "title": "LICENSE（MIT）",
+          "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/main/LICENSE"
         },
         {
-          "title": "NOTICE（AGPL 附加条款）",
-          "url": "https://github.com/ArcReel/ArcReel/blob/main/NOTICE"
-        },
-        {
-          "title": "Release v0.37.0",
-          "url": "https://github.com/ArcReel/ArcReel/releases/tag/v0.37.0"
+          "title": "总控 SKILL.md",
+          "url": "https://github.com/lixiaoxiao9888-create/manju-laoli-skill/blob/main/short-drama-director/SKILL.md"
         }
       ]
     },
     {
-      "id": "edonadei-caliper",
+      "id": "fission-ai-openspec",
       "rank": 3,
-      "name": "Caliper",
+      "name": "OpenSpec",
       "category": "项目",
-      "summary": "给真实 Agent 技能做评测的开源工具：同一套任务在「装了技能」和「去掉技能」（--ablate）两种条件下各跑 k 次，看成功率、技能是否被激活、会不会抢邻居技能的提示，以及 token 与耗时。评测规格是技能旁的 .eval.yaml，不写死引擎；运行时再选 Claude Code、Codex、Pi、Hermes、Antigravity 或 OpenCode。主指标是单次成功率，不是容易夸大的 pass@k。expect 由 LLM 裁判，assert 在本地用 Python 检查产物，activates 检查技能是否被选中。MIT。PyPI 包名为 caliper-eval，当前最新正式版 v0.24.0。",
-      "why": "对 clawkit 与凌霄（Hermes，亦可对照 Pi）最有用：昨天刚推了本机 token 用量看板 Token Monitor，缺的是「这门技能到底有没有用、值不值这些 token」。可执行：1）pipx install caliper-eval，为凌霄里一条关键 SKILL.md 写最小 .eval.yaml（用 assert 检查文件结果，用 activates 检查是否被加载）；2）显式加 --model hermes，先 --k 1 打通，再对同一规格跑 --ablate <技能名>，用 caliper compare 对比；3）同一份规格也可加跑 --model pi，看这门技能在 Hermes 和 Pi 上是否同样值得留。注意评测时 Caliper 会把 Hermes 收成「中性剂」：隔离的 HERMES_HOME 只带认证配置，不带 SOUL.md / MEMORY.md，并加上 --ignore-rules 和 --yolo，分数不能直接当成日常带人设的凌霄表现。",
-      "url": "https://github.com/edonadei/caliper",
-      "repo": "edonadei/caliper",
-      "stars": 239,
+      "summary": "面向 AI 编码助手的轻量规格驱动开发（SDD）工具：先用普通 Markdown 写清一次变更的 proposal、specs、design 和 tasks，再让代理按任务实现并归档到 Git，而不是把需求只留在聊天记录里。默认技能包括 /openspec-explore（先探路、不写代码）和 /openspec-propose；可切换到含校验与归档的扩展流程。官方支持 30 多个工具，名单包括 Hermes Agent（hermes）、OpenCode（opencode）、Pi（pi）、Grok Build（grok），以及 Claude Code、Cursor、Codex 等。CLI 可通过 npm 包 @fission-ai/openspec（需 Node.js 22.20.0 或更高）或官方 Homebrew formula 安装，然后在项目里运行 openspec init。跨仓库的 Stores 规划仍为 beta。默认收集匿名用量（仅命令名与版本，不含参数、路径、内容或个人数据），可在配置或用 OPENSPEC_TELEMETRY=0 / DO_NOT_TRACK=1 关闭。MIT。约 76086 星，2026-12-01 仍有推送。",
+      "why": "对 clawkit、star-river-dev-team 和本地 Hermes「凌霄」最有用。近期已推过运行时编排、花费上限和编辑器里的多代理面板；缺的是把任务卡变成可归档规格，而不是只活在对话里。官方已把 hermes、opencode、pi 列为支持工具，和现有研发编排栈对得上。可执行：1）用 npm 或 brew 安装 CLI（不必走 curl | sh），在 clawkit 或 star-river-dev-team 里运行 openspec init，勾选 hermes、opencode、pi（本机若用 Grok Build 也可加 grok）。2）选一个小改动跑 /openspec-propose，人工审过 proposal 和 tasks 再 apply。3）把 openspec/changes 里的 tasks.md 当作给凌霄的任务卡格式对照。不要一上来就用仍在 beta 的 Stores。规格层不能替代代码审查。",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "repo": "Fission-AI/OpenSpec",
+      "stars": 76086,
       "tags": [
-        "技能评测",
+        "SDD",
         "Hermes",
+        "OpenCode",
         "Pi",
-        "ablate",
-        "token",
-        "clawkit"
+        "Grok Build",
+        "clawkit",
+        "star-river-dev-team"
       ],
       "steps": [
-        "pipx install caliper-eval 后，为凌霄里一条现有 SKILL.md 写最小 .eval.yaml，用 --model hermes --k 1 先跑一遍，再加 --ablate <技能名> 做对照，用 caliper compare 看成功率和 token 是否真有差"
+        "用 npm install -g @fission-ai/openspec@latest（需 Node.js 22.20.0+）或 brew install openspec 安装 CLI，在 clawkit 或 star-river-dev-team 里运行 openspec init，勾选 hermes / opencode / pi（可选 grok）",
+        "选一个小改动运行 /openspec-propose，先审规格再实现",
+        "若不想被统计用量，执行 openspec config set telemetry.enabled false，或设置环境变量 OPENSPEC_TELEMETRY=0"
       ],
-      "risk": "每次尝试都要调用真实 Agent，加上 expect 的 LLM 裁判会明显消耗额度；先 k=1，能用 assert 就不要全靠裁判。默认引擎是 claude-code，测凌霄必须显式 --model hermes，并先用 hermes model 配好有余额的供应商。Hermes 后端不支持规格里的 history（中途接话）。评测会加 --yolo 自动批准工具，规格和 fixtures 不要指向真实密钥、生产数据或不可逆操作。用户自定义 MCP/技能默认会进入环境，若要可移植分数需 --no-user-customizations。美元花费不追踪，只记录 token 与耗时。",
+      "risk": "官方建议搭配高推理模型，效果取决于你实际使用的模型。Stores 仍是 beta。默认开启匿名遥测，需主动关闭。从 1.x 的 /opsx:* 命令迁过来要看升级文档。没有规格也不能替代代码审查。",
       "sources": [
         {
           "title": "README.md",
-          "url": "https://github.com/edonadei/caliper/blob/main/README.md"
+          "url": "https://github.com/Fission-AI/OpenSpec/blob/main/README.md"
         },
         {
-          "title": "backends.md（含 Hermes）",
-          "url": "https://github.com/edonadei/caliper/blob/main/docs/backends.md"
+          "title": "Supported tools",
+          "url": "https://openspec.dev/docs/supported-tools"
         },
         {
-          "title": "PyPI: caliper-eval",
-          "url": "https://pypi.org/project/caliper-eval/"
-        },
-        {
-          "title": "Release v0.24.0",
-          "url": "https://github.com/edonadei/caliper/releases/tag/v0.24.0"
+          "title": "LICENSE（MIT）",
+          "url": "https://github.com/Fission-AI/OpenSpec/blob/main/LICENSE"
         }
       ]
     },
     {
-      "id": "oliexdev-opencook",
+      "id": "morphcook",
       "rank": 4,
-      "name": "openCook",
+      "name": "MorphCook",
       "category": "生活",
-      "summary": "开源 Android 菜谱与一周菜单应用：可完全离线、不用账号、无广告无追踪。菜谱、周计划和购物清单在手机上就能用完；可选的家庭同步走同一 Wi-Fi 下的手机互相同步（邀请码即可）。购物清单会考虑已有库存，并略过盐、油等日常调料。也可用浏览器「分享到 openCook」导入网页菜谱，不必开服务器。拍菜谱书识别不是装完即用：需要在家里另跑可选服务（默认本机 Ollama + qwen2.5vl:7b），AI 只在你自己的机器上运行。营养信息只保留书上印了的，不会编造。界面有英语、德语和法语，未见完整中文。GPL-3.0。可从 F-Droid 或 GitHub Releases 安装。",
-      "why": "对齐饮食/厨房清库存：先把家里常做的菜收进手机，排出一周，出门前带一份会避开已有库存的购物清单。可执行：1）先用手输或浏览器分享导入 2–3 道常做菜，排出一周菜单，去超市前生成清单；2）大份量的菜可排成「剩菜日」，减少重复采购和浪费。拍书识别留到家里有电脑并能跑 Ollama 再说，不是第一步。本工具只帮整理菜谱和采购，不做营养诊断或减肥建议。",
-      "url": "https://github.com/oliexdev/openCook",
-      "repo": "oliexdev/openCook",
-      "stars": 71,
+      "summary": "离线优先的食谱与用餐应用（Flutter）。核心不是按饮食把菜过滤掉，而是同一道菜提供完整撰写的变体（例如素食版、无麸质版），再按你的档案显示对应版本。支持周菜单拖放、把菜单生成购物清单（同类食材合并数量并按过道排序）、带计时的烹饪模式和份量缩放，也可导入网页或可选中文本的 PDF。无账号、无广告、无运行时 AI；默认不联网，只有在你主动导入或打开（默认关闭的）维基共享资源图片搜索时才会访问网络。菜谱语料和界面目前是英／德双语，没有完整中文。应用代码与菜谱语料为 MIT。请走 F-Droid 安装，包名 de.themorpheus.morphcook，建议版 1.7.0（2026-09-11 收录）。F-Droid 源码仓是 TheMorpheus407/morphcook-refined，约 23 星，2026-10-23 仍有推送。",
+      "why": "对饮食 / 厨房清库存场景有用，而且不必自托管。可执行：1）晚饭前先填饮食、过敏和可用时间，只看对应变体，再把两道菜拖进本周菜单。2）由菜单生成购物清单，出门前按过道勾选，避免同一种蒜写两行。应用不做营养诊疗，也不是过敏或医疗建议；网站导入的饮食／过敏声明未经核实，卡路里目标只是你自己填的数字。",
+      "url": "https://github.com/TheMorpheus407/morphcook-refined",
+      "repo": "TheMorpheus407/morphcook-refined",
+      "stars": 23,
       "tags": [
         "饮食",
         "菜谱",
-        "一周菜单",
         "购物清单",
-        "清库存",
-        "Android"
+        "周菜单",
+        "F-Droid",
+        "离线"
       ],
       "steps": [
-        "从 F-Droid（com.food.opencook）或 GitHub Releases 安装稳定版（不要先装 dev-build），用手输或浏览器「分享到 openCook」导入 2–3 道常做菜，排出本周菜单并生成购物清单；先不要自建 Ollama 或把可选服务暴露到公网"
+        "用 F-Droid 安装 1.7.0（包名 de.themorpheus.morphcook），先离线填档案、收藏一个变体，并生成一张购物清单；需要导入时再临时开网络"
       ],
-      "risk": "仅 Android。拍书识别要自建家用服务，默认几乎无鉴权，文档写明不要暴露到公网。界面无完整中文，中文菜谱的识别和展示可能较差。开发版可能有缺陷且不会自动更新。可选服务器是进阶能力，不是「10 分钟必做」。不做营养诊疗或减肥建议。",
+      "risk": "没有完整中文，内置菜以英德语料为主，国内食材和中文菜名可能对不上。仓库星数少，以 F-Droid 可复现包为准，不要随便下载不明 APK。卡路里或饮食变体不是减肥或医疗方案。README 提到也可在 iOS 上用 Flutter 自行构建，但不保证有应用商店安装包。",
       "sources": [
         {
           "title": "README.md",
-          "url": "https://github.com/oliexdev/openCook/blob/main/README.md"
+          "url": "https://github.com/TheMorpheus407/morphcook-refined/blob/main/README.md"
         },
         {
-          "title": "F-Droid: openCook",
-          "url": "https://f-droid.org/packages/com.food.opencook/"
+          "title": "F-Droid 包页（de.themorpheus.morphcook）",
+          "url": "https://f-droid.org/packages/de.themorpheus.morphcook/"
         },
         {
-          "title": "GitHub Releases",
-          "url": "https://github.com/oliexdev/openCook/releases"
+          "title": "LICENSE（MIT）",
+          "url": "https://github.com/TheMorpheus407/morphcook-refined/blob/main/LICENSE"
+        },
+        {
+          "title": "PRIVACY.md",
+          "url": "https://github.com/TheMorpheus407/morphcook-refined/blob/main/PRIVACY.md"
         }
       ]
     },
     {
-      "id": "donetick-donetick",
+      "id": "remindermate2",
       "rank": 5,
-      "name": "Donetick",
+      "name": "Reminder Mate 2.0",
       "category": "生活",
-      "summary": "面向家庭和室友的开源家务/任务应用：可协同建组、按自然语言添加重复家务（文档例句为英文，例如 “Take the trash out every Monday and Tuesday at 6:15 pm”），并按轮值、完成最少或随机等方式指定下一次负责人。支持到期前后提醒、子任务、积分与完成记录。官网建议先用官方移动应用，也提供 Web；Android 可在 GitHub Releases 取 APK，iOS 仍是 TestFlight 预览。自托管（Docker）和 Home Assistant 是进阶选项，不是上手第一步。当前发布 v0.1.89。AGPL-3.0。",
-      "why": "对齐家务/家庭琐事：把「谁该倒垃圾、该换滤芯了」写成可见的轮值，而不是靠口头提醒。可执行：1）用官方应用或 Web 建一个家庭组，录入 3 件重复家务（倒垃圾、换滤芯、清洁水槽等），选轮值或「完成最少者优先」；2）打开到期提醒，用完成记录看这一周谁做了什么，让付出可见。先不要为了积分墙或看板去付费，也不要一上来自建 Docker。",
-      "url": "https://github.com/donetick/donetick",
-      "repo": "donetick/donetick",
-      "stars": 2779,
+      "summary": "离线、无广告、无内购的 Android 提醒应用，使用 Jetpack Compose 与 Material 3。可创建一次性提醒，或按每天、每周、每月和自定义周期重复；通知栏里可贪睡或直接标完成。数据存在本地 Room，调度使用 AlarmManager。README 写明界面支持包括中文在内的多种语言。应用本身完全离线、不采集数据；设置里可做本地备份，同时也对接系统自动备份——若开启了 Android 备份，数据可能进入 Google 备份，只需本地备份即可关掉这一风险。GPL-3.0。请走 F-Droid，包名 com.qspapps.remindermate，建议版 2.0.27（2026-11-17 收录，可复现构建），需要 Android 10 或更新。仓库约 3 星，2026-11-10 仍有推送。Play 商店也有页面，建议优先用 F-Droid 以核对源码。",
+      "why": "对家务和家庭琐事提醒有用，尤其是账单与固定家务，不必自托管。可执行：1）把「倒垃圾 / 洗衣 / 浇花」设成每天或每周提醒，通知弹出后直接在通知栏标完成。2）把房租、水电或订阅到期设成每月或自定义周期，避免试用过后忘记取消。如果用来记用药间隔，它只是闹钟，不做诊断，也不给用药建议。",
+      "url": "https://github.com/qspapps-com/ReminderMate2",
+      "repo": "qspapps-com/ReminderMate2",
+      "stars": 3,
       "tags": [
         "家务",
-        "轮值",
-        "家庭任务",
-        "提醒",
-        "AGPL"
+        "账单提醒",
+        "离线",
+        "F-Droid",
+        "中文"
       ],
       "steps": [
-        "打开 https://donetick.com ，按官网「先用官方移动应用或 Web」开始，建一个家庭组并录入 3 件重复家务、设定轮值和提醒；不要先部署 Docker 或接入 Home Assistant"
+        "用 F-Droid 安装 2.0.27（包名 com.qspapps.remindermate），先各建一条「倒垃圾（每周）」和「房租或订阅（每月）」提醒，确认通知能弹出后再加别的"
       ],
-      "risk": "走官方应用或 Web 通常需要账号，数据在对方服务器。文档和官网以英文为主，自然语言抽取对中文指令可能不好。iOS 仍是 TestFlight 预览；离线能力目前很有限。自托管和 Home Assistant 属于进阶，今天不要当成必做。AGPL-3.0：可以自用和跟做教程，不能闭源改头换面出售。官方应用可能有 Plus 等增值项，先用免费的清单和提醒即可。",
+      "risk": "仓库星数很少，以 F-Droid 可复现包为准。这是单机提醒，不是共享家务看板或完整家庭日历。若开启系统自动备份，数据可能离开本机；可只用设置里的本地备份。通知权限和精确闹钟需要在系统里放行，否则可能不准时。用药相关用法仅作提醒，不做诊断、不给用药建议。",
       "sources": [
         {
           "title": "README.md",
-          "url": "https://github.com/donetick/donetick/blob/develop/README.md"
+          "url": "https://github.com/qspapps-com/ReminderMate2/blob/main/README.md"
         },
         {
-          "title": "官网",
-          "url": "https://donetick.com"
+          "title": "F-Droid 包页（com.qspapps.remindermate）",
+          "url": "https://f-droid.org/packages/com.qspapps.remindermate/"
         },
         {
-          "title": "Release v0.1.89",
-          "url": "https://github.com/donetick/donetick/releases/tag/v0.1.89"
+          "title": "LICENSE（GPL-3.0）",
+          "url": "https://github.com/qspapps-com/ReminderMate2/blob/main/LICENSE"
         }
       ]
     }

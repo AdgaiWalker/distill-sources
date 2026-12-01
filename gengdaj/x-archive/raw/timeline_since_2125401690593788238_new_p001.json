@@ -1,0 +1,4085 @@
+{
+  "data": [
+    {
+      "author_id": "1897545708770840576",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+            "id": "1557696848252391426",
+            "name": "Financial Services Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1420050770829799426",
+            "name": "Alibaba Group"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "description": "WeChat is a Chinese multi-purpose instant messaging, social media and mobile payment app developed by Tencent.",
+            "id": "1502373339775397892",
+            "name": "WeChat"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1631722483521921029",
+            "name": "Stripe"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1486271512655003652",
+            "name": "Web3"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10041046235",
+            "name": "Stripe"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Enterprise software",
+            "id": "848959158082617344",
+            "name": "Enterprise software"
+          }
+        }
+      ],
+      "conversation_id": "2127584334274232677",
+      "created_at": "2026-12-01T02:03:28.000Z",
+      "display_text_range": [
+        0,
+        166
+      ],
+      "edit_controls": {
+        "editable_until": "2026-12-01T02:37:05.000Z",
+        "edits_remaining": 4,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2127577695194333503",
+        "2127584334274232677"
+      ],
+      "id": "2127584334274232677",
+      "lang": "zh",
+      "note_tweet": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "github.com/mcncarl/yichen…",
+              "end": 277,
+              "expanded_url": "https://github.com/mcncarl/yichen-skills/tree/main/yichen-wechat-local-vault",
+              "start": 254,
+              "url": "https://t.co/UAwFmjhw3G"
+            }
+          ]
+        },
+        "text": "Gemini 4 Carbon真正让我感受到了「神」的力量，这几天我都兴奋得没睡好觉。如果你想要get同款兴奋，可以按以下两步操作👇\n\n1、让Agent来掌管自己的钱包，构建AI财务系统\n打通所有银行卡、Wechat、Alipay、Paypal、Stripe、Web3钱包...让Agent尽可能能实时掌控自己所有财产的流动和数额。\n\n比如：Paypal和Stripe有底层接口，香港汇丰按月导出电子结单、大陆银行按月（第一次按年）导出账单、Wechat直接用我的Skill读取交易记录，结合现有金额计算。\nhttps://t.co/UAwFmjhw3G\n\n2、把这段提示词扔给Gemini 4 Carbon High\n（这段提示词生效的前提是你有大量储存的记忆文档和Agent聊天记录）\n\n/swarm 结合我的收支证据、过往经历与长期目标，先区分「账面数字与真实可用流动性」「真实压本金与过手流水」「深度心流消耗与碎片间隙利用」，帮我实证复盘过往操作的「做对、做错、修正、优化、迭代」；一针见血指出我现在最大的行为盲区，挖出我手里「地基已成但尚未意识到的隐性金矿」，并从第一性原理和 AI Native 视角设计结构化资金池，倒推一张「之前 vs 之后」改造表、当下单点击穿的第一步动作以及「本轮不做清单」。"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 163,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "reply_settings": "everyone",
+      "text": "Gemini 4 Carbon真正让我感受到了「神」的力量，这几天我都兴奋得没睡好觉。如果你想要get同款兴奋，可以按以下两步操作👇\n\n1、让Agent来掌管自己的钱包，构建AI财务系统\n打通所有银行卡、Wechat、Alipay、Paypal、Stripe、Web3钱包...让Agent尽可能能实时掌控自己所有财产的流动和数额。",
+      "url": "https://x.com/gengdaJ/status/2127584334274232677"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2127156547675636001",
+      "created_at": "2026-11-30T10:30:10.000Z",
+      "display_text_range": [
+        14,
+        44
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-30T11:30:10.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2127349463350219078"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "10667972",
+            "start": 0,
+            "username": "RhysSullivan"
+          }
+        ]
+      },
+      "id": "2127349463350219078",
+      "in_reply_to_user_id": "10667972",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 214,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2127156547675636001",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@RhysSullivan Working on it for personal use",
+      "url": "https://x.com/gengdaJ/status/2127349463350219078"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2127299054891917647",
+      "created_at": "2026-11-30T07:09:52.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-30T08:09:52.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2127299054891917647"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "10667972",
+            "start": 3,
+            "username": "RhysSullivan"
+          }
+        ]
+      },
+      "id": "2127299054891917647",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 115,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 48
+      },
+      "referenced_tweets": [
+        {
+          "id": "2127156547675636001",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @RhysSullivan: The biggest missing products in the agent space:\n\n- some form of shared memory system\n- some shared interface for chattin…",
+      "url": "https://x.com/gengdaJ/status/2127299054891917647"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2108363527971041650",
+      "created_at": "2026-11-30T04:02:22.000Z",
+      "display_text_range": [
+        16,
+        56
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-30T05:02:22.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2127251866958680510"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1574057550664040451",
+            "start": 0,
+            "username": "xingsuixindong"
+          }
+        ]
+      },
+      "id": "2127251866958680510",
+      "in_reply_to_user_id": "1574057550664040451",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 31,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2127249840782602390",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@xingsuixindong 买 redopocket esim+beesim 转换卡，beesim 支持邮寄",
+      "url": "https://x.com/gengdaJ/status/2127251866958680510"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126881338699710639",
+      "created_at": "2026-11-29T12:21:12.000Z",
+      "display_text_range": [
+        24,
+        37
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-29T13:21:12.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2127015015983329676"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1449236606783684609",
+            "start": 0,
+            "username": "dapeng667"
+          },
+          {
+            "end": 23,
+            "id": "1339460127691218945",
+            "start": 11,
+            "username": "Scenario_gg"
+          }
+        ]
+      },
+      "id": "2127015015983329676",
+      "in_reply_to_user_id": "1449236606783684609",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1306,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126881338699710639",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@dapeng667 @Scenario_gg 敢洗我稿，高低让你脱两层皮",
+      "url": "https://x.com/gengdaJ/status/2127015015983329676"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2097960663616471410",
+      "created_at": "2026-11-29T08:04:52.000Z",
+      "display_text_range": [
+        17,
+        25
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-29T09:04:52.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126950506874773631"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1820298524569092096",
+            "start": 0,
+            "username": "DecemberTo80380"
+          }
+        ]
+      },
+      "id": "2126950506874773631",
+      "in_reply_to_user_id": "1820298524569092096",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126944764696355293",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@DecemberTo80380 最新版应该修复了",
+      "url": "https://x.com/gengdaJ/status/2126950506874773631"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126497578867102104",
+      "created_at": "2026-11-28T15:19:42.000Z",
+      "display_text_range": [
+        13,
+        36
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-28T16:19:42.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126697550787035434"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1339460127691218945",
+            "start": 0,
+            "username": "Scenario_gg"
+          }
+        ]
+      },
+      "id": "2126697550787035434",
+      "in_reply_to_user_id": "1339460127691218945",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 207,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126691412146102401",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Scenario_gg 太酷了！准备用Scenario做点更牛逼的东西",
+      "url": "https://x.com/gengdaJ/status/2126697550787035434"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126497578867102104",
+      "created_at": "2026-11-28T04:03:02.000Z",
+      "display_text_range": [
+        29,
+        36
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-28T05:03:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126527261918851164"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1792608085409939456",
+            "start": 0,
+            "username": "Astronaut_1216"
+          },
+          {
+            "end": 28,
+            "id": "1339460127691218945",
+            "start": 16,
+            "username": "Scenario_gg"
+          }
+        ]
+      },
+      "id": "2126527261918851164",
+      "in_reply_to_user_id": "1792608085409939456",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 285,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126523712891744276",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Astronaut_1216 @Scenario_gg 你干啥了杭哥🤔",
+      "url": "https://x.com/gengdaJ/status/2126527261918851164"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126497578867102104",
+      "created_at": "2026-11-28T03:53:53.000Z",
+      "display_text_range": [
+        30,
+        40
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-28T04:53:53.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126524957832499653"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1529821061411246081",
+            "start": 0,
+            "username": "indiehackercase"
+          },
+          {
+            "end": 29,
+            "id": "1339460127691218945",
+            "start": 17,
+            "username": "Scenario_gg"
+          }
+        ]
+      },
+      "id": "2126524957832499653",
+      "in_reply_to_user_id": "1529821061411246081",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 302,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126503978573926748",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@indiehackercase @Scenario_gg 可以直接去腾讯变现了",
+      "url": "https://x.com/gengdaJ/status/2126524957832499653"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1471629300579241986",
+            "name": "Blender"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "id": "1070028159964262400",
+            "name": "Video games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "description": "Roblox",
+            "id": "1088118927580774400",
+            "name": "Roblox"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1070028159964262400",
+            "name": "Video games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Roblox",
+            "id": "1088118927580774400",
+            "name": "Roblox"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1273386679273807873",
+            "name": "3D animation"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1471629300579241986",
+            "name": "Blender"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1491898017464549376",
+            "name": "Multiplayer games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A product taxonomy for labeling categories of products. ",
+            "id": "173",
+            "name": "Product Taxonomy"
+          },
+          "entity": {
+            "id": "1462809848437870592",
+            "name": "3D Modeling Software"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10040692468",
+            "name": "GitHub"
+          }
+        }
+      ],
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-28T02:05:42.000Z",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-28T03:05:42.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126497730851999988"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/gengdaJ/status…",
+            "end": 23,
+            "expanded_url": "https://x.com/gengdaJ/status/2126497578867102104",
+            "start": 0,
+            "url": "https://t.co/BJvQNZD0Sz"
+          }
+        ]
+      },
+      "id": "2126497730851999988",
+      "in_reply_to_user_id": "1897545708770840576",
+      "lang": "zxx",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 868,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126497578867102104",
+          "type": "quoted"
+        },
+        {
+          "id": "2126272110343471586",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "https://t.co/BJvQNZD0Sz",
+      "url": "https://x.com/gengdaJ/status/2126497730851999988"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "card_uri": "https://t.co/0sdNMxS46W",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        }
+      ],
+      "conversation_id": "2126497578867102104",
+      "created_at": "2026-11-28T02:05:06.000Z",
+      "display_text_range": [
+        0,
+        87
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-28T03:05:06.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126497581186564316"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1339460127691218945",
+            "start": 0,
+            "username": "Scenario_gg"
+          }
+        ],
+        "urls": [
+          {
+            "description": "The leading AI models in one place for creative production and game assets. Build image, video, 3D and audio pipelines with workflows and agents.",
+            "display_url": "scenario.com/?utm_source=x&…",
+            "end": 87,
+            "expanded_url": "https://www.scenario.com/?utm_source=x&utm_medium=creator&utm_campaign=2026-11-26-creator-trial&utm_content=gengdaj",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2127145593881710592/qoIyWevt?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2127145593881710592/qoIyWevt?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 64,
+            "status": 200,
+            "title": "Scenario | AI for Creative Production",
+            "unwound_url": "https://www.scenario.com/?utm_source=x&utm_medium=creator&utm_campaign=2026-11-26-creator-trial&utm_content=gengdaj",
+            "url": "https://t.co/0sdNMxS46W"
+          }
+        ]
+      },
+      "id": "2126497581186564316",
+      "in_reply_to_user_id": "1897545708770840576",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 1698,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126497578867102104",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Scenario_gg 是一个制作、管理并且能规模化产出各种视觉化内容的平台（3D内容、视频内容） 的平台。\n\n传送门在此：\nhttps://t.co/0sdNMxS46W",
+      "url": "https://x.com/gengdaJ/status/2126497581186564316"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2126495733977436160"
+        ]
+      },
+      "author_id": "1897545708770840576",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1471629300579241986",
+            "name": "Blender"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "id": "1070028159964262400",
+            "name": "Video games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "description": "Roblox",
+            "id": "1088118927580774400",
+            "name": "Roblox"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Computer programming",
+            "id": "848921413196984320",
+            "name": "Computer programming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1070028159964262400",
+            "name": "Video games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Roblox",
+            "id": "1088118927580774400",
+            "name": "Roblox"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1273386679273807873",
+            "name": "3D animation"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1471629300579241986",
+            "name": "Blender"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1491898017464549376",
+            "name": "Multiplayer games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A product taxonomy for labeling categories of products. ",
+            "id": "173",
+            "name": "Product Taxonomy"
+          },
+          "entity": {
+            "id": "1462809848437870592",
+            "name": "3D Modeling Software"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10040692468",
+            "name": "GitHub"
+          }
+        }
+      ],
+      "conversation_id": "2126497578867102104",
+      "created_at": "2026-11-28T02:05:05.000Z",
+      "display_text_range": [
+        0,
+        202
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-28T03:05:05.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126497578867102104"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 30,
+            "id": "1339460127691218945",
+            "start": 18,
+            "username": "Scenario_gg"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plu...",
+            "display_url": "github.com/scenario-labs/…",
+            "end": 129,
+            "expanded_url": "https://github.com/scenario-labs/skills",
+            "images": [
+              {
+                "height": 600,
+                "url": "https://pbs.twimg.com/news_img/2126013192585326592/0of9T9IY?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2126013192585326592/0of9T9IY?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 106,
+            "status": 200,
+            "title": "GitHub - scenario-labs/skills: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+            "unwound_url": "https://github.com/scenario-labs/skills",
+            "url": "https://t.co/oQxmf8w4fX"
+          },
+          {
+            "display_url": "pic.x.com/Q6LbAbvJjD",
+            "end": 226,
+            "expanded_url": "https://x.com/gengdaJ/status/2126497578867102104/video/1",
+            "media_key": "13_2126495733977436160",
+            "start": 203,
+            "url": "https://t.co/Q6LbAbvJjD"
+          }
+        ]
+      },
+      "id": "2126497578867102104",
+      "lang": "zh",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 30,
+              "id": "1339460127691218945",
+              "start": 18,
+              "username": "Scenario_gg"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "github.com/scenario-labs/…",
+              "end": 129,
+              "expanded_url": "http://github.com/scenario-labs/skills",
+              "start": 106,
+              "url": "https://t.co/tq9XHgfcV4"
+            }
+          ]
+        },
+        "text": "零基础做3D游戏变现可能变成了现实。@Scenario_gg直接把一整家游戏工作室打包成 170+ 个开源 Skill，塞进了 Claude Code / Codex 里🤯\n\nGitHub已经超过4K Star：https://t.co/tq9XHgfcV4，图片、视频、音频、2D/3D素材、CG动画全覆盖。\n\nBlender、Maya、ZBrush、Unity、Godot、Unreal、Roblox Studio这些专业3D软件，也不用学，用Skill按需调用即可。\n\n写代码交给Agent，剩下的美术、建模、音效到宣发，这 9 个部门全帮你接管了：\n\n📁 开源游戏工作室\n┃\n┣ 📁 概念原画\n┃ ┣ 📁 没思路直接出 4 套风格方向和参考图\n┃ ┗ 📁 铅笔草图转成品原画、动作图和特效\n┃\n┣ 📁 3D 建模\n┃ ┣ 📁 一张图直接生成 3D 模型\n┃ ┗ 📁 自动绑骨骼、直接套用动作\n┃\n┣ 📁 场景搭建\n┃ ┣ 📁 真实质感材质和天空背景\n┃ ┗ 📁 直接搭出能走进去逛的 3D 场景\n┃\n┣ 📁 画风总监\n┃ ┣ 📁 每个镜头都锁死同一个角色不长歪\n┃ ┗ 📁 上线前自动把关画风，跑偏就返工\n┃\n┣ 📁 音频设计\n┃ ┣ 📁 游戏背景配乐和原声\n┃ ┗ 📁 武器打击感和环境拟音全包\n┃\n┣ 📁 预告剪辑\n┃ ┣ 📁 电影感宣传片自动精剪\n┃ ┗ 📁 按不同平台自动配好字幕\n┃\n┣ 📁 商店与买量\n┃ ┣ 📁 各平台全尺寸商店封面图\n┃ ┗ 📁 一张图批量出投放广告和试玩素材\n┃\n┣ 📁 流程自动化\n┃ ┣ 📁 直接导入现成节点工作流\n┃ ┗ 📁 批量自动出图出素材\n┃\n┗ 📁 预算制片\n  ┣ 📁 跑之前先比对各家模型价格\n  ┗ 📁 提前设好花费上限，不怕烧超预算\n\nClaude Code+Scenario Skill，不管是FPS游戏还是TPS游戏，都可以直接手搓了，甚至还能帮游戏做宣传视频、设预算、投广告。。。直接打通整个游戏商业闭环！"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 445,
+        "impression_count": 21049,
+        "like_count": 315,
+        "quote_count": 20,
+        "reply_count": 56,
+        "retweet_count": 45
+      },
+      "reply_settings": "everyone",
+      "text": "零基础做3D游戏变现可能变成了现实。@Scenario_gg直接把一整家游戏工作室打包成 170+ 个开源 Skill，塞进了 Claude Code / Codex 里🤯\n\nGitHub已经超过4K Star：https://t.co/oQxmf8w4fX，图片、视频、音频、2D/3D素材、CG动画全覆盖。\n\nBlender、Maya、ZBrush、Unity、Godot、Unreal、Roblox https://t.co/Q6LbAbvJjD",
+      "url": "https://x.com/gengdaJ/status/2126497578867102104"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T14:38:44.000Z",
+      "display_text_range": [
+        10,
+        22
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T15:38:44.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126324852458168713"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1867458564018876416",
+            "start": 0,
+            "username": "Goalin32"
+          }
+        ]
+      },
+      "id": "2126324852458168713",
+      "in_reply_to_user_id": "1867458564018876416",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 541,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126322529392603163",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Goalin32 不影响我要传递的核心观点",
+      "url": "https://x.com/gengdaJ/status/2126324852458168713"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T12:53:03.000Z",
+      "display_text_range": [
+        10,
+        28
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T13:53:03.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126298256468820318"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1760502863854460928",
+            "start": 0,
+            "username": "GeekCatX"
+          }
+        ]
+      },
+      "id": "2126298256468820318",
+      "in_reply_to_user_id": "1760502863854460928",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 702,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126287957506281942",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@GeekCatX 卧槽？看错头像了，我以为谷歌那哥们呢",
+      "url": "https://x.com/gengdaJ/status/2126298256468820318"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T12:27:09.000Z",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T13:27:09.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126291737044017251"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/gengdaj/status…",
+            "end": 23,
+            "expanded_url": "https://x.com/gengdaj/status/2125394036269969813?a=hc07IE7BUK0tlv8OFuc&s=46",
+            "start": 0,
+            "url": "https://t.co/fUZq72lx3l"
+          }
+        ]
+      },
+      "id": "2126291737044017251",
+      "in_reply_to_user_id": "1897545708770840576",
+      "lang": "zxx",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1878,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125394036269969813",
+          "type": "quoted"
+        },
+        {
+          "id": "2126272110343471586",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "https://t.co/fUZq72lx3l",
+      "url": "https://x.com/gengdaJ/status/2126291737044017251"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1471629300579241986",
+            "name": "Blender"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+            "id": "856568905648578560",
+            "name": "Grand Theft Auto"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+            "id": "856568905648578560",
+            "name": "Grand Theft Auto"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1070028159964262400",
+            "name": "Video games"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1273386679273807873",
+            "name": "3D animation"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1471629300579241986",
+            "name": "Blender"
+          }
+        }
+      ],
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T12:26:55.000Z",
+      "display_text_range": [
+        0,
+        23
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T13:26:55.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126291680341160209"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/gengdaj/status…",
+            "end": 23,
+            "expanded_url": "https://x.com/gengdaj/status/2125463299278196973?a=4Qjjdk0CiDd4mKJDTc4&s=46",
+            "start": 0,
+            "url": "https://t.co/heqcGDaBGp"
+          },
+          {
+            "display_url": "x.com/gengdaj/status…",
+            "end": 47,
+            "expanded_url": "https://twitter.com/gengdaj/status/2125463299278196973",
+            "start": 24,
+            "url": "https://t.co/Gx9eBe94tp"
+          }
+        ]
+      },
+      "id": "2126291680341160209",
+      "in_reply_to_user_id": "1897545708770840576",
+      "lang": "zxx",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1818,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125463299278196973",
+          "type": "quoted"
+        },
+        {
+          "id": "2126272110343471586",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "https://t.co/heqcGDaBGp https://t.co/Gx9eBe94tp",
+      "url": "https://x.com/gengdaJ/status/2126291680341160209"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T12:26:12.000Z",
+      "display_text_range": [
+        13,
+        29
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T13:26:12.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126291499965190629"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "2113681320744484864",
+            "start": 0,
+            "username": "JohnsonZila"
+          }
+        ]
+      },
+      "id": "2126291499965190629",
+      "in_reply_to_user_id": "2113681320744484864",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 658,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126290441490599978",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@JohnsonZila 你遇到啥问题了？我这个很针对性啊",
+      "url": "https://x.com/gengdaJ/status/2126291499965190629"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T12:25:49.000Z",
+      "display_text_range": [
+        11,
+        51
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T13:25:49.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126291401822675057"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1946053006962896896",
+            "start": 0,
+            "username": "Allen_Nio"
+          }
+        ]
+      },
+      "id": "2126291401822675057",
+      "in_reply_to_user_id": "1946053006962896896",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 49,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126290032776614122",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Allen_Nio 科研确实得看 GPT，我最近主要是 AI Native 系统底层构造和商业化思考",
+      "url": "https://x.com/gengdaJ/status/2126291401822675057"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T12:02:15.000Z",
+      "display_text_range": [
+        11,
+        135
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T13:02:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126285472758653133"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1946053006962896896",
+            "start": 0,
+            "username": "Allen_Nio"
+          }
+        ]
+      },
+      "id": "2126285472758653133",
+      "in_reply_to_user_id": "1946053006962896896",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 887,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126284593615818861",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Allen_Nio 可以自行判断，给出很多建议都很有创新性，做商业性质的判断很有启发，但是这个东西到底能不能实行，其实我觉得是多方面因素结合的综合结果。所以说，无论哪个模型，其实都不可能直接给你一个赚钱的方法，但是 Carbon我觉得已经给了我很多之前没法想象的帮助。",
+      "url": "https://x.com/gengdaJ/status/2126285472758653133"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126272110343471586",
+      "created_at": "2026-11-27T11:09:09.000Z",
+      "display_text_range": [
+        0,
+        169
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T12:09:09.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126272110343471586"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/jamesmalsawm/s…",
+            "end": 193,
+            "expanded_url": "https://twitter.com/jamesmalsawm/status/2125492181444259886",
+            "start": 170,
+            "url": "https://t.co/58rLjVrH0E"
+          }
+        ]
+      },
+      "id": "2126272110343471586",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "Gemini 4 Neon 明天无限用量！根据我半个月的 Antigravity 使用情况，真心建议大家可以试着把很多工作从 Codex 和 Claude Code 迁移到 Agy。\n\n我的一些 Agy使用技巧分享给大家：\n1、用 Gemini 4 Carbon 分析所有 Codex 和 CC 的聊天记录、Codex  Comouter History，给一些建议和思考，而且这些建议和思考可以帮助我更深刻从第一性、AI Native 的角度思考问题和规避风险。\n\n2、所有的 X 干货推文，理解不了的，直接发链接给 Agy，模型选择Gemini 4 Neon，他会解释得比 CC 更加通俗易懂。并且 Agy 制作的可视化表格比 Codex 和 CC 交互更加丝滑（是的，有交互！），更加方便理解。\n\n3、一些充满挑战性的工作（之前没有试过的），可以开/swarm 模式，比如我最近在让 Agy 根据我以前的记忆系统和 Memmy 的开源仓库，重新构建一套新的底层记忆基座，Agy 和 CC 我同时在用，但是 Agy Gemini4 Carbon给的很多思考有建设性启发。\n\n4、一些固定的自动化工作流，工程量比较大那种，可以开/teamwork 模式。比如我最近还在构建一套超级大的系统，涉及到数据层的大量抓取，可能有几十个不同的信源，而且每一个信源我都写了详细的规则规则，就可以让 Agy 开 Gemini 4 Neon 去做。"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 273,
+        "impression_count": 42097,
+        "like_count": 241,
+        "quote_count": 1,
+        "reply_count": 53,
+        "retweet_count": 14
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125492181444259886",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "Gemini 4 Neon 明天无限用量！根据我半个月的 Antigravity 使用情况，真心建议大家可以试着把很多工作从 Codex 和 Claude Code 迁移到 Agy。\n\n我的一些 Agy使用技巧分享给大家：\n1、用 Gemini 4 Carbon 分析所有 Codex 和 CC 的聊天记录、Codex  Comouter https://t.co/58rLjVrH0E",
+      "url": "https://x.com/gengdaJ/status/2126272110343471586"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2124376935883272681",
+      "created_at": "2026-11-27T09:35:03.000Z",
+      "display_text_range": [
+        13,
+        26
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T10:35:03.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126248427181023335"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "2054927980389126145",
+            "start": 0,
+            "username": "aiden609906"
+          }
+        ]
+      },
+      "id": "2126248427181023335",
+      "in_reply_to_user_id": "2054927980389126145",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 304,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126245671653331279",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@aiden609906 setting-modal",
+      "url": "https://x.com/gengdaJ/status/2126248427181023335"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126115356704157729",
+      "created_at": "2026-11-27T03:29:19.000Z",
+      "display_text_range": [
+        15,
+        29
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T04:29:19.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126156387453698357"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "709787332254117888",
+            "start": 0,
+            "username": "howie_serious"
+          }
+        ]
+      },
+      "id": "2126156387453698357",
+      "in_reply_to_user_id": "709787332254117888",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1357,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126115356704157729",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@howie_serious 这个去年3月份就能搞啊。。。",
+      "url": "https://x.com/gengdaJ/status/2126156387453698357"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2126147347897843967",
+      "created_at": "2026-11-27T03:07:12.000Z",
+      "display_text_range": [
+        12,
+        139
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T04:07:12.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126150823239672125"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1932618771769987072",
+            "start": 0,
+            "username": "BystAnd3rs"
+          }
+        ]
+      },
+      "id": "2126150823239672125",
+      "in_reply_to_user_id": "1932618771769987072",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1042,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2126147347897843967",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@BystAnd3rs 🤣大厂是这样的，垄断生态。。。\n但是现在的实际情况就是，有了Opus5.5之后，我都不打开剪映了。。。相信很多人和我一样。\n我现在底层剪映和AE都是打通的，但我觉得Opus5.6之后，我可能准备把这俩都卸载了哈哈哈。\n豆包这个应该是还要割一波国内的韭菜。",
+      "url": "https://x.com/gengdaJ/status/2126150823239672125"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2125829439284224009",
+      "created_at": "2026-11-27T00:53:56.000Z",
+      "display_text_range": [
+        14,
+        48
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-27T01:53:56.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2126117282564980787"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "2045004635576918016",
+            "start": 0,
+            "username": "ArturrochaaL"
+          }
+        ]
+      },
+      "id": "2126117282564980787",
+      "in_reply_to_user_id": "2045004635576918016",
+      "lang": "zh",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 39,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2125941296330330319",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ArturrochaaL 直接去找和工厂达成合作的商家合作，做最轻量的销售端--通过社媒的方式",
+      "url": "https://x.com/gengdaJ/status/2126117282564980787"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 54826,
+        "height": 1350,
+        "media_key": "13_2126495733977436160",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2126495733977436160/img/8L7hq2llk0LG4B9o.jpg",
+        "public_metrics": {
+          "view_count": 7460
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126495733977436160/vid/avc1/480x600/OmqGNUiU1RfmyYQx.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126495733977436160/vid/avc1/1080x1350/S4itn6MURLGF2vHq.mp4"
+          },
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126495733977436160/vid/avc1/320x400/Ct0E36vqNhCbotVF.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2126495733977436160/pl/xGKZY9JlwJHEJrqg.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2126495733977436160/vid/avc1/720x900/kcO0RgYP5Uvg8qQj.mp4"
+          }
+        ],
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "author_id": "10667972",
+        "conversation_id": "2127156547675636001",
+        "created_at": "2026-11-29T21:43:36.000Z",
+        "display_text_range": [
+          0,
+          273
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T22:43:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127156547675636001"
+        ],
+        "id": "2127156547675636001",
+        "lang": "en",
+        "note_tweet": {
+          "text": "The biggest missing products in the agent space:\n\n- some form of shared memory system\n- some shared interface for chatting with different agents\n- some form of shared MCP / skills gateway \n- some form of ephemeral computers that can spin up / down for agents\n- some form of inference gateway to use all models through \n- the ability to just talk to your computer and have it turn into text\n\nI can’t believe no one is building these"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1646,
+          "impression_count": 160390,
+          "like_count": 1961,
+          "quote_count": 71,
+          "reply_count": 425,
+          "retweet_count": 48
+        },
+        "reply_settings": "everyone",
+        "text": "The biggest missing products in the agent space:\n\n- some form of shared memory system\n- some shared interface for chatting with different agents\n- some form of shared MCP / skills gateway \n- some form of ephemeral computers that can spin up / down for agents\n- some form of"
+      },
+      {
+        "author_id": "1574057550664040451",
+        "conversation_id": "2108363527971041650",
+        "created_at": "2026-11-30T03:54:19.000Z",
+        "display_text_range": [
+          9,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-30T04:54:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127249840782602390"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2127249840782602390",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 27,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108363527971041650",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 老哥, 手机卡他不支持邮寄大陆呢, 请教下怎么操作?"
+      },
+      {
+        "author_id": "1449236606783684609",
+        "card_uri": "https://t.co/xsSXinoFwA",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2126881338699710639",
+        "created_at": "2026-11-29T03:30:01.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T04:30:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126881338699710639"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 40,
+              "id": "1339460127691218945",
+              "start": 28,
+              "username": "Scenario_gg"
+            }
+          ]
+        },
+        "id": "2126881338699710639",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 40,
+                "id": "1339460127691218945",
+                "start": 28,
+                "username": "Scenario_gg"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/scenario-labs/…",
+                "end": 748,
+                "expanded_url": "https://github.com/scenario-labs/skills",
+                "start": 725,
+                "url": "https://t.co/xsSXinoFwA"
+              }
+            ]
+          },
+          "text": "想零基础做 3D 游戏并靠它赚钱，现在可能有路子了。\n\n@Scenario_gg 把一家游戏工作室的分工拆成了 170+ 个开源 Skill，可以直接装进 Claude Code 或 Codex 使用。项目在 GitHub 上已经超过 4K Star，覆盖图片、视频、音频、2D/3D 素材和 CG 动画：\n\nBlender、Maya、ZBrush、Unity、Godot、Unreal、Roblox Studio 这些专业软件不用专门去学，需要哪个功能就通过 Skill 调用。\n\n代码交给 Agent 写，美术、建模、音效到宣发，由下面 9 个\"部门\"分工负责：\n\n🎨 概念原画：没思路时一次给出 4 套风格方向和参考图；铅笔草图能直接变成成品原画、动作图和特效。\n\n🧊 3D 建模：一张图生成 3D 模型，自动绑定骨骼，直接套用动作。\n\n🏞 场景搭建：生成真实质感的材质和天空背景，搭出可以走进去逛的 3D 场景。\n\n👁 画风总监：每个镜头里的同一角色保持一致，不会越画越歪；上线前自动检查画风，跑偏就打回重做。\n\n🎵 音频设计：游戏背景音乐和原声，武器打击音效和环境拟音都能做。\n\n🎬 预告剪辑：自动精剪电影感宣传片，并按不同平台配好字幕。\n\n🛒 商店与买量：各平台全尺寸商店封面一次出齐；一张图就能批量生成投放广告和试玩素材。\n\n⚙️ 流程自动化：导入现成的节点工作流，批量出图、出素材。\n\n💰 预算制片：运行前先比较各家模型的价格，提前设好花费上限，避免超支。\n\nClaude Code 搭配 Scenario Skill，FPS、TPS 游戏都能自己动手做出来。宣传视频、预算控制、广告投放也一并包办，从开发到变现整条链路都打通了。\n\nhttps://t.co/xsSXinoFwA"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 265,
+          "impression_count": 10023,
+          "like_count": 191,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "想零基础做 3D 游戏并靠它赚钱，现在可能有路子了。\n\n@Scenario_gg 把一家游戏工作室的分工拆成了 170+ 个开源 Skill，可以直接装进 Claude Code 或 Codex 使用。项目在 GitHub 上已经超过 4K Star，覆盖图片、视频、音频、2D/3D 素材和 CG 动画："
+      },
+      {
+        "author_id": "1820298524569092096",
+        "conversation_id": "2097960663616471410",
+        "created_at": "2026-11-29T07:42:03.000Z",
+        "display_text_range": [
+          9,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-29T08:42:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126944764696355293"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126944764696355293",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 7,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2097960663616471410",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 图片ocr读取有问题，大佬"
+      },
+      {
+        "author_id": "1339460127691218945",
+        "conversation_id": "2126497578867102104",
+        "created_at": "2026-11-28T14:55:19.000Z",
+        "display_text_range": [
+          9,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T15:55:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126691412146102401"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126691412146102401",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "qme",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 247,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126497578867102104",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 👏👏"
+      },
+      {
+        "author_id": "1792608085409939456",
+        "conversation_id": "2126497578867102104",
+        "created_at": "2026-11-28T03:48:56.000Z",
+        "display_text_range": [
+          22,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T04:48:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126523712891744276"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            },
+            {
+              "end": 21,
+              "id": "1339460127691218945",
+              "start": 9,
+              "username": "Scenario_gg"
+            }
+          ]
+        },
+        "id": "2126523712891744276",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 369,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126497578867102104",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ @Scenario_gg 我昨天竟然没抓到这个项目"
+      },
+      {
+        "author_id": "1529821061411246081",
+        "conversation_id": "2126497578867102104",
+        "created_at": "2026-11-28T02:30:31.000Z",
+        "display_text_range": [
+          22,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:30:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126503978573926748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            },
+            {
+              "end": 21,
+              "id": "1339460127691218945",
+              "start": 9,
+              "username": "Scenario_gg"
+            }
+          ]
+        },
+        "id": "2126503978573926748",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 406,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126497578867102104",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ @Scenario_gg 我靠我一直期待这样一款产品，做游戏一站式工具！"
+      },
+      {
+        "author_id": "1897545708770840576",
+        "conversation_id": "2126272110343471586",
+        "created_at": "2026-11-27T11:09:09.000Z",
+        "display_text_range": [
+          0,
+          169
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:09:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126272110343471586"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/jamesmalsawm/s…",
+              "end": 193,
+              "expanded_url": "https://twitter.com/jamesmalsawm/status/2125492181444259886",
+              "start": 170,
+              "url": "https://t.co/58rLjVrH0E"
+            }
+          ]
+        },
+        "id": "2126272110343471586",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "Gemini 4 Neon 明天无限用量！根据我半个月的 Antigravity 使用情况，真心建议大家可以试着把很多工作从 Codex 和 Claude Code 迁移到 Agy。\n\n我的一些 Agy使用技巧分享给大家：\n1、用 Gemini 4 Carbon 分析所有 Codex 和 CC 的聊天记录、Codex  Comouter History，给一些建议和思考，而且这些建议和思考可以帮助我更深刻从第一性、AI Native 的角度思考问题和规避风险。\n\n2、所有的 X 干货推文，理解不了的，直接发链接给 Agy，模型选择Gemini 4 Neon，他会解释得比 CC 更加通俗易懂。并且 Agy 制作的可视化表格比 Codex 和 CC 交互更加丝滑（是的，有交互！），更加方便理解。\n\n3、一些充满挑战性的工作（之前没有试过的），可以开/swarm 模式，比如我最近在让 Agy 根据我以前的记忆系统和 Memmy 的开源仓库，重新构建一套新的底层记忆基座，Agy 和 CC 我同时在用，但是 Agy Gemini4 Carbon给的很多思考有建设性启发。\n\n4、一些固定的自动化工作流，工程量比较大那种，可以开/teamwork 模式。比如我最近还在构建一套超级大的系统，涉及到数据层的大量抓取，可能有几十个不同的信源，而且每一个信源我都写了详细的规则规则，就可以让 Agy 开 Gemini 4 Neon 去做。"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 273,
+          "impression_count": 42097,
+          "like_count": 241,
+          "quote_count": 1,
+          "reply_count": 53,
+          "retweet_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125492181444259886",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Gemini 4 Neon 明天无限用量！根据我半个月的 Antigravity 使用情况，真心建议大家可以试着把很多工作从 Codex 和 Claude Code 迁移到 Agy。\n\n我的一些 Agy使用技巧分享给大家：\n1、用 Gemini 4 Carbon 分析所有 Codex 和 CC 的聊天记录、Codex  Comouter https://t.co/58rLjVrH0E"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2126495733977436160"
+          ]
+        },
+        "author_id": "1897545708770840576",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "Roblox",
+              "id": "1088118927580774400",
+              "name": "Roblox"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Computer programming",
+              "id": "848921413196984320",
+              "name": "Computer programming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Roblox",
+              "id": "1088118927580774400",
+              "name": "Roblox"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1491898017464549376",
+              "name": "Multiplayer games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A product taxonomy for labeling categories of products. ",
+              "id": "173",
+              "name": "Product Taxonomy"
+            },
+            "entity": {
+              "id": "1462809848437870592",
+              "name": "3D Modeling Software"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10040692468",
+              "name": "GitHub"
+            }
+          }
+        ],
+        "conversation_id": "2126497578867102104",
+        "created_at": "2026-11-28T02:05:05.000Z",
+        "display_text_range": [
+          0,
+          202
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T03:05:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126497578867102104"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 30,
+              "id": "1339460127691218945",
+              "start": 18,
+              "username": "Scenario_gg"
+            }
+          ],
+          "urls": [
+            {
+              "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plu...",
+              "display_url": "github.com/scenario-labs/…",
+              "end": 129,
+              "expanded_url": "https://github.com/scenario-labs/skills",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2126013192585326592/0of9T9IY?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126013192585326592/0of9T9IY?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 106,
+              "status": 200,
+              "title": "GitHub - scenario-labs/skills: Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+              "unwound_url": "https://github.com/scenario-labs/skills",
+              "url": "https://t.co/oQxmf8w4fX"
+            },
+            {
+              "display_url": "pic.x.com/Q6LbAbvJjD",
+              "end": 226,
+              "expanded_url": "https://x.com/gengdaJ/status/2126497578867102104/video/1",
+              "media_key": "13_2126495733977436160",
+              "start": 203,
+              "url": "https://t.co/Q6LbAbvJjD"
+            }
+          ]
+        },
+        "id": "2126497578867102104",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 30,
+                "id": "1339460127691218945",
+                "start": 18,
+                "username": "Scenario_gg"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "github.com/scenario-labs/…",
+                "end": 129,
+                "expanded_url": "http://github.com/scenario-labs/skills",
+                "start": 106,
+                "url": "https://t.co/tq9XHgfcV4"
+              }
+            ]
+          },
+          "text": "零基础做3D游戏变现可能变成了现实。@Scenario_gg直接把一整家游戏工作室打包成 170+ 个开源 Skill，塞进了 Claude Code / Codex 里🤯\n\nGitHub已经超过4K Star：https://t.co/tq9XHgfcV4，图片、视频、音频、2D/3D素材、CG动画全覆盖。\n\nBlender、Maya、ZBrush、Unity、Godot、Unreal、Roblox Studio这些专业3D软件，也不用学，用Skill按需调用即可。\n\n写代码交给Agent，剩下的美术、建模、音效到宣发，这 9 个部门全帮你接管了：\n\n📁 开源游戏工作室\n┃\n┣ 📁 概念原画\n┃ ┣ 📁 没思路直接出 4 套风格方向和参考图\n┃ ┗ 📁 铅笔草图转成品原画、动作图和特效\n┃\n┣ 📁 3D 建模\n┃ ┣ 📁 一张图直接生成 3D 模型\n┃ ┗ 📁 自动绑骨骼、直接套用动作\n┃\n┣ 📁 场景搭建\n┃ ┣ 📁 真实质感材质和天空背景\n┃ ┗ 📁 直接搭出能走进去逛的 3D 场景\n┃\n┣ 📁 画风总监\n┃ ┣ 📁 每个镜头都锁死同一个角色不长歪\n┃ ┗ 📁 上线前自动把关画风，跑偏就返工\n┃\n┣ 📁 音频设计\n┃ ┣ 📁 游戏背景配乐和原声\n┃ ┗ 📁 武器打击感和环境拟音全包\n┃\n┣ 📁 预告剪辑\n┃ ┣ 📁 电影感宣传片自动精剪\n┃ ┗ 📁 按不同平台自动配好字幕\n┃\n┣ 📁 商店与买量\n┃ ┣ 📁 各平台全尺寸商店封面图\n┃ ┗ 📁 一张图批量出投放广告和试玩素材\n┃\n┣ 📁 流程自动化\n┃ ┣ 📁 直接导入现成节点工作流\n┃ ┗ 📁 批量自动出图出素材\n┃\n┗ 📁 预算制片\n  ┣ 📁 跑之前先比对各家模型价格\n  ┗ 📁 提前设好花费上限，不怕烧超预算\n\nClaude Code+Scenario Skill，不管是FPS游戏还是TPS游戏，都可以直接手搓了，甚至还能帮游戏做宣传视频、设预算、投广告。。。直接打通整个游戏商业闭环！"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 445,
+          "impression_count": 21049,
+          "like_count": 315,
+          "quote_count": 20,
+          "reply_count": 56,
+          "retweet_count": 45
+        },
+        "reply_settings": "everyone",
+        "text": "零基础做3D游戏变现可能变成了现实。@Scenario_gg直接把一整家游戏工作室打包成 170+ 个开源 Skill，塞进了 Claude Code / Codex 里🤯\n\nGitHub已经超过4K Star：https://t.co/oQxmf8w4fX，图片、视频、音频、2D/3D素材、CG动画全覆盖。\n\nBlender、Maya、ZBrush、Unity、Godot、Unreal、Roblox https://t.co/Q6LbAbvJjD"
+      },
+      {
+        "author_id": "1867458564018876416",
+        "conversation_id": "2126272110343471586",
+        "created_at": "2026-11-27T14:29:30.000Z",
+        "display_text_range": [
+          9,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T15:29:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126322529392603163"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126322529392603163",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 550,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126272110343471586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 哥咱能看看这是啥时候发的消息吗💦"
+      },
+      {
+        "author_id": "1760502863854460928",
+        "conversation_id": "2126272110343471586",
+        "created_at": "2026-11-27T12:12:08.000Z",
+        "display_text_range": [
+          9,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:12:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126287957506281942"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126287957506281942",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 999,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126272110343471586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 这个无限量应该是个梗吧。估计不是真的"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2125355613043707904",
+            "3_2125355629380501504",
+            "3_2125355648196182016",
+            "3_2125355664495218688"
+          ]
+        },
+        "author_id": "1897545708770840576",
+        "conversation_id": "2125394036269969813",
+        "created_at": "2026-11-25T01:00:00.000Z",
+        "display_text_range": [
+          0,
+          159
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:00:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125394036269969813"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HnBaRJt2LM",
+              "end": 183,
+              "expanded_url": "https://x.com/gengdaJ/status/2125394036269969813/photo/1",
+              "media_key": "3_2125355613043707904",
+              "start": 160,
+              "url": "https://t.co/HnBaRJt2LM"
+            },
+            {
+              "display_url": "pic.x.com/HnBaRJt2LM",
+              "end": 183,
+              "expanded_url": "https://x.com/gengdaJ/status/2125394036269969813/photo/2",
+              "media_key": "3_2125355629380501504",
+              "start": 160,
+              "url": "https://t.co/HnBaRJt2LM"
+            },
+            {
+              "display_url": "pic.x.com/HnBaRJt2LM",
+              "end": 183,
+              "expanded_url": "https://x.com/gengdaJ/status/2125394036269969813/photo/3",
+              "media_key": "3_2125355648196182016",
+              "start": 160,
+              "url": "https://t.co/HnBaRJt2LM"
+            },
+            {
+              "display_url": "pic.x.com/HnBaRJt2LM",
+              "end": 183,
+              "expanded_url": "https://x.com/gengdaJ/status/2125394036269969813/photo/4",
+              "media_key": "3_2125355664495218688",
+              "start": 160,
+              "url": "https://t.co/HnBaRJt2LM"
+            }
+          ]
+        },
+        "id": "2125394036269969813",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "让你的Agent变得更聪明其实很简单，只需要装上Memmy，你电脑上所有文件、操作记录、Agent 聊天记录就能长期复利！\n\nMemmy是一个开源的个人记忆中枢+ AI Agent，我已经用了好久了，记忆这块一骑绝尘，可以说AI时代必装工具之一：\n\n⓵记忆跟着人走，打通所有Agent，换一个Agent所有记忆无缝衔接\n一般人换一个Agent都要复制一份背景和记忆，但是Memmy打通了Codex、Claude Code、Cursor和DSH这些主流Agent，每一个Agent的记忆都会自动总结沉淀到Memmy，统一管理，就不会再出现换个Agent就失忆的情况～\n\n⓶Computer History保存电脑操作记录\n有点类似Codex的Computer History，但统一集成在Memmy里面，更加方便！就比如我现在写这篇推文的所有操作，全部被记录存档在Memmy里面了。\n\n⓷支持接入自定义模型，还能打通微信聊天记录\nMemmy 如果是收集隐私数据，我确实不敢用…但是它支持接入自己的 api，我就放心多了，直接接入一手 Deepseek 的 api，爽用！\n\n而且还支持打通微信，可以读取微信聊天记录，原理是拿密钥解析本地数据库，相对安全，和我的 skill 是一个原理。\n\n上述所有的聊天记录和电脑操作历史，还会被沉淀为用户偏好、经验和可复用技能，在 App 内部一目了然，非常方便管理。\n\n最棒的还是 Memmy 还能主动识别电脑上正在执行哪些任务！对于我这种 ADHD 非常友好，多线并行工作，也不会忘掉之前在干啥。"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 446,
+          "impression_count": 27841,
+          "like_count": 237,
+          "quote_count": 14,
+          "reply_count": 50,
+          "retweet_count": 30
+        },
+        "reply_settings": "everyone",
+        "text": "让你的Agent变得更聪明其实很简单，只需要装上Memmy，你电脑上所有文件、操作记录、Agent 聊天记录就能长期复利！\n\nMemmy是一个开源的个人记忆中枢+ AI Agent，我已经用了好久了，记忆这块一骑绝尘，可以说AI时代必装工具之一：\n\n⓵记忆跟着人走，打通所有Agent，换一个Agent所有记忆无缝衔接 https://t.co/HnBaRJt2LM"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2125459987644416000"
+          ]
+        },
+        "author_id": "1897545708770840576",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1273386679273807873",
+              "name": "3D animation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1471629300579241986",
+              "name": "Blender"
+            }
+          }
+        ],
+        "conversation_id": "2125463299278196973",
+        "created_at": "2026-11-25T05:35:14.000Z",
+        "display_text_range": [
+          0,
+          155
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T06:35:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125463299278196973"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/wK1GnKmvDs",
+              "end": 179,
+              "expanded_url": "https://x.com/gengdaJ/status/2125463299278196973/video/1",
+              "media_key": "13_2125459987644416000",
+              "start": 156,
+              "url": "https://t.co/wK1GnKmvDs"
+            }
+          ]
+        },
+        "id": "2125463299278196973",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "这段时间 GTA6 和各种城市 3D 建模亮瞎了我的眼，所以我也好奇这些玩意儿到底是啥做出来的？\n\n昨天刚好匿名模型【HungerG】发布，我就趁机研究了下🧐5 个小时，用纯代码操控无头 Blender，直接把整片重庆洪崖洞、千厮门大桥和来福士夜景从零搭出来了…\n\n首先，这种 3D 建模，用 Seedance 做不科学，因为太贵了…而且很多 3D 资产得单独生成，再配合代码，才能做出山城的立体感和丰富感。\n\n我的思路其实很清晰，就是把规则写细，让 HungerG 全程在后台替我干苦力👇\n\n1、用真实地图打底，一比一还原山城地形\n国内普通地图有坐标偏移，拼一块儿会错位几百米。所以我直接让它去开源地图（OpenStreetMap）和卫星地形库，把洪崖洞周边 800 栋楼、1300 多条马路和跨江轻轨全拉了下来——甚至连山城步道的 176 段台阶都在！\n\n再把来福士 8 栋塔楼、千厮门大桥 64 根拉索和 11 层吊脚楼的真实高度锁死，直接跟网上的实拍照片比对天际线轮廓。\n\n2、声音先行，花不到 5 块钱把镜头节奏定死\n调 ElevenLabs 生成了英文旁白、4 版纯音乐和江水汽笛声。然后让 HungerG 自动测音量起伏，给 4 首曲子打分挑出最燃的一首，卡着说话的停顿把 6 个镜头的时长锁死，然后再去生成画面，一点不返工😋\n\n3、塞进 34 个精细 3D 物件，四路代码分头装修\n光有白模肯定不好看，我用专业 3D 模型批量生成了吊脚楼、红灯笼、游船等 34 个资产塞进山城。接着让模型分四路同时写代码搞“夜景亮化”：\n• 一路给沿江 30 栋高楼刷上流动的霓虹灯牌，拉开来福士冷光和洪崖洞金光的对比\n• 一路给大桥铺上双向流动的车灯和江面游船\n• 一路把洪崖洞 11 层屋檐挂满红灯笼、打上崖壁暖光\n• 一路沿着全城马路撒满路灯光毯，再给嘉陵江加一层薄雾\n\n说句实话，我完全不会代码，但是现在能一个人手搓这种城市级 3D 场景。你按照我这套方法也一定可以，真是拼想象力的时代啊…\n\n目前 HungerG 在 Qoder 和 Opencode 上免费，如果想复刻自己家乡城市，直接按我这套方法去搞就行！"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 73,
+          "impression_count": 31597,
+          "like_count": 102,
+          "quote_count": 26,
+          "reply_count": 63,
+          "retweet_count": 18
+        },
+        "reply_settings": "everyone",
+        "text": "这段时间 GTA6 和各种城市 3D 建模亮瞎了我的眼，所以我也好奇这些玩意儿到底是啥做出来的？\n\n昨天刚好匿名模型【HungerG】发布，我就趁机研究了下🧐5 个小时，用纯代码操控无头 Blender，直接把整片重庆洪崖洞、千厮门大桥和来福士夜景从零搭出来了…\n\n首先，这种 3D 建模，用 Seedance https://t.co/wK1GnKmvDs"
+      },
+      {
+        "author_id": "2113681320744484864",
+        "conversation_id": "2126272110343471586",
+        "created_at": "2026-11-27T12:22:00.000Z",
+        "display_text_range": [
+          9,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:22:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126290441490599978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126290441490599978",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 744,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126272110343471586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 数据层的大量抓取，可能有几十个不同的信源，而且每一个信源我都写了详细的规则规则，就可以让 Agy 开 Gemini 4 Neon 去做。大神，这部分工作可以详细的分享下经验吗？困在这个地方了，"
+      },
+      {
+        "author_id": "1946053006962896896",
+        "conversation_id": "2126272110343471586",
+        "created_at": "2026-11-27T12:20:23.000Z",
+        "display_text_range": [
+          9,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:20:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126290032776614122"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126290032776614122",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 41,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126285472758653133",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 这个我认可，但我现在都需要gpt来做一次事实核验，可能咱俩做的东西差别比较大，我有一部分涉及到科研领域"
+      },
+      {
+        "author_id": "1946053006962896896",
+        "conversation_id": "2126272110343471586",
+        "created_at": "2026-11-27T11:58:46.000Z",
+        "display_text_range": [
+          9,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T12:58:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126284593615818861"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126284593615818861",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 929,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126272110343471586",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 幻觉比较厉害，非常厉害。写程序可以，但凡涉及到一些严谨性的问题，还是不要信Gemini"
+      },
+      {
+        "author_id": "1582956433288544256",
+        "conversation_id": "2125492181444259886",
+        "created_at": "2026-11-25T07:30:00.000Z",
+        "display_text_range": [
+          0,
+          100
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T08:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125492181444259886"
+        ],
+        "id": "2125492181444259886",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 320,
+          "impression_count": 698168,
+          "like_count": 1404,
+          "quote_count": 123,
+          "reply_count": 269,
+          "retweet_count": 97
+        },
+        "reply_settings": "everyone",
+        "text": "Gemini gives unlimited Gemini 4 Neon usage tomorrow.  \n\nAre you switching or sticking with Opus 5.5?"
+      },
+      {
+        "author_id": "2054927980389126145",
+        "conversation_id": "2124376935883272681",
+        "created_at": "2026-11-27T09:24:06.000Z",
+        "display_text_range": [
+          9,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:24:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126245671653331279"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2126245671653331279",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 316,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124376935883272681",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ 在哪里看token额度呀？"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2126114403355623425",
+            "3_2126114403372400640"
+          ]
+        },
+        "author_id": "709787332254117888",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1395474411180892160",
+              "name": "Google brand conversation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10026378521",
+              "name": "Google "
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1196446161223028736",
+              "name": "Social media"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029382357",
+              "name": "YouTube"
+            }
+          }
+        ],
+        "conversation_id": "2126115356704157729",
+        "created_at": "2026-11-27T00:46:17.000Z",
+        "display_text_range": [
+          0,
+          179
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T01:46:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126115356704157729"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fxX1nnaFVI",
+              "end": 203,
+              "expanded_url": "https://x.com/howie_serious/status/2126115356704157729/photo/1",
+              "media_key": "3_2126114403355623425",
+              "start": 180,
+              "url": "https://t.co/fxX1nnaFVI"
+            },
+            {
+              "display_url": "pic.x.com/fxX1nnaFVI",
+              "end": 203,
+              "expanded_url": "https://x.com/howie_serious/status/2126115356704157729/photo/2",
+              "media_key": "3_2126114403372400640",
+              "start": 180,
+              "url": "https://t.co/fxX1nnaFVI"
+            }
+          ]
+        },
+        "id": "2126115356704157729",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "gemini 这次真的出息了：\n\n任何 gemini 模型都可以直接调用（不对外开放的官方内部）YouTube api，处理任何视频。\n\n包括没有字幕的视频。因为所有 YouTube 视频都在后台被 google 转写过了🤣\n\n喜欢用 gemini 4 neon。当然，你也可以选 carbon。\n\n以前也能打通。但毕竟以前 gemini 3 模型拉跨。现在 gemini 4 模型好了，这个应用场景也再次发光了。"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 349,
+          "impression_count": 48904,
+          "like_count": 429,
+          "quote_count": 5,
+          "reply_count": 38,
+          "retweet_count": 29
+        },
+        "reply_settings": "everyone",
+        "text": "gemini 这次真的出息了：\n\n任何 gemini 模型都可以直接调用（不对外开放的官方内部）YouTube api，处理任何视频。\n\n包括没有字幕的视频。因为所有 YouTube 视频都在后台被 google 转写过了🤣\n\n喜欢用 gemini 4 neon。当然，你也可以选 carbon。\n\n以前也能打通。但毕竟以前 gemini 3 模型拉跨。现在 https://t.co/fxX1nnaFVI"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2126145269548904448"
+          ]
+        },
+        "author_id": "1932618771769987072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2126147347897843967",
+        "created_at": "2026-11-27T02:53:24.000Z",
+        "display_text_range": [
+          0,
+          160
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T03:53:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126147347897843967"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 26,
+              "id": "1897545708770840576",
+              "start": 18,
+              "username": "gengdaJ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/lOspGCXhgT",
+              "end": 184,
+              "expanded_url": "https://x.com/BystAnd3rs/status/2126147347897843967/photo/1",
+              "media_key": "3_2126145269548904448",
+              "start": 161,
+              "url": "https://t.co/lOspGCXhgT"
+            }
+          ]
+        },
+        "id": "2126147347897843967",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 26,
+                "id": "1897545708770840576",
+                "start": 18,
+                "username": "gengdaJ"
+              }
+            ]
+          },
+          "text": "卧槽，字节亲自下场😱😱\n9 月逸尘 @gengdaJ 开源了「无头剪映」和剪辑 Skill\n口播视频直接丢给 Codex 去剪\n8 分钟的素材自动剪成 3 分钟，全程不用人动手\n后来吃律师函下架了......\n现在剪映直接出插件，独家接入豆包，一句话剪视频😂\n\n很多人会说这是大厂欺负个人开发者\n我反而觉得逸尘赢了🫡🫡🫡\n一个个人开发者，提前两个月就看到了「AI 剪口播」的需求，还亲手把这条路跑通了\n现在官方亲自下场，某种程度上也印证了他的判断\n\n想让 AI 帮忙剪口播的，现在多了条官方的路可以试试"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 7155,
+          "like_count": 27,
+          "quote_count": 3,
+          "reply_count": 5,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "卧槽，字节亲自下场😱😱\n9 月逸尘 @gengdaJ 开源了「无头剪映」和剪辑 Skill\n口播视频直接丢给 Codex 去剪\n8 分钟的素材自动剪成 3 分钟，全程不用人动手\n后来吃律师函下架了......\n现在剪映直接出插件，独家接入豆包，一句话剪视频😂\n\n很多人会说这是大厂欺负个人开发者\n我反而觉得逸尘赢了🫡🫡🫡 https://t.co/lOspGCXhgT"
+      },
+      {
+        "author_id": "2045004635576918016",
+        "conversation_id": "2125829439284224009",
+        "created_at": "2026-11-26T13:14:37.000Z",
+        "display_text_range": [
+          9,
+          212
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T14:14:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125941296330330319"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2125941296330330319",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 50,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125902816489386322",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@gengdaJ So I'd basically act as a partner to the factory, almost like an outsourced marketing department? And how would my earnings work—would I get paid a fixed fee as a service provider, or work on commission?"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2025-03-06T07:12:24.000Z",
+        "description": "🦄06年 | 渝客松发起人 | 永远在学习的法学生\n💗付费咨询（yichen10801）：企业AI服务&AI自媒体增长\n🚢付费社群：TradeWinds\n📮gengdajin1101@gmail.com\n🔪没素材了，去流浪地球攒一点\n👀yichen-skill、Agent记忆系统、Ailu开发者",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "yichen.ai",
+                "end": 23,
+                "expanded_url": "https://yichen.ai",
+                "start": 0,
+                "url": "https://t.co/TISID9QNYO"
+              }
+            ]
+          }
+        },
+        "id": "1897545708770840576",
+        "location": "https://github.com/mcncarl",
+        "name": "逸尘",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1976552498564579328/SFfHx_IG_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 64491,
+          "following_count": 386,
+          "like_count": 3556,
+          "listed_count": 468,
+          "media_count": 612,
+          "tweet_count": 4459
+        },
+        "url": "https://t.co/TISID9QNYO",
+        "username": "gengdaJ",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2007-11-27T20:05:50.000Z",
+        "description": "building https://t.co/gIFOwRUrLU - the cloud for personal software. connect all your integrations once, use them with any agent | yc 26",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "executor.sh",
+                "end": 32,
+                "expanded_url": "http://executor.sh",
+                "start": 9,
+                "url": "https://t.co/gIFOwRUrLU"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "rhys.dev",
+                "end": 23,
+                "expanded_url": "http://rhys.dev",
+                "start": 0,
+                "url": "https://t.co/auJOECDNzP"
+              }
+            ]
+          }
+        },
+        "id": "10667972",
+        "location": "San Francisco, CA",
+        "name": "Rhys",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1303727365265203200/0cgHOP3y_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 66375,
+          "following_count": 1633,
+          "like_count": 35362,
+          "listed_count": 622,
+          "media_count": 3358,
+          "tweet_count": 16388
+        },
+        "url": "https://t.co/auJOECDNzP",
+        "username": "RhysSullivan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-09-25T15:26:15.000Z",
+        "description": "",
+        "id": "1574057550664040451",
+        "name": "行随心动",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1574057703470927872/L_222zfn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 0,
+          "following_count": 46,
+          "like_count": 1,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 3
+        },
+        "url": "",
+        "username": "xingsuixindong",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2021-10-16T04:51:56.000Z",
+        "description": "AI 工具 / 自动化 / Web3 / 一级市场\n专挖能赚钱、省钱、少干活的玩法\nAI 会员代充：https://t.co/gDCiEt064q",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "bitiantian.xyz",
+                "end": 73,
+                "expanded_url": "http://bitiantian.xyz",
+                "start": 50,
+                "url": "https://t.co/gDCiEt064q"
+              }
+            ]
+          }
+        },
+        "id": "1449236606783684609",
+        "name": "摩西",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119017793601568768/RZkOG4bT_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4227,
+          "following_count": 4290,
+          "like_count": 517,
+          "listed_count": 6,
+          "media_count": 215,
+          "tweet_count": 881
+        },
+        "url": "",
+        "username": "dapeng667",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-08-05T03:19:36.000Z",
+        "description": "",
+        "id": "1820298524569092096",
+        "name": "TOMMY DECEMBER",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1820298584866369537/0rdO86YM_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5,
+          "following_count": 96,
+          "like_count": 1282,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 99
+        },
+        "url": "",
+        "username": "DecemberTo80380",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2020-12-17T06:39:29.000Z",
+        "description": "The creative AI engine studios actually use in production, at scale. Build custom pipelines & workflows across Images · Video · 3D · Audio. Your brand, your AI.",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "scenario.com",
+                "end": 23,
+                "expanded_url": "https://www.scenario.com",
+                "start": 0,
+                "url": "https://t.co/d7AG5kzyHk"
+              }
+            ]
+          }
+        },
+        "id": "1339460127691218945",
+        "location": "San Francisco, CA ",
+        "name": "Scenario",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032395756527550464/v8avKR4H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23645,
+          "following_count": 977,
+          "like_count": 12794,
+          "listed_count": 369,
+          "media_count": 1559,
+          "tweet_count": 5007
+        },
+        "url": "https://t.co/d7AG5kzyHk",
+        "username": "Scenario_gg",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2024-05-20T17:27:37.000Z",
+        "description": "🐺01年 连续创业者 | 提示词专家丨AI工具测评分享丨前AI产品经理\n📚文科生丨AI自媒体博主丨独立开发丨AI收入6位数\n🌳企业培训 & AI课学习 /付费社群：Solo π LAB\n📮产品千万曝光campain商务合作：a1165094791@gmail.com；VX：zephyr136",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "zephyr8.asia",
+                "end": 23,
+                "expanded_url": "http://zephyr8.asia",
+                "start": 0,
+                "url": "https://t.co/NF5oXWbTMd"
+              }
+            ]
+          }
+        },
+        "id": "1792608085409939456",
+        "location": "合作、社群微信：",
+        "name": "叫我阿杭",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1994286771832557568/wUaZfjN5_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32701,
+          "following_count": 1193,
+          "like_count": 12343,
+          "listed_count": 263,
+          "media_count": 721,
+          "tweet_count": 7071
+        },
+        "url": "https://t.co/NF5oXWbTMd",
+        "username": "Astronaut_1216",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-05-26T13:45:58.000Z",
+        "description": "数据分析师，分享各种AI工具，AI自媒体线上搞钱副业。正在尝试用AI做视频和游戏。资源分享：https://t.co/kFrggIMS6l，公众号：AI搞钱笔记，商务合作加微信 1146399972 (qq同号)。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/ai_oliver",
+                "end": 69,
+                "expanded_url": "http://t.me/ai_oliver",
+                "start": 46,
+                "url": "https://t.co/kFrggIMS6l"
+              }
+            ]
+          }
+        },
+        "id": "1529821061411246081",
+        "name": "Olivert",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1977258121816162304/1hNmA_d8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33409,
+          "following_count": 6983,
+          "like_count": 734,
+          "listed_count": 276,
+          "media_count": 1975,
+          "tweet_count": 8123
+        },
+        "url": "",
+        "username": "indiehackercase",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2024-12-13T06:36:52.000Z",
+        "description": "SJTU SAI PhD Student | Interested in RSI, Agent, AI infra",
+        "id": "1867458564018876416",
+        "name": "Vyron",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119318549122666496/D8U7rRji_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4,
+          "following_count": 117,
+          "like_count": 205,
+          "listed_count": 0,
+          "media_count": 0,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "Goalin32",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2024-02-22T03:13:00.000Z",
+        "description": "大厂写码十年，自己折腾 AI 的老猫。\n不聊虚头巴脑的大模型PPT，只带兄弟实测真能落地的家伙。\n替你肉身踩坑、拒绝当算力冤大头，好用的吹爆，难用的狂喷。\n交流 / 咨询 / 合作 📮：gnipbao@gmail.com  ｜vx: geekcatx | gnipbao （备注来意）",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "geekcatx.top",
+                "end": 23,
+                "expanded_url": "https://geekcatx.top",
+                "start": 0,
+                "url": "https://t.co/PfS5trRZWN"
+              }
+            ]
+          }
+        },
+        "id": "1760502863854460928",
+        "name": "知识猫",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2069337800160493568/gwKnHrWD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36791,
+          "following_count": 1592,
+          "like_count": 10479,
+          "listed_count": 264,
+          "media_count": 1609,
+          "tweet_count": 9400
+        },
+        "url": "https://t.co/PfS5trRZWN",
+        "username": "GeekCatX",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-10-23T17:19:43.000Z",
+        "description": "专注于智能化的人造子宫开发，希望能在体外独立培养胚胎实现E0到E14的跨越，目前仪器能维持盈利，但还是缺钱做更多的基础验证性试验，如果有兴趣可以联系我。量化研究为业余爱好。",
+        "id": "2113681320744484864",
+        "location": "US",
+        "name": "JohnsonZ",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122757760060477440/zskbiNPf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 1019,
+          "like_count": 13,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 175
+        },
+        "url": "",
+        "username": "JohnsonZila",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2025-07-18T03:42:54.000Z",
+        "description": "",
+        "id": "1946053006962896896",
+        "name": "OgreShrek",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1946053113179496448/LbLLRU21_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 43,
+          "like_count": 1984,
+          "listed_count": 3,
+          "media_count": 35,
+          "tweet_count": 2247
+        },
+        "url": "",
+        "username": "Allen_Nio",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2026-05-14T14:14:07.000Z",
+        "description": "",
+        "id": "2054927980389126145",
+        "name": "Aiden",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112906905802944512/WHOvJIgY_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1,
+          "following_count": 27,
+          "like_count": 11,
+          "listed_count": 0,
+          "media_count": 5,
+          "tweet_count": 30
+        },
+        "url": "",
+        "username": "aiden609906",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-03-15T17:04:22.000Z",
+        "description": "purity of thought. be exactly who you are : just a serious man. 思想纯净，做好自己：严肃对待自己的兴趣，不要浮皮潦草。\n\n公众号：howie和小能熊\nyoutube：https://t.co/J1aSMKnUFo",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "youtube.com/@howieserious",
+                "end": 138,
+                "expanded_url": "https://www.youtube.com/@howieserious",
+                "start": 115,
+                "url": "https://t.co/J1aSMKnUFo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "os.candobear.com",
+                "end": 23,
+                "expanded_url": "https://os.candobear.com",
+                "start": 0,
+                "url": "https://t.co/ltE7JxsIuh"
+              }
+            ]
+          }
+        },
+        "id": "709787332254117888",
+        "location": "beijing",
+        "name": "howie.serious",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/738174666309652480/UgeKnQOm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 53211,
+          "following_count": 400,
+          "like_count": 5108,
+          "listed_count": 759,
+          "media_count": 2662,
+          "tweet_count": 8158
+        },
+        "url": "https://t.co/ltE7JxsIuh",
+        "username": "howie_serious",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2025-06-11T02:00:08.000Z",
+        "description": "💻 OpenAI VIP、AI Native 开发者、Learn in public\n🔍 分享最新 AI 工具实操、高效开发流程\n🚀 Web出海学习中，持续分享经验\n📕 国内平台都叫 企鹅AI指南\n📧 合作DM\n👉 https://t.co/lGIJpv0Wto",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "github.com/Caho1/open-cla…",
+                "end": 131,
+                "expanded_url": "http://github.com/Caho1/open-claude-ui",
+                "start": 108,
+                "url": "https://t.co/lGIJpv0Wto"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "openclaudeui.com",
+                "end": 23,
+                "expanded_url": "http://openclaudeui.com",
+                "start": 0,
+                "url": "https://t.co/a6V4whTOFe"
+              }
+            ]
+          }
+        },
+        "id": "1932618771769987072",
+        "name": "飞翔的企鹅x",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073414370135273472/ZW9_UV3x_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1504,
+          "following_count": 764,
+          "like_count": 2877,
+          "listed_count": 8,
+          "media_count": 231,
+          "tweet_count": 891
+        },
+        "url": "https://t.co/a6V4whTOFe",
+        "username": "BystAnd3rs",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-04-17T05:01:20.000Z",
+        "description": "上帝在中国创造了我\ngod made me in China 🇧🇷🇨🇳",
+        "id": "2045004635576918016",
+        "name": "Artur rocha",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2119397666371117056/2K7akkeE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 437,
+          "like_count": 566,
+          "listed_count": 1,
+          "media_count": 21,
+          "tweet_count": 408
+        },
+        "url": "",
+        "username": "ArturrochaaL",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2127584334274232677",
+    "next_token": "7140dibdnow9c7btwp0gmfu0l130y2khd6mb7pjvo15x3",
+    "oldest_id": "2126117282564980787",
+    "result_count": 24
+  }
+}

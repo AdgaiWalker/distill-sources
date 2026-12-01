@@ -4588,3 +4588,97 @@ life before grok @bot https://t.co/azUXGVSRlD
 - 是否有全文：是（post.text）
 
 @loccoai @grok glad you like it! it's a feature i copied over from cursor :D
+
+## 2026-11-25 16:55 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2125513590543368566
+- 是否有全文：是（post.text）
+
+RT @orcdev: Tell your Grok Bot to watch this video. https://t.co/qzVLzSzZzd
+
+## 2026-11-26 01:22 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2125641286430687445
+- 是否有全文：是（post.text）
+
+RT @poteto: I think a lot of people aren't using Grok Bot to its full potential, because knowing how to automate things is actually quite a…
+
+## 2026-11-26 01:46 北京时间 · 引用帖 · 赞 2573
+- 链接：https://x.com/poteto/status/2125647237690843206
+- 是否有全文：是（post.text）
+
+we do love working on grok bot, but cursor isn't going anywhere! lots of improvements are coming to both, our teams are cooking https://t.co/NtShypIlzH
+
+引用：https://x.com/i/status/2125573751899361615
+
+## 2026-11-26 01:54 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2125649319093326060
+- 是否有全文：是（post.text）
+
+RT @mattyp: Start Grok Bot from your iPhone's Action button
+
+Set the button to a Grok Bot shortcut, hold it down, and you're on a voice cal…
+
+## 2026-11-26 07:12 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2125729251391643854
+- 是否有全文：是（post.text）
+
+RT @bot: Grok Bot knows the Black Friday deals.
+
+Send Bot your list and let it handle your holiday shopping. https://t.co/OEYdNRLZpi
+
+## 2026-11-26 07:12 北京时间 · 引用帖 · 赞 1635
+- 链接：https://x.com/poteto/status/2125729358698741853
+- 是否有全文：是（post.text）
+
+happy holidays from the grok bot team! https://t.co/K6LiZe140v
+
+引用：https://x.com/i/status/2125711676003766718
+
+## 2026-11-28 02:11 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2126378321906909513
+- 是否有全文：是（post.text）
+
+RT @a16z: Gavin Baker says Grok Bot feels like another ChatGPT moment because it turns hours of Claude Code work into seconds:
+
+"You see th…
+
+## 2026-11-28 02:18 北京时间 · 引用帖 · 赞 1276
+- 链接：https://x.com/poteto/status/2126380197440344356
+- 是否有全文：是（post.text）
+
+give grok bot a try! https://t.co/hXwYQPOXNy
+
+引用：https://x.com/i/status/2126331346180276262
+
+## 2026-11-28 02:47 北京时间 · 回复 · 赞 7
+- 链接：https://x.com/poteto/status/2126387506036040180
+- 是否有全文：是（post.text）
+
+@jasonfileszcq @bot more core packages and infra have agentic codeowners set on them so those still require human approval before merging
+
+## 2026-11-28 08:28 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2126473235864895776
+- 是否有全文：是（post.text）
+
+RT @elonmusk: The goal with Grok Bots is to enable you to build a whole company!
+
+## 2026-11-29 00:55 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2126721626096193546
+- 是否有全文：是（post.text）
+
+RT @poteto: my AIE talk is up! come hear how the grok @bot team ships so quickly without compromise on quality
+
+https://t.co/Fel7tlxqSL
+
+## 2026-12-01 02:48 北京时间 · 长帖 · 赞 8115
+- 链接：https://x.com/poteto/status/2127474814063645003
+- 是否有全文：是（note_tweet）
+
+we rewrote cursor from scratch! @paulr_co had the crazy idea to do this and quickly spun up a swarm of agents in Projects to singlehandedly build a proof of concept a few months ago.
+
+it reuses the same client framework grok bot is built on (dune), so agents were able to make quick work of rewriting it all on top of great agent foundations. it took roughly 6 weeks from inception to full parity, with the rest of the team jumping in via multiplayer Projects to get to parity and a high degree of polish.
+
+once the team saw how high fidelity and performant the rewrite was, it was clear we needed to ship this. 
+
+huge congrats to the grok @build team!
+
+引用：https://x.com/i/status/2127470300136964424

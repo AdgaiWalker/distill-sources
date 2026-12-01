@@ -53,12 +53,12 @@ G2 更适合能讲成软件／团队工具的站点；PuzzleBento 是游戏合�
 | Indie Hackers | [产品区](https://www.indiehackers.com/products) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | DEV Community | [写文章](https://dev.to/new) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Hashnode | [引导](https://hashnode.com/onboard) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Medium | [medium.com](https://medium.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Medium | [medium.com](https://medium.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Pinterest | [pinterest.com](https://www.pinterest.com/) | [ ] | [ ] | - | - | - |
 | LinkedIn | [linkedin.com](https://www.linkedin.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Substack | [substack.com](https://substack.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Substack | [substack.com](https://substack.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | X | [x.com](https://x.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| GitHub Profile／README | [github.com](https://github.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| GitHub Profile／README | [github.com](https://github.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Crunchbase 公司页 | [创建说明](https://support.crunchbase.com/hc/en-us/articles/115011823988-How-do-I-create-a-Crunchbase-profile) | [ ] | [ ] | [ ] | [ ] | [ ] |
 
 Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室座位图）。Crunchbase 同一运营主体只需创建一个公司页，五个域名列在该页即可，不必重复建档。
@@ -71,15 +71,15 @@ Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室�
 
 | 渠道 | 入口 | puzzlebento.com | chartseat.com | onlinepollmaker.com | invoiceneat.com | tiktomato.com |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
-| Bluesky | [bsky.app](https://bsky.app/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Mastodon (mastodon.social) | [注册](https://mastodon.social/auth/sign_up) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Tumblr | [注册](https://www.tumblr.com/register) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Bluesky | [bsky.app](https://bsky.app/) | [x] | [ ] | [ ] | [ ] | [ ] |
+| Mastodon (mastodon.social) | [注册](https://mastodon.social/auth/sign_up) | [x] | [ ] | [ ] | [ ] | [ ] |
+| Tumblr | [注册](https://www.tumblr.com/register) | [x] | [ ] | [ ] | [ ] | [ ] |
 | YouTube | [youtube.com](https://www.youtube.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Ko-fi | [ko-fi.com](https://ko-fi.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Blogger | [blogger.com](https://www.blogger.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| WordPress.com | [开通](https://wordpress.com/start) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| WordPress.com | [开通](https://wordpress.com/start) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Bear Blog | [bearblog.dev](https://bearblog.dev/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| HTML5 Game Devs Forum | [html5gamedevs.com](https://www.html5gamedevs.com/) | [ ] | - | - | - | - |
+| HTML5 Game Devs Forum | [html5gamedevs.com](https://www.html5gamedevs.com/) | [x] | - | - | - | - |
 
 ---
 
@@ -90,7 +90,7 @@ Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室�
 | 渠道 | 入口 | puzzlebento.com | chartseat.com | onlinepollmaker.com | invoiceneat.com | tiktomato.com |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
 | フリーゲーム夢現 | [投稿](https://freegame-mugen.jp/publish/) | [ ] | - | - | - | - |
-| PLiCy | [plicy.net](https://plicy.net/) | [ ] | - | - | - | - |
+| PLiCy | [plicy.net](https://plicy.net/) | [x] | - | - | - | - |
 | Qiita | [qiita.com](https://qiita.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Zenn | [zenn.dev](https://zenn.dev/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | note | [note.com](https://note.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
@@ -164,7 +164,7 @@ Velog 为「推荐-免费可用」。Disquiet、GeekNews 为「可用-有门槛�
 | Mastodon.uno | [注册](https://mastodon.uno/auth/sign_up) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Libero Blog | [blog.libero.it](https://blog.libero.it/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Blogg.se | [blogg.se](https://blogg.se/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Neocities | [neocities.org](https://neocities.org/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Neocities | [neocities.org](https://neocities.org/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | CodePen | [codepen.io](https://codepen.io/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | OpenProcessing | [openprocessing.org](https://openprocessing.org/) | [ ] | - | - | - | - |
 | Lexaloffle | [lexaloffle.com](https://www.lexaloffle.com/) | [ ] | - | - | - | - |
@@ -181,7 +181,8 @@ Xing 为德语区职业资料页，Jugem 为日语博客，RocketPunch 为韩国
 
 | 渠道 | 入口 | puzzlebento.com | chartseat.com | onlinepollmaker.com | invoiceneat.com | tiktomato.com |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
-| HackMD | [hackmd.io](https://hackmd.io/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| HackMD | [hackmd.io](https://hackmd.io/) | [x] | [ ] | [ ] | [ ] | [ ] |
+| Notion Sites | [notion.so](https://www.notion.so/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Glitch | [glitch.com](https://glitch.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | js13kGames | [js13kgames.com](https://js13kgames.com/) | [ ] | - | - | - | - |
 | IndieDevs.ch | [indiedevs.ch](https://www.indiedevs.ch/) | [ ] | - | - | - | - |

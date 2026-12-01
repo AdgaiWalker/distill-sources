@@ -1,40 +1,41 @@
 # @bourneliu66 X 归档索引
 
-抓取时间：2026-11-25 10:16 北京时间
+抓取时间：2026-12-01 10:14 北京时间
 
 ## 账号
 
 - 名称：刘小排（@bourneliu66）
 - 用户 ID：2815325906
-- 简介：AI Product Founder · Building in Public / Raphael  https://raphael.app
+- 简介：AI Product Founder · Building in Public / Raphael  https://t.co/tJOiC32ULa
 - 主页链接：https://x.com/bourneliu66
-- 站点：https://raphael.app/
+- 站点：https://t.co/Ads95BThKp
 - 账号创建：2014-09-18 01:37 北京时间（UTC 2014-09-17T17:37:10.000Z）
 - 认证：blue
-- 粉丝 36402 · 关注 116 · 公开帖数 492 · 媒体 217
+- 粉丝 37105 · 关注 116 · 公开帖数 500 · 媒体 218
 - 置顶帖：https://x.com/bourneliu66/status/2122310222111023116
 
 ## 抓取范围与限制
 
 - 使用 Grok Bot 内置 `x` 只读接口：`get_users_by_username`、`get_users_posts`（每页最多 25 条）、`get_posts_by_ids`、`search_posts_all`（含 `from:bourneliu66` 按月翻页，以及 `from:bourneliu66 -is:reply -is:retweet` 原创检索）。未使用浏览器，未发帖、点赞、关注或发私信。
-- 资料页显示帖数为 **492**，本次去重后取回 **463** 条，少 **29** 条。差额主要来自：时间线与按月搜索均未翻完（回复密度高，每页 25 条）、部分早期月份检索为 0 或极少、搜索翻页偶发空页（需改用 end_time 续翻）、转帖与已删除帖。本次优先保证原创帖、X Article 与长帖尽量取全。
-- 已取到的时间范围：2014-10-28 15:28 北京时间 → 2026-11-23 15:57 北京时间。
+- 资料页显示帖数为 **500**，本次去重后取回 **470** 条，少 **30** 条。差额主要来自：时间线与按月搜索均未翻完（回复密度高，每页 25 条）、部分早期月份检索为 0 或极少、搜索翻页偶发空页（需改用 end_time 续翻）、转帖与已删除帖。本次优先保证原创帖、X Article 与长帖尽量取全。
+- 已取到的时间范围：2014-10-28 15:28 北京时间 → 2026-11-29 09:53 北京时间。
 - 长帖使用 `note_tweet`/`note_post` 全文；X Article 使用 `article.plain_text` 全文。置顶帖接口返回不存在。
 - 速率限制：该只读接口约 30 次/分钟、1000 次/日、每次 25 条。`get_users_posts` 的 `max_results=100` 仍只返回 25 条。同一日另有任务在用同一额度。搜索翻页的 `next_token` 有时会返回空页，需用更早的 `end_time` 才能继续。
+- 2026-12-01 增量：用 get_users_posts 加 since_id 补 2026-11-25 抓取之后的新帖。
 
 ## 计数
 
-- 取回帖子：463（资料页 492）
-- 原创（无引用/回复/转帖）：333
-- 引用帖：55
+- 取回帖子：470（资料页 500）
+- 原创（无引用/回复/转帖）：339
+- 引用帖：56
 - 回复：74
 - 纯转帖：1（已跳过正文归档，仅计数）
-- X Article：3（3 篇有全文）
-- 带 note_tweet 的长帖：33
+- X Article：5（5 篇有全文）
+- 带 note_tweet 的长帖：34
 - 作者自回复线程（已合并）：13 条（其中长线程 1 条）
-- `articles/` 独立 markdown：37 篇（文章 + 长线程 + 长帖）
+- `articles/` 独立 markdown：40 篇（文章 + 长线程 + 长帖）
 
-按年（北京时间）：2014 年 1 条，2015 年 4 条，2023 年 3 条，2024 年 4 条，2025 年 167 条，2026 年 284 条
+按年（北京时间）：2014 年 1 条，2015 年 4 条，2023 年 3 条，2024 年 4 条，2025 年 167 条，2026 年 291 条
 
 按月（北京时间）：
 
@@ -61,7 +62,7 @@
 | 2026-08 | 47 |
 | 2026-09 | 23 |
 | 2026-10 | 39 |
-| 2026-11 | 23 |
+| 2026-11 | 30 |
 
 <!-- BEGIN X TYPE TAGS -->
 
@@ -75,16 +76,16 @@
 辅料是有方法或观点的回复（reply）和引用（quote），由 agy 按「有没有可执行方法」筛；
 纯寒暄和转帖（retweet）不读。
 
-- 合计：463
-- `original`（独立原创）：298
-- `article`（X Article）：3
-- `long`（长帖）：33
+- 合计：470
+- `original`（独立原创）：301
+- `article`（X Article）：5
+- `long`（长帖）：34
 - `self-thread`（自回复线程）：21
 - `reply`（回复别人）：53
-- `quote`（引用帖）：54
+- `quote`（引用帖）：55
 - `retweet`（转帖）：1
-- 主料（original + article + long + self-thread）：355
-- 辅料候选（reply + quote）：107
+- 主料（original + article + long + self-thread）：361
+- 辅料候选（reply + quote）：108
 - 蒸馏时默认不读（retweet）：1
 
 <!-- END X TYPE TAGS -->
@@ -100,6 +101,9 @@
 
 | 日期（北京时间） | 类型 | 标题 / 首行 | 链接 | 赞 | 有全文 | 文件 |
 | --- | --- | --- | --- | ---: | --- | --- |
+| 2026-11-28 | X Article | 为什么大部分人只知道高斯，没听过黎曼？ | https://x.com/bourneliu66/status/2126373054154702901 | 5 | 是 | [2026-11-28_为什么大部分人只知道高斯没听过黎曼.md](articles/2026-11-28_为什么大部分人只知道高斯没听过黎曼.md) |
+| 2026-11-27 | 长帖 | 是哪些傻子在X上造谣传谣说Orca和T3被Antigravity官方推荐的？ | https://x.com/bourneliu66/status/2126325559018094751 | 72 | 是 | [2026-11-27_是哪些傻子在X上造谣传谣说Orca和T3被Antigravity官方推荐的.md](articles/2026-11-27_是哪些傻子在X上造谣传谣说Orca和T3被Antigravity官方推荐的.md) |
+| 2026-11-27 | X Article | 《一个人如何管理几十个AI程序员？》之二：当前最优解 | https://x.com/bourneliu66/status/2126238791744868367 | 211 | 是 | [2026-11-27_一个人如何管理几十个AI程序员之二当前最优解.md](articles/2026-11-27_一个人如何管理几十个AI程序员之二当前最优解.md) |
 | 2026-11-19 | 长帖 | 小八卦：为何Gemini两周连发4个模型，另外两家磨磨蹭蹭？ | https://x.com/bourneliu66/status/2123332950208950564 | 1414 | 是 | [2026-11-19_小八卦为何Gemini两周连发4个模型另外两家磨磨蹭蹭.md](articles/2026-11-19_小八卦为何Gemini两周连发4个模型另外两家磨磨蹭蹭.md) |
 | 2026-11-17 | 长线程 | 帮你们把 Dodo Payments 的收款费率打下来了。 | https://x.com/bourneliu66/status/2122702250225303673 | 23 | 是 | [2026-11-17_帮你们把-Dodo-Payments-的收款费率打下来了.md](articles/2026-11-17_帮你们把-Dodo-Payments-的收款费率打下来了.md) |
 | 2026-11-16 | X Article | 我帮大家把 Dodo Payments 的费率打下来了 | https://x.com/bourneliu66/status/2122310222111023116 | 104 | 是 | [2026-11-16_我帮大家把-Dodo-Payments-的费率打下来了.md](articles/2026-11-16_我帮大家把-Dodo-Payments-的费率打下来了.md) |

@@ -2863,6 +2863,8 @@ KIMI：199元
 - 链接：https://x.com/bbkirstry/status/2125249418492522657
 - 是否有全文：是（article.plain_text）
 
+### 1. 2026-11-24 23:25 北京时间 · https://x.com/bbkirstry/status/2125249418492522657
+
 因为小豆横空出世，今天中午我的群忙炸了！！
  
 有人在接龙发邀请码，有人在测试小豆能不能读自己的抖音收藏夹，有人在研究怎么把赛博小晚塞进去，还有人已经派自己的Agent每隔20秒刷一次X，去抢另一个Agent的邀请码。。。
@@ -3145,6 +3147,10 @@ https://github.com/cyberxiaowan/xiaowan-wechat-layout-skill
 如果需要进入我的付费答疑群一起学习 AI、内容创作、自媒体商业化和各种稀奇古怪的想法，欢迎直接私信联系我～💌
 我没有码了，需要码的可以不用找我！！！！
 
+### 2. 2026-11-27 16:07 北京时间 · https://x.com/bbkirstry/status/2126226468468675058
+
+腾讯小元加入战场！ https://t.co/uxfmbTr6ZG
+
 ## 2026-11-24 23:35 北京时间 · 回复 · 赞 1
 - 链接：https://x.com/bbkirstry/status/2125251891487736069
 - 是否有全文：是（post.text）
@@ -3288,3 +3294,1620 @@ I really hope this integration brings us closer to that experience!plz help me
 - 是否有全文：是（post.text）
 
 @Lonely__MH 我这边也没有了55
+
+## 2026-11-25 10:24 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125415200623100044
+- 是否有全文：是（post.text）
+
+@jinchenma_ai 让AI辅助我们创作而不是让AI创作 ✅ ✌️
+
+## 2026-11-25 11:05 北京时间 · 长帖 · 赞 28
+- 链接：https://x.com/bbkirstry/status/2125425562009370803
+- 是否有全文：是（note_tweet）
+
+大道至简：
+从群众中来，到群众中去
+
+你习以为常、甚至觉得不值得专门讲的东西，可能恰好是别人需要学习、甚至愿意花钱解决的问题
+
+像 @siwusuAI 这样优秀的自媒体创作者，都会下意识带着产品经理的思维去思考
+
+引用：https://x.com/i/status/2125170246080467321
+
+## 2026-11-25 12:07 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125441316389810451
+- 是否有全文：是（post.text）
+
+@shengzisince 真的是胜子老师本人吗！
+
+## 2026-11-25 12:15 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125443177364791397
+- 是否有全文：是（post.text）
+
+@siwusuAI 🥰🥰向苏学习！大力更新视频！
+
+## 2026-11-25 13:07 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125456243959726200
+- 是否有全文：是（post.text）
+
+@KeyPan454767 开始更新！
+
+## 2026-11-25 13:40 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125464585172050343
+- 是否有全文：是（post.text）
+
+@Jennyliu2728 可以这么理解，但目前比较偏生活助理+能接入字节抖音生态
+
+## 2026-11-25 13:47 北京时间 · 回复 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2125466292442574853
+- 是否有全文：是（post.text）
+
+@Heni_Sharon @Aoyi21 @HytidelLegend @ModengSir @AI_jacksaku 冲啊荷妮老师！
+
+## 2026-11-25 14:39 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125479423118033355
+- 是否有全文：是（post.text）
+
+@Lliangyu999 非常有道理啊！！时刻累积上下文
+
+## 2026-11-25 14:54 北京时间 · 长帖 · 赞 15
+- 链接：https://x.com/bbkirstry/status/2125483130735997368
+- 是否有全文：是（note_tweet）
+
+wow！！🍻
+好喜欢这版本拼贴风海报
+
+最近一直在重构自己的agent协同方案，终于又从 @cgnot996  铁柱老师这里学到一招让Google AI Ultra x Grok Bot 物尽其用的玩法了
+
+还是要用人脑token梳理一下，否则工具越多越烧心😧
+
+引用：https://x.com/i/status/2125385442401153489
+
+## 2026-11-25 15:36 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125493755285504084
+- 是否有全文：是（post.text）
+
+@siwusuAI @cgnot996 传递知识！
+
+## 2026-11-25 15:50 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125497257726480699
+- 是否有全文：是（post.text）
+
+@Youmu0521 @cgnot996 喜欢铁柱老师的幽默哈哈哈哈哈
+
+## 2026-11-25 16:48 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125511979414749350
+- 是否有全文：是（post.text）
+
+@Gimi_min @siwusuAI 在我们群里！宝
+
+## 2026-11-25 17:10 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125517422249816407
+- 是否有全文：是（post.text）
+
+@GuiKrypto 😆✌🏻
+
+## 2026-11-25 17:11 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125517617033306215
+- 是否有全文：是（post.text）
+
+@praxiswalker @GuiKrypto @hylarucoder @dontbesilent @gefei55 @bourneliu66 好起来了 我也能跟大佬们放一条推里了
+
+## 2026-11-25 18:42 北京时间 · 长帖 · 赞 30
+- 链接：https://x.com/bbkirstry/status/2125540577550717260
+- 是否有全文：是（note_tweet）
+
+### 1. 2026-11-25 18:42 北京时间 · https://x.com/bbkirstry/status/2125540577550717260
+
+我真的受够了给一堆Agent搬运上下文了！！！
+
+最近在开发赛博小晚和各种Skill，本来想试试T3 Code，结果这几天时间线上吵得沸沸扬扬。。。刚好刷到有佬推荐 @Mirasim_ADE 赶紧去玩了一下
+
+woc，真让我吃上好的了
+
+① 两个Codex，一个开发一个监工，直接@就能沟通
+10个测试都过了，监工居然又揪出一个漏检，自己反馈、修改、复验，最后44组检查全部符合预期！
+
+② 自带账号和API Key免费用！
+官方还有统一Credit，OpenAI非中国区限时最高一折、Claude 5.5五折，甚至还能调X和小红书的数据源！！
+
+③ 本机协作空间免费支持3人
+付费云端空间合上电脑也能继续跑任务
+
+目前 Mirasim 还在 Alpha 阶段，但已经能实现这种程度的多 Agent 协作了，期待后续迭代啊啊啊！！又省钱又省人脑token😭 尤其是手里已经有一堆 AI 订阅、喜欢自己搓工具的朋友，直接免费去玩！！
+
+体验链接在评论区 ⬇️
+
+### 2. 2026-11-25 18:45 北京时间 · https://x.com/bbkirstry/status/2125541401148756449
+
+Mirasim 下载入口：  https://t.co/7Q5BHmJF76
+
+或注册填邀请码：5P5WWR9J  可以领 $15 额度，自带本机账号用工作台本身免费，官网 Token 包还买 1 送 1！
+
+## 2026-11-25 18:49 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125542282913006041
+- 是否有全文：是（post.text）
+
+@KinGao476942 @Mirasim_ADE 上头。。赛博小晚之前在一个agent里没办法自查导致一直迭代不下去，感觉有救了
+
+## 2026-11-25 19:05 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125546397500068025
+- 是否有全文：是（post.text）
+
+@nbybxh @Mirasim_ADE 主要还有羊毛hhhh
+
+## 2026-11-25 19:05 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125546496078815481
+- 是否有全文：是（post.text）
+
+@lovethelife2333 @Mirasim_ADE 还可以 上手比较快
+
+## 2026-11-25 19:06 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125546570209013769
+- 是否有全文：是（post.text）
+
+@JoshXie1 @Mirasim_ADE 他现在有送一丢丢体验的额度
+
+## 2026-11-25 19:42 北京时间 · 长帖 · 赞 15
+- 链接：https://x.com/bbkirstry/status/2125555798738915584
+- 是否有全文：是（note_tweet）
+
+昨天写小豆的时候我也在想
+
+之前平台通过我们的消费行为推断我们的需求，以后我们还会主动向Agent表达需求、讨论决策，这又会产生一批新的、非常有价值的上下文
+
+至于腾讯，如果不从Personal Agent而是从Social Agent的角度切入，会不会有一丝生机呢🤔比如越过私人聊天记录，去开拓人与人之间共同授权的新协作场景。。？
+
+看完Don哥的视频，想了想还是挺难的🫠🙂‍↔️
+
+昨天我还提到一个观点：
+一家公司的生态很完整，也不等于它完整地进入了一个人的生活
+
+当Personal Agent越来越深度地参与人类的消费决策，我作为消费者肯定会更在意它背后的商业利益，以及它究竟在为谁做决策
+
+不知道接下来会是怎样一场AI生态大战了 https://t.co/F6DpzNrh3E
+
+引用：https://x.com/i/status/2125249418492522657
+
+## 2026-11-25 20:07 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125562045458522352
+- 是否有全文：是（post.text）
+
+@leo_xiaolei 我去我怎么没提醒🙂‍↔️
+
+## 2026-11-25 20:10 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125562746075050386
+- 是否有全文：是（post.text）
+
+@SivenXiwen 其实我知道为什么会爆hhhhh 因为我已经在小红书爆过一篇codex超小白教程了
+
+选题覆盖面够大➕讲得足够好上手➕容易被看进去
+
+## 2026-11-25 20:11 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125562905668223191
+- 是否有全文：是（post.text）
+
+@SivenXiwen 加油！！x也坚持出摊
+
+## 2026-11-25 20:20 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125565390566899871
+- 是否有全文：是（post.text）
+
+@fuxiucoding 据说27号就会被关停下线
+
+## 2026-11-25 21:20 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125580462727037287
+- 是否有全文：是（post.text）
+
+@jedeeai @Mirasim_ADE 我大概两个月前就开始琢磨类似的工具，这个体验还挺好的
+
+## 2026-11-25 21:21 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125580557283454999
+- 是否有全文：是（post.text）
+
+@jedeeai @Mirasim_ADE 界面UI也还算干净的👻
+
+## 2026-11-25 21:44 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125586371045982571
+- 是否有全文：是（post.text）
+
+@makit_build 好酷！！
+
+## 2026-11-25 22:22 北京时间 · 引用帖 · 赞 15
+- 链接：https://x.com/bbkirstry/status/2125595990749274139
+- 是否有全文：是（post.text）
+
+欢迎大家周末来 @li9292 韭二老师和 @cgnot996  铁柱老师组织的杭州 Grok Bot Meetup Plus Ultra Max 千人场
+
+找我和 @TATALAB_AI 塔塔老师和 @ai_xiaomu 小木哥和 @AdrianPunk115 Punk神和其他好多我记不住了的大佬玩哦～
+
+报名链接：https://t.co/0hQZYMIz4y https://t.co/POupEHODa9
+
+引用：https://x.com/i/status/2125594162200502702
+
+## 2026-11-25 22:26 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125596941669310906
+- 是否有全文：是（post.text）
+
+@AdrianPunk115 @li9292 @cgnot996 @TATALAB_AI @ai_xiaomu 超级多人！！！
+
+## 2026-11-25 22:48 北京时间 · 回复 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2125602431132475810
+- 是否有全文：是（post.text）
+
+@RevaHuai @li9292 @cgnot996 @TATALAB_AI @ai_xiaomu @AdrianPunk115 周末见！
+
+## 2026-11-25 23:23 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125611367239647286
+- 是否有全文：是（post.text）
+
+@Astronaut_1216 战争的开始也是战争的结束🤣🤣
+
+## 2026-11-26 09:21 北京时间 · 引用帖 · 赞 9
+- 链接：https://x.com/bbkirstry/status/2125761884741910961
+- 是否有全文：是（post.text）
+
+woc这封面好帅
+
+怎么双十一结束了，又开始了
+我将深入研究这篇文章，直到找到AI生产力消费最优解！！ https://t.co/k7tAk8sleq
+
+引用：https://x.com/i/status/2125757248567980103
+
+## 2026-11-26 09:22 北京时间 · 回复 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2125762032087769447
+- 是否有全文：是（post.text）
+
+@Jackywxsz @li9292 @cgnot996 @TATALAB_AI @ai_xiaomu @AdrianPunk115 太忙了哥～周末见！！
+
+## 2026-11-26 09:22 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125762126170214555
+- 是否有全文：是（post.text）
+
+@Jiayi_aijia @li9292 @cgnot996 @TATALAB_AI @ai_xiaomu @AdrianPunk115 佳一也来吗！太好了☺️
+
+## 2026-11-26 09:28 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125763638011261204
+- 是否有全文：是（post.text）
+
+@cgnot996 鼠标点冒烟了
+
+## 2026-11-26 10:05 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125772948728586357
+- 是否有全文：是（post.text）
+
+@gelen5_young 在庞大体系中创新的难度无异于革命
+
+## 2026-11-26 10:09 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125773806581244327
+- 是否有全文：是（post.text）
+
+@gelen5_young 组织的问题 vs 个人的问题
+
+## 2026-11-26 10:40 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125781670351827000
+- 是否有全文：是（post.text）
+
+@Mileson07 牛逼🐮
+
+## 2026-11-26 11:09 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125788981824786473
+- 是否有全文：是（post.text）
+
+@qizong007 @li9292 @cgnot996 @TATALAB_AI @ai_xiaomu @AdrianPunk115 周末见呀！！
+
+## 2026-11-26 11:19 北京时间 · 回复 · 赞 4
+- 链接：https://x.com/bbkirstry/status/2125791423715066070
+- 是否有全文：是（post.text）
+
+@siwusuAI @li9292 @cgnot996 @TATALAB_AI @ai_xiaomu @AdrianPunk115 有机会来找你们玩！
+
+## 2026-11-26 11:28 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125793884647370884
+- 是否有全文：是（post.text）
+
+@Aaljft6 诶！你是？
+
+## 2026-11-26 11:31 北京时间 · 引用帖 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125794574794899595
+- 是否有全文：是（post.text）
+
+诶？ https://t.co/fxZKSmllql
+
+引用：https://x.com/i/status/2125779409177374860
+
+## 2026-11-26 11:31 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125794619426533871
+- 是否有全文：是（post.text）
+
+@MaiYangAI @poteto 好有意思 这是什么
+
+## 2026-11-26 12:22 北京时间 · 长线程 · 赞 888
+- 链接：https://x.com/bbkirstry/status/2125807400301342968
+- 是否有全文：是（post.text）
+
+### 1. 2026-11-26 12:22 北京时间 · https://x.com/bbkirstry/status/2125807400301342968
+
+卧槽！！！你跟我说这是Claude做的PPT😧
+帅得我说不出话。。
+
+https://t.co/mRGkvN4u5e
+
+### 2. 2026-11-26 16:39 北京时间 · https://x.com/bbkirstry/status/2125872037889729001
+
+出处是 @fluxxrider  一直不知道作者所以漏了署名，抱歉！！真的太帅了啊啊
+https://t.co/XwHNDR60SD
+
+### 3. 2026-11-26 17:01 北京时间 · https://x.com/bbkirstry/status/2125877483534967003
+
+https://t.co/DfApbqEyDg
+
+### 4. 2026-11-26 17:18 北京时间 · https://x.com/bbkirstry/status/2125881775813771522
+
+@fluxxrider 视觉效果 录屏来自 @cgnot996  ：
+https://t.co/Di18YnAPzq
+
+### 5. 2026-11-26 17:22 北京时间 · https://x.com/bbkirstry/status/2125882813346173378
+
+@fluxxrider @cgnot996 卧槽！我才注意到原来是灰度到了opus 5.6吗。。😧
+ https://t.co/A1PZa5QYph
+
+## 2026-11-26 12:34 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125810507181588725
+- 是否有全文：是（post.text）
+
+@Khazix0918 老师，我觉得我好像对于GPT的chat模式的使用也有一些理解，但我至今还没有办法讲清楚
+
+以及我蒸馏自己做的「赛博小晚」认知思考skill，也是通过跟AI对话得出的：  https://t.co/6wDEkK6zsB 但我至今无法用语言讲清楚我是怎么做的，我觉得我升级3.0的路上卡在一个技术难关
+
+https://t.co/N7WUuJTAOw
+
+引用：https://x.com/i/status/2124469502473896206
+
+## 2026-11-26 12:47 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125813648543334714
+- 是否有全文：是（post.text）
+
+@yaohui12138 脑瓜子嗡嗡的
+
+## 2026-11-26 13:35 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125825742957367717
+- 是否有全文：是（post.text）
+
+@Saccc_c 帅得头皮发麻
+
+## 2026-11-26 13:57 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125831335113879771
+- 是否有全文：是（post.text）
+
+@Jackywxsz 真的很夸张
+
+## 2026-11-26 14:16 北京时间 · 长帖 · 赞 36
+- 链接：https://x.com/bbkirstry/status/2125836056675352921
+- 是否有全文：是（note_tweet）
+
+请神上身，给Claude的原提示词：
+
+做一个关于人工智能未来、本质上是关于“智能爆炸”的演示文稿。你可以彻底抛开锚定偏见，就像“事情真的会变得极其疯狂，因为现实就是如此”。我希望这是你见过的最精巧、最令人惊叹、最疯狂的演示，各种图形、转场，任何你想用的都可以。我相信你能把它做得非常惊艳，因为你有品味，也有这个能力。祝你好运，Claude。
+
+## 2026-11-26 15:47 北京时间 · 引用帖 · 赞 22
+- 链接：https://x.com/bbkirstry/status/2125858992274768156
+- 是否有全文：是（post.text）
+
+刚才好奇拿枯白老师 @Kubai087 这个 Skill 试着给自己的工作台跑了 6 个小图标！动起来好可爱啊哈哈哈哈哈
+
+虽然我不做产品，但我知道UI的细节还是很重要的！
+转给最近在用 AI 搓网页和产品的朋友～ https://t.co/9hYG2MOeje https://t.co/Idy0Us4CIw
+
+引用：https://x.com/i/status/2125808746047971329
+
+## 2026-11-26 16:04 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125863297350357143
+- 是否有全文：是（post.text）
+
+@Kubai087 可爱捏！！
+
+## 2026-11-26 16:37 北京时间 · 回复 · 赞 6
+- 链接：https://x.com/bbkirstry/status/2125871441988186237
+- 是否有全文：是（post.text）
+
+@fluxxrider Sorry @fluxxRider !! I should have credited you just now — that was on me. This PPT is insanely good. Huge respect🥺🍻
+
+## 2026-11-26 17:00 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125877349938090322
+- 是否有全文：是（post.text）
+
+@situking @fluxxrider 感觉小朋友越来越nb了 逆天！！
+
+## 2026-11-26 17:05 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125878515568636170
+- 是否有全文：是（post.text）
+
+@BystAnd3rs @fluxxrider 用不上Claude的我急的团团转 😭
+
+## 2026-11-26 17:42 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125887826357321926
+- 是否有全文：是（post.text）
+
+@JoshXie1 @fluxxrider 小红书也有了！中国速度
+
+## 2026-11-26 18:25 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125898854700892428
+- 是否有全文：是（post.text）
+
+@jackzhang123vip 据说是灰度到了opus5.6 🤔
+
+## 2026-11-26 19:18 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125912067375063078
+- 是否有全文：是（post.text）
+
+@KinGao476942 @qoder_ai_ide 需求很紧急，我们都是很认真连夜配合做完的，不应该在毫无通知的情况下被刷量，甚至事后态度很不真诚💢
+
+## 2026-11-26 19:30 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125915204173373851
+- 是否有全文：是（post.text）
+
+@VaneAILab @qoder_ai_ide 是的🙂‍↕️
+
+## 2026-11-26 19:55 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2125921404113838270
+- 是否有全文：是（post.text）
+
+@Saccc_c 好可爱！！！
+
+## 2026-11-26 19:56 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125921556476113191
+- 是否有全文：是（post.text）
+
+@Saccc_c 我来顶顶
+
+## 2026-11-26 20:07 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2125924411060728096
+- 是否有全文：是（post.text）
+
+@kinkin443496 @qoder_ai_ide 非常离谱！！！
+
+## 2026-11-26 23:43 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2125978651116331343
+- 是否有全文：是（post.text）
+
+@xin_pai88825 太帅了吧
+
+## 2026-11-27 11:59 北京时间 · 长帖 · 赞 9
+- 链接：https://x.com/bbkirstry/status/2126163929298841737
+- 是否有全文：是（note_tweet）
+
+我觉得AI 带来最大的变化
+是普通人开始有机会重新设计自己的人生
+
+工作、家庭、创造、收入，这些曾经需要反复取舍的东西，如今有了更多兼容的可能。我们可以用更少的时间创造价值，也可以把更多的时间还给生活🍻
+
+喜欢看大家分享交流新的机会和趋势
+希望我们都大力地用 AI 拓展自己的可能性！
+
+引用：https://x.com/i/status/2125875756282564809
+
+## 2026-11-27 12:13 北京时间 · 回复 · 赞 4
+- 链接：https://x.com/bbkirstry/status/2126167431664263287
+- 是否有全文：是（post.text）
+
+@Jackywine 远离那些持续消耗自己的人和事，好好睡觉，收拾自己的生活空间，做一些自己喜欢、能够自主掌控的小事
+
+在拥有充足的心力之后，会重新对世界产生好奇、对生活产生期待，慢慢长出探索和创造的欲望
+
+在这个过程中重新认识自己
+
+## 2026-11-27 12:38 北京时间 · 引用帖 · 赞 8
+- 链接：https://x.com/bbkirstry/status/2126173687300894947
+- 是否有全文：是（post.text）
+
+请帮我添加这个视频号 Bot @bot  https://t.co/o489V158Hw https://t.co/kb9TrHCPFI
+
+引用：https://x.com/i/status/2126134405148373345
+
+## 2026-11-27 13:57 北京时间 · 长帖 · 赞 8
+- 链接：https://x.com/bbkirstry/status/2126193658726896028
+- 是否有全文：是（note_tweet）
+
+AI 世界大战开始了！！！💥
+
+如果 Gemini Bots 的消息属实，Google、OpenAI、xAI 接下来就要在个人 Agent 领域正面交锋了
+
+这场竞争的演变相当于：从模型的智能水平，到用户的注意力、任务执行权，再到长期上下文、工具权限和信任
+
+另外我在思考 ⬇️
+
+Imagine this：未来每个人都拥有自己的常驻 Agent，智能变成一种随时可以调用的资源。那么，如何组织、调度和使用智能，大概率会成为人与人之间新的能力差异🤔
+
+这也是我最近一直在研究认知蒸馏型 Skill 的原因，昨晚研究赛博小晚3.0到半夜4点，damn！我真的要猝死了
+
+一个优秀工程师的工作习惯、一个商业操盘手的判断力、一个创作者的审美与思考方式，这些过去很难被传递的隐性能力，现在都有机会被提取、封装，并被不同的 Agent 调用
+
+知识是开放的，模型会不断进化，平台也会不断更迭，而独立个人长期实践所形成的认知能力，一定有机会成为一种可迁移、可复用、持续生长的数字资产
+
+当巨头们在争夺智能的入口，我们也拥有了更多探索AI使用方式的机会
+
+我们甚至不需要赌哪一家会赢🤣只要积累的能力能够跨越模型和平台，每一次技术进步，都有可能再次加倍放大我们自身的能力！！（当然反之也会是一种极大的困扰
+
+And we're still so early.
+这个时代真的太好玩了！！！
+
+引用：https://x.com/i/status/2125879076632273243
+
+## 2026-11-27 14:19 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126199102396658157
+- 是否有全文：是（post.text）
+
+@OpenRange_ 最最轻量级的启动
+之前跟具身智能的朋友也聊到这块
+
+## 2026-11-27 16:01 北京时间 · 长帖 · 赞 29
+- 链接：https://x.com/bbkirstry/status/2126224892798648516
+- 是否有全文：是（note_tweet）
+
+### 1. 2026-11-27 16:01 北京时间 · https://x.com/bbkirstry/status/2126224892798648516
+
+woc！世界大战继续加码！！
+
+腾讯元宝出品的全新 Personal Agent 小元
+正式开启首批内测体验招募
+
+小微、小豆、小元
+小时代🤣
+
+### 2. 2026-11-27 16:02 北京时间 · https://x.com/bbkirstry/status/2126225101393961399
+
+图源：观猹/特工宇宙 公众号
+
+### 3. 2026-11-27 16:10 北京时间 · https://x.com/bbkirstry/status/2126227226035470378
+
+小元申请https://t.co/7KqX2TjLHN
+
+## 2026-11-27 16:12 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126227601635303470
+- 是否有全文：是（post.text）
+
+@double_burger_2 消消乐
+
+## 2026-11-27 16:23 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126230326578204978
+- 是否有全文：是（post.text）
+
+@cgnot996 各自为战🙂‍↔️
+
+## 2026-11-27 16:26 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126231218891231337
+- 是否有全文：是（post.text）
+
+@EianLu 哪家的啊哈哈哈哈哈😧美图秀秀？
+
+## 2026-11-27 16:26 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126231294023737446
+- 是否有全文：是（post.text）
+
+@OpenRange_ hhhh
+
+## 2026-11-27 16:27 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126231476178178133
+- 是否有全文：是（post.text）
+
+小晚不是AI 🙂‍↔️🫠😅
+
+## 2026-11-27 16:33 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126233029207359925
+- 是否有全文：是（post.text）
+
+@LucienAIlab 等内测情况看看👀
+
+## 2026-11-27 16:39 北京时间 · 帖子 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126234448782041417
+- 是否有全文：是（post.text）
+
+@danta_aigc 我才反应过来 小美是美团吗 小里是谁 阿里？
+
+## 2026-11-27 16:59 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126239421628645448
+- 是否有全文：是（post.text）
+
+@danta_aigc 小米！名子上引领潮流 👻 
+
+一锅大乱炖，决战紫禁之巅
+
+## 2026-11-27 17:24 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126245677802131873
+- 是否有全文：是（post.text）
+
+@caravfxaigc 打起来
+
+## 2026-11-27 17:24 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126245812804161656
+- 是否有全文：是（post.text）
+
+@xiaokaBuddy 1个人8个pa 😅😉
+
+## 2026-11-27 18:51 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2126267743595024505
+- 是否有全文：是（post.text）
+
+@lifesinger 千万不要相信自媒体的话hhhhhhhhh
+
+## 2026-11-27 19:53 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126283363468394755
+- 是否有全文：是（post.text）
+
+@tenryuchin 主包还没有成功拿下抖音，目前只有1000粉，不好意思写
+
+## 2026-11-27 22:01 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126315476460744739
+- 是否有全文：是（post.text）
+
+@fng958075918031 下午是好的
+
+## 2026-11-27 22:02 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126315644614496687
+- 是否有全文：是（post.text）
+
+@0xYuanwz 下午是好的
+
+## 2026-11-27 22:21 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126320437235970386
+- 是否有全文：是（post.text）
+
+@QCTCH 我们一定会越来越好的！
+
+## 2026-11-27 22:32 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126323278667256004
+- 是否有全文：是（post.text）
+
+@QCTCH 万事皆是上上签🥳
+
+## 2026-11-27 23:40 北京时间 · 帖子 · 赞 26
+- 链接：https://x.com/bbkirstry/status/2126340341074931716
+- 是否有全文：是（post.text）
+
+临时起意在反重力里用Gemini Neon试着做了一下代码动画，刚好可以科普目前比较主流的 Personal Agent 
+
+感觉 AI 做视频还有好多玩法和技巧可以慢慢摸索，依然是没用上Opus 5.5的一天，好馋啊。。。🫠
+
+完整视频：https://t.co/PgrSYcBjDQ
+#哔哩哔哩AI https://t.co/vLm8H3B1ok
+
+## 2026-11-28 00:21 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126350756420919600
+- 是否有全文：是（post.text）
+
+@MarkBaii 真的吗 我感觉他自己配乐配的好开心啊🥹
+
+## 2026-11-28 00:28 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126352473610965280
+- 是否有全文：是（post.text）
+
+@MarkBaii 发了狠了忘了情了🫠
+
+## 2026-11-28 12:30 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126534204804780267
+- 是否有全文：是（post.text）
+
+@ChloeGalaxyKD 嘿嘿我做了个AIGC的动画！待会儿发
+
+## 2026-11-28 14:39 北京时间 · 引用帖 · 赞 8
+- 链接：https://x.com/bbkirstry/status/2126566627114438799
+- 是否有全文：是（post.text）
+
+哈哈哈哈哈哈哈哈哈哈哈
+和 @cgnot996 @ama_huangama 
+以一种神奇的方式联动了！！！！🏎️
+
+好有创意啊😭😭
+我怎么就想不到还可以这样！🥲
+建议开启AI博主大乱斗，自己申请植入，全民联机hhhhhh
+
+但是这又说明了什么，个人IP形象还是得做啊朋友们！😉 https://t.co/sYFsN6ZP7a
+
+引用：https://x.com/i/status/2126562287314207101
+
+## 2026-11-28 14:55 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126570614001672277
+- 是否有全文：是（post.text）
+
+@cgnot996 太帅了吧
+
+## 2026-11-28 15:22 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126577369045672120
+- 是否有全文：是（post.text）
+
+@AllanHan_ZQ86 还得是豆姐
+
+## 2026-11-28 15:53 北京时间 · 引用帖 · 赞 563
+- 链接：https://x.com/bbkirstry/status/2126585158572871685
+- 是否有全文：是（post.text）
+
+什么？😧一键下载各个社媒平台的视频？
+
+而且这个作者才​14岁？？啊？！
+那我可要开蒸了。。。！！！
+
+GitHub 仓库：https://t.co/y1n1jiCeh2 https://t.co/Y8qwIeCdxF
+
+引用：https://x.com/i/status/2126583398101897672
+
+## 2026-11-28 16:39 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126596849884930412
+- 是否有全文：是（post.text）
+
+@solllin 感谢！！🙏🏻
+
+## 2026-11-28 17:10 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126604643430203462
+- 是否有全文：是（post.text）
+
+@qingj1314 新脑子真好用啊！！
+
+## 2026-11-28 22:06 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126679059170308429
+- 是否有全文：是（post.text）
+
+@Youzheng931127 9岁小朋友都吊打我了 14岁不是很正常
+
+## 2026-11-28 22:15 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126681317064794413
+- 是否有全文：是（post.text）
+
+突然想起来提醒一下🔔
+Stars点点🌟
+支持优质创作者！谢谢大家～🥳🥳
+
+## 2026-11-29 11:33 北京时间 · 长帖 · 赞 258
+- 链接：https://x.com/bbkirstry/status/2126882244778422445
+- 是否有全文：是（note_tweet）
+
+赛博小晚 3.0 正式上线！！！🥣✨
+
+欢迎给你的 Personal Agent 装上一个更聪明、更可靠的思考大脑🧠
+
+经过三个月的内测与重构，3.0 主要做了三件事：
+
+① 更懂需求
+不用写复杂的 Prompt，直接把脑子里的乱麻丢给它就行！简单的事直给，复杂的事帮你理清需求、拆解问题、推进执行。
+
+② 更有判断力
+帮你找到真正卡住的点，把时间、精力和代价算清楚，判断什么值得做、什么干脆砍掉！
+
+③ 更可靠
+拿不准的先调工具核实，有反证就当场重算；配合你自己的 Agent 调用飞书、日历、笔记、浏览器等工具，从想清楚一路走到落地🚀
+
+过去几年，我一直负责做品牌内容增长操盘、团队统筹和商业诊断，成功孵化运营过千万量级的IP和垂类赛道TOP3的品牌，很擅长从一团乱麻里找到关键变量，做判断、做减法，再把事情推进下去
+
+昨天冯骥老师关于「后 AI 时代」的文章也让我很有感触：当AI协作的执行成本越来越低，理解需求、判断决策的能力反而变得更加重要
+
+而我也见过太多朋友的困惑和盲区，于是这几个月，我一直在把这些真实实践里的思考方式，蒸馏成可以跨模型、跨平台使用的 Skill，把我这么多年积累的认知和经验，变成大家都能用上的能力🍻
+
+接下来，是 personal agent 的时代
+作为 #WayToBot 社区联合发起人，开源赛博小晚3.0给所有使用 Personal Agent 的朋友们，希望我们都用 AI撬动更大的杠杆！！
+
+AI 已经能帮我们做更多事情，接下来它应该学会如何帮我们做出更高效的更优解
+
+已经安装过 2.0 的朋友，直接让你的 Agent 跑下面这行命令确认覆盖就能升级（旧版会自动备份）：
+npx github:cyberxiaowan/cyber-xiaowan
+
+还没安装的朋友也欢迎体验！！
+支持 Codex、Claude Code、Antigravity、Cursor、Qoder、Grok Build，另提供 Bot ZIP 版本
+
+https://t.co/ATmJcf2vSb
+小晚不在，但又无处不在🥣✌️
+#WayToBot
+
+## 2026-11-29 11:38 北京时间 · 回复 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2126883371313971429
+- 是否有全文：是（post.text）
+
+@qingj1314 🥰 帅！期待我们的新工具上线！
+
+## 2026-11-29 11:42 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126884399430181335
+- 是否有全文：是（post.text）
+
+@zi_xiang5806 🥺 爱你！
+
+## 2026-11-29 11:44 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2126884973005377952
+- 是否有全文：是（post.text）
+
+@Sunkeke_AI 🫶🏻直接更新就可以使用啦～
+
+## 2026-11-29 11:44 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126885029146239395
+- 是否有全文：是（post.text）
+
+@nbybxh 冲啊
+
+## 2026-11-29 11:44 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126885054630731976
+- 是否有全文：是（post.text）
+
+@double_burger_2 谢谢！
+
+## 2026-11-29 11:56 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126887949690446267
+- 是否有全文：是（post.text）
+
+@MaiYangAI 谢谢哥！一起把WayToBot做大做强！👻🥳
+
+## 2026-11-29 12:01 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126889262528540917
+- 是否有全文：是（post.text）
+
+@OpenRange_ 🫶🏻🥳
+
+## 2026-11-29 12:01 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126889354060824823
+- 是否有全文：是（post.text）
+
+@PotatoFishCurry 学！学无止境！
+
+## 2026-11-29 12:14 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126892516624708078
+- 是否有全文：是（post.text）
+
+@daodao166888 @bot 卧槽！你是会用的！！
+
+## 2026-11-29 12:20 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126894157239353786
+- 是否有全文：是（post.text）
+
+@Czgbrai 要保护我们的注意力！👻
+
+## 2026-11-29 12:28 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126896088129155400
+- 是否有全文：是（post.text）
+
+@alice_showmore 希望她以后更聪明地给你打下手！👻
+
+## 2026-11-29 12:45 北京时间 · 长帖 · 赞 33
+- 链接：https://x.com/bbkirstry/status/2126900302490321021
+- 是否有全文：是（note_tweet）
+
+### 1. 2026-11-29 12:45 北京时间 · https://x.com/bbkirstry/status/2126900302490321021
+
+杭州的AI氛围真的太浓厚了🤣
+
+杭州GrokBot Meetup从最开始200人，已经变成现在的千人场！！！太夸张了
+真 · Personal Agent时代
+
+欢迎找我玩！大家待会儿见！🍻🥳
+
+### 2. 2026-11-29 21:48 北京时间 · https://x.com/bbkirstry/status/2127036932932972600
+
+中国杭州牛逼！
+GrokBot 社区牛逼！
+WaytoBot 牛逼！
+Chinese X 牛逼！ https://t.co/wO5H21y8Cf
+
+## 2026-11-29 13:10 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126906540158603486
+- 是否有全文：是（post.text）
+
+@ALSK_ai 哇～～☺️
+
+ps 新头像好帅！
+
+## 2026-11-29 14:19 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126924082067526018
+- 是否有全文：是（post.text）
+
+@qifenglelelelel @bot 👂 效果如何
+
+## 2026-11-29 14:20 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126924230306807839
+- 是否有全文：是（post.text）
+
+@iCosint 我出发了我出发了
+
+## 2026-11-29 15:02 北京时间 · 引用帖 · 赞 11
+- 链接：https://x.com/bbkirstry/status/2126934729769521419
+- 是否有全文：是（post.text）
+
+所有的工具，应当服务于我
+所以它们必须极致地了解我本身
+这才是Personal Agent对于人的意义与价值
+
+期待吧！我们的作品即将登场👻 https://t.co/j0T9t7oq5f
+
+引用：https://x.com/i/status/2126925690243313959
+
+## 2026-11-29 17:58 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2126979142277316926
+- 是否有全文：是（post.text）
+
+@chuangluai 啊啊 我太忙了 现场人太多了
+
+## 2026-11-29 19:17 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2126998949315944809
+- 是否有全文：是（post.text）
+
+@oh_Roach 我在场边啊啊啊
+
+## 2026-11-29 20:08 北京时间 · 长帖 · 赞 119
+- 链接：https://x.com/bbkirstry/status/2127011773597565400
+- 是否有全文：是（note_tweet）
+
+### 1. 2026-11-29 20:08 北京时间 · https://x.com/bbkirstry/status/2127011773597565400
+
+wtf！才发现我的 Obsidian 不知不觉已经涨到 18 个 G 了🫠 
+
+彻底重构了一遍，我的新工作流无敌了
+完美解放生产力！！！
+
+思路：用反重力、Obsidian、YouMind、Ego Lite、飞书和微信，搭一套让 AI 每天主动干活的极简工作流🥣😆
+
+核心做法：大文件留在本地，只让 AI 去读 Obsidian 里最轻的几张摘要卡，剩下的交给 Agent 按链路自己去采集、处理和传递消息
+
+大部分繁杂工作让 AI 在后台自己跑完，我每天最后只需要处理和检查最轻量化的 to-do list、可直接发布的选题、日常事项，还有商务和稿件合作的提醒
+
+如果你平时高频用 AI 但是越用越乱，这套思路不挑工具，欢迎直接抄我的作业！
+
+完整思路：https://t.co/Ocldhi4gdh
+#哔哩哔哩AI
+
+### 2. 2026-11-29 20:09 北京时间 · https://x.com/bbkirstry/status/2127012020256129088
+
+里面帮我滤掉杂音、做日常判断的主脑，就是刚更新的赛博小晚 3.0 
+
+详细更新和安装看早上这条，装进你常用的 AI Agent，就能配合这套工作流一起跑起来
+ https://t.co/037QBLYje1
+
+## 2026-11-29 20:37 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127019103991034074
+- 是否有全文：是（post.text）
+
+@meow2149 认知型Skill其实很难做🫠我思考和迭代了好几个月
+
+## 2026-11-29 20:41 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127020059591926239
+- 是否有全文：是（post.text）
+
+@Mchan997 提醒我了 @cgnot996 铁柱哥！
+来更新bot站了！！
+
+## 2026-11-29 20:50 北京时间 · 引用帖 · 赞 41
+- 链接：https://x.com/bbkirstry/status/2127022498512617708
+- 是否有全文：是（post.text）
+
+更新第一天的排面！！💥
+直接登陆 GrokBot杭州千人场大屏！
+谢谢 @ai_xiaomu 小木哥推荐！🥳🥳
+
+欢迎体验赛博小晚～
+完美适配AI自媒体创作者/AI博主/OPC的朋友，最棒的personal agent思考大脑🧠 https://t.co/3rcHtrJY9j https://t.co/ExMdhOHF7r
+
+引用：https://x.com/i/status/2126882244778422445
+
+## 2026-11-29 20:51 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127022610794078406
+- 是否有全文：是（post.text）
+
+@QCTCH @qingj1314 冲！
+
+## 2026-11-29 21:31 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127032662485573753
+- 是否有全文：是（post.text）
+
+@harrisonitsme @ai_xiaomu 又幸福了嘿嘿😈
+
+## 2026-11-29 21:31 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127032685470306746
+- 是否有全文：是（post.text）
+
+@oh_Roach @ai_xiaomu 都是大佬
+
+## 2026-11-29 21:31 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127032794056683860
+- 是否有全文：是（post.text）
+
+@oh_Roach 开干！
+
+## 2026-11-29 21:44 北京时间 · 回复 · 赞 17
+- 链接：https://x.com/bbkirstry/status/2127035981606039939
+- 是否有全文：是（post.text）
+
+@cgnot996 @li9292 杭州牛逼！
+中国的 Grok Bot 社区牛逼！
+WaytoBot 牛逼！
+Chinese X is 牛逼 🚀
+
+## 2026-11-29 21:55 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2127038809326125282
+- 是否有全文：是（post.text）
+
+@xhymeishi @AdrianPunk115 @Li665508Li @jackzhang123vip @ai_xiaomu 漂亮又可爱的小黄油！🥳🥰
+
+## 2026-11-29 22:39 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127049857609470290
+- 是否有全文：是（post.text）
+
+@jackzhang123vip 谢谢梦老师！
+
+## 2026-11-29 22:40 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2127050088761737610
+- 是否有全文：是（post.text）
+
+@leaf_sanren @cgnot996 @li9292 @AdrianPunk115 @ai_xiaomu @czzzzzzJ_ @Li665508Li @Jackywxsz @jackzhang123vip @TuyetloanP81840 @TATALAB_AI @tanglele0318 @xhymeishi 太帅了叶老师！
+
+## 2026-11-29 23:05 北京时间 · 引用帖 · 赞 16
+- 链接：https://x.com/bbkirstry/status/2127056303583629814
+- 是否有全文：是（post.text）
+
+梅开二度！😆✌🏻
+@hanksen26 又出一篇抖音精选～
+
+如果你不信我对自媒体的热点敏感度，那我不要跟你说话👻 https://t.co/IEhqzbsW2t
+
+引用：https://x.com/i/status/2127055069422268775
+
+## 2026-11-29 23:31 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127062834853097835
+- 是否有全文：是（post.text）
+
+@hanksen26 加油！！
+
+## 2026-11-30 00:18 北京时间 · 回复 · 赞 4
+- 链接：https://x.com/bbkirstry/status/2127074724786425984
+- 是否有全文：是（post.text）
+
+@jackzhang123vip @cgnot996 @lijiuer9888 @leaf_sanren @AdrianPunk115 @ai_xiaomu @jev_chat 太帅了😭喜欢线下！
+
+## 2026-11-30 00:35 北京时间 · 回复 · 赞 9
+- 链接：https://x.com/bbkirstry/status/2127078964036604028
+- 是否有全文：是（post.text）
+
+@AdrianPunk115 @cgnot996 @ai_xiaomu @jackzhang123vip @Li665508Li @leaf_sanren @tanglele0318 @xhymeishi @czzzzzzJ_ @jev_chat @li9292 @TuyetloanP81840 看完推特主页合照，爱上了Duo😭
+Duang大一个主页好有排面
+
+## 2026-11-30 00:41 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127080430033932640
+- 是否有全文：是（post.text）
+
+@dsdsdasd10 @ai_xiaomu Workbuddy 是工具，赛博小晚是给你的工具配个好用的脑子理解你的任务
+
+## 2026-11-30 00:44 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2127081319977062492
+- 是否有全文：是（post.text）
+
+@Jiayi_aijia @AdrianPunk115 @fuxiucoding 明天见！！🥰
+
+## 2026-11-30 01:30 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127092836260786402
+- 是否有全文：是（post.text）
+
+@wenyunext 你的bot出生在罗马（不是
+
+## 2026-11-30 08:10 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127193543890637020
+- 是否有全文：是（post.text）
+
+@Li665508Li @xhymeishi 笑死我了
+
+## 2026-11-30 09:08 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127208117125656814
+- 是否有全文：是（post.text）
+
+@ai_goge 对滴
+
+## 2026-11-30 09:24 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127212052955746788
+- 是否有全文：是（post.text）
+
+@meow2149 谢谢认可！
+
+## 2026-11-30 09:24 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127212101907497267
+- 是否有全文：是（post.text）
+
+@TanZeng1021 谢谢老板！
+
+## 2026-11-30 09:24 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127212177505603668
+- 是否有全文：是（post.text）
+
+@solllin 难倒我了，我去补习一下
+
+## 2026-11-30 09:24 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127212198191854044
+- 是否有全文：是（post.text）
+
+@QCTCH 冲！
+
+## 2026-11-30 09:36 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127215269160579579
+- 是否有全文：是（post.text）
+
+@ChaoSpacecallum 加油Callum！！有什么可以支持的可以跟我讲🫂
+
+## 2026-11-30 10:42 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2127231705715241216
+- 是否有全文：是（post.text）
+
+@PotatoFishCurry @cgnot996 @jackzhang123vip 线下太好玩啦！！
+
+## 2026-11-30 10:44 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127232334097473999
+- 是否有全文：是（post.text）
+
+@xmmxovo 太酷了！！！
+
+## 2026-11-30 10:45 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127232415907393549
+- 是否有全文：是（post.text）
+
+@Astronaut_1216 我就说 吊炸了
+
+## 2026-11-30 10:46 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127232708497789426
+- 是否有全文：是（post.text）
+
+@cgnot996 @elonmusk 进可攻退可守
+能成大事的人都ego伸缩自如🤣
+
+## 2026-11-30 10:46 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127232859698233564
+- 是否有全文：是（post.text）
+
+@Li665508Li @xhymeishi 原来你没抓我是不好意思啊！damn 我也是社恐我昨天站在那里其实发抖 🫠
+
+## 2026-11-30 10:59 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127235920244146544
+- 是否有全文：是（post.text）
+
+@AdrianPunk115 不好用就来砍我（
+
+## 2026-11-30 10:59 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127236039026847891
+- 是否有全文：是（post.text）
+
+@tanglele0318 我自己也是这么用的！
+
+## 2026-11-30 11:40 北京时间 · 引用帖 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2127246251855057192
+- 是否有全文：是（post.text）
+
+好开心！！！
+为Chinese X的氛围感到骄傲！❤️
+又和大家见面吃饭了～👻和大家交流总是学到很多，感觉知识疯狂进入我的脑子
+
+Ps：再次介绍 柚总
+@ShengzheSeanxu 
+我以后的老板，欢迎follow 😉
+
+12月正式开始All in AI，启动一些小项目！
+以后要为自己打工了，冲啊！！！ https://t.co/bEm1fiOFdF
+
+引用：https://x.com/i/status/2127068516805456352
+
+## 2026-11-30 13:36 北京时间 · 回复 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2127275676478877796
+- 是否有全文：是（post.text）
+
+@ArtistZhou @li9292 @cgnot996 太酷了！！
+
+## 2026-11-30 15:38 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127306143018139680
+- 是否有全文：是（post.text）
+
+@TATALAB_AI 帅炸了！！
+
+## 2026-11-30 16:18 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127316378185347188
+- 是否有全文：是（post.text）
+
+@Russell3402 卧槽这么帅
+
+## 2026-11-30 20:08 北京时间 · X Article · 赞 32
+- 链接：https://x.com/bbkirstry/status/2127374231927398831
+- 是否有全文：是（article.plain_text）
+
+### 1. 2026-11-30 20:08 北京时间 · https://x.com/bbkirstry/status/2127374231927398831
+
+上周突然在小红书刷到迪士尼1951 年唐老鸭的经典老短片 《Corn Chips》——就是松鼠和唐老鸭抢爆米花那集🍿，再加上最近刷到的迪士尼 @Disney 圣诞概念片，突然让我这个潮玩人特别想做一条圣诞小动画！！
+同时我又看到这几天大家都在测刚上线的 MAGI-2，想到我们做潮玩内容经常会用多图做定格动画：
+假设我用 GPT 生图，再丢给这个模型，效果会怎么样呢？
+转头我就去用 Renoise 把这个念头落地了
+
+没想到真的给我生成了！！！
+没学建模，也没做白模，竟然就是靠我平时常用的 AI 工具串起来，熬了一晚做出了这条 56 秒的水彩手绘默片《在圣诞节到来之前》
+非常治愈，好多朋友都来跟我说在小红书刷到了！我一个文科生竟然也能做出动画了，忍不住循环看了好多遍🎄✨😭
+
+于是我决定出这篇教程，把从如何描述灵感、策划分镜、锁死画风到上 Renoise + MAGI-2 出片、审片配乐和避坑的完整过程整理出来，并且每一步怎么跟 AI 沟通、能直接抄的提示词和指令我都放进去了！
+如果你也是完全不会代码，不懂各种工具的文科生，欢迎直接借鉴我的思路，就可以做出属于自己的创意动画！
+👉‼️Renoise下载/体验🔗：https://renoise.onelink.me/Gxyb?pid=xcom&c=bbkirstry-livia-202611&af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dbbkirstry-livia-202611
+
+01 动手之前，先定“核心主旨”
+做视频跟做内容，是本质上都属于「表达」。
+制作之前一定要想清楚：
+我这条内容想要表达什么，想带给别人什么信息？
+
+我做《在圣诞节到来之前》，核心想表达的其实就一句话：
+「有些快乐，从我们期待的那一刻就开始了。」
+故事是一只成年的小熊在下班回家的路上，偶然被一扇玩具橱窗点燃童心，回忆起小时候的自己，意识到圣诞节快来了，于是买好礼物、回家兴致勃勃写贺卡、包礼物，最后镜头推向墙上日历才发现——原来才 11 月 28 日。
+圣诞节还很遥远，但光是期待它，我就已经很幸福了！！
+
+视觉和声音我也提前明确了自己想要的风格，全片避开现代 3D 渲染和冰冷的数字特效：
+画面风格：融合《艾特熊和赛娜鼠》那种温暖松弛的欧洲水彩绘本感，加上 1930s–1950s 迪士尼黄金时期的手绘赛璐珞弹性表演，保留纸张纹理和复古印刷色调；
+声音形式：参考迪士尼的经典动画。全片无对白、无旁白，做一部 56 秒的绘本默片，只留轻柔贴耳的物件拟音和复古圣诞钢琴，像真实的生活片段一样；
+藏在细节里的致敬与彩蛋：一共致敬了 6 部我很喜欢的作品——《坚定的锡兵》、1951 年唐老鸭爆米花短片《Corn Chips》、《真爱至上》的手写卡片告白、《小鬼当家》的捧脸表情、《雪人》和《小王子》；
+还在片子里埋了 5 处前后呼应（同一扇玩具橱窗、鼻尖上的爆米花、童年与成年时的电视机等等）。
+
+ 
+02 第一步：先跟 GPT 把第一版分镜聊出来
+定好主题和风格之后，我还是决定直接跟 ChatGPT 把故事和镜头节奏聊出来，确定好（虽然最近 GPT 降智了，我真的好难过😭
+我直接把上面这些零散灵感和想致敬的彩蛋丢给它，一起磨出了第一版导演构思和分镜表。这是我给到它的需求：
+「我想做一个 50 秒左右的复古水彩手绘圣诞默片，主角是一只小熊，主题是‘圣诞节还没到，但期待本身已经让人快乐’。不用 3D 质感，参考《艾特熊和赛娜鼠》和 1940 年代手绘动画。先别写英文 Prompt，跟我把故事拆成 5–6 个有情绪转折的镜头，标出每一镜的画面变化、动作和声音。」
+
+ 
+分镜跑出来之后，一定要自己顺一遍情绪对不对！！
+因为平时在公司里，我就会对画面和叙事的表达抠得比较细，所以在过程中我也打磨了很多次。🫠
+第一版做完总觉得差了点意思，第二天回家重新调了两三版叙事顺序，比如把改成「先画圣诞贺卡，再包礼物」，比如加上了一些回忆的边框特效。
+整条片子都在很克制地描述那种满心期待的节奏，这才终于符合我最开始对这部影片的想象！！
+
+03 第二步：先出齐 24 帧关键画面，把画风和角色锁死
+我没有做过视频，但我发现大家做视频的时候都会吐槽抽卡这件事，我就知道生成视频一定是很容易不稳定的。
+尤其手绘水彩风格，最容易出现的问题就是生成着换了画风，所以故事脚本定下来之后我又跟他先明确了每一张出图的效果。
+
+我先在反重力里用同一套风格前缀，把整套 24 帧关键画面 一次性出齐：
+先定死一张最满意的圣诞水彩街景和小熊形象，再顺着分镜把每一镜的关键动作画面全部对齐。哪一帧比例或表情看着别扭，图片阶段就直接改掉——这一步试错成本最低，能省掉后面一大半浪费掉的积分。
+当然，你也不一定要用反重力，像 ChatGPT 的 Image 2 其实生图效果也很好！
+
+顺手把我这次用的复古手绘风格前缀词贴出来，想做同款绘本感的朋友可以直接拿去用：
+Hand-drawn cel animation, 1940s golden age cartoon style, watercolor background, warm vintage print colors, rubber-hose character animation, squash and stretch, no 3D rendering, no modern digital effects, slight paper texture overlay, warm nostalgic color grading
+ 
+ 
+
+04 第三步：导入 Renoise，用 MAGI-2 生成 1080p 片段
+关键帧和分镜脚本全部备齐之后，直接导入 Renoise，选刚上线的 MAGI-2 模型跑图生视频（1080p）。
+ 
+这一步跑完，有两个地方让我觉得非常惊喜：
+复古水彩的手绘感接得很稳
+以前我跑 AI 动画偶尔会冒出一种诡异感——人物突然变形、动作僵硬或者纸张质感糊成 3D。这次把水彩关键帧和故事喂给 MAGI-2，小熊的弹性动作、橱窗暖黄光的扩散、雪花飘落的节奏都很自然，真的有种「画在纸上的东西活过来了」的感觉。
+性价比把试错压力降下来了
+跑视频模型积分一向不便宜，我平时用 AI 又有点抠哈哈哈——MAGI-2 本身就比 Seedance 2.5 便宜一大截，同样跑 MAGI-2，在 Renoise 上还比 Higgsfield 更便宜。不用心疼单次生成的积分，才敢放开手脚多跑几版，去挑小熊最可爱、举牌和爆米花彩蛋最自然的那一秒😭
+
+05 第四步：审片、配乐，以及我顺手踩的一个小坑
+视频片段跑完拼出粗剪后，我直接丢给 Codex 当剪辑审片员——让它检查整体画面顺序，把拖沓、衔接别扭的镜头挑出来删减重排，省了很多反复盯时间轴的精力。
+配乐这块顺手给大家一个小提醒：
+因为我手头刚好有别的音效工具会员，做完画面就直接切出去配了物件拟音和圣诞钢琴曲。成片发完跟 Renoise 的朋友聊起来才知道，Renoise 的 Agent 本身就自带配乐功能！！！😧
+不仅能直接给成片配乐，还能反过来根据你喜欢的音乐去生成视频画面
+尤其是做品牌宣传片或卡点氛围短片，完全不用切出去折腾，直接在 Renoise 里面一站式搞定就行，以后再也不用充别的会员了
+
+06 其他避坑经验 + 给 Personal Agent 玩家的进阶玩法
+整条 56 秒短片跑下来，总结 3 条最实在的经验：
+先用图片锁风格，再投视频积分：直接拿纯文字去试画风，先出关键帧确认质感，再进图生视频最省钱。
+单段视频控制在 5–8 秒：这是目前最稳、性价比最高的区间，太长容易动作崩坏；不满意的话单独重跑那 1 段就行了，不影响整条片子。
+高难度转场拆两段做：像“成年倒影变成童年”“连续多动作表演”这种，别指望一次生成到位，拆成两段首尾帧再加剪辑叠化，成功率高很多
+
+如果你平时也在用 Claude Code、ChatGPT 或 Antigravity 这类 Personal Agent，Renoise 还有两个特别省事的进阶用法：
+可视化画布（Canvas）：整条短片的脚本、参考图和生成节点全部摊在一张画布上，哪一镜想微调直接对着节点重跑，改稿不会乱套，拿去跟团队对齐分镜也很直观。
+Renoise MCP：接上之后，连“复制脚本、切网页、传素材”都能省掉。在 GPT 或 Claude Code 里聊完创意细节，直接发一句：
+「按我们刚定好的圣诞小熊分镜和节奏，直接调用 Renoise（MAGI-2 模型）生成对应的 1080p 视频片段，出完把结果整理给我。」
+聊完创意，Agent 自己去操纵 Renoise 出成片——看来以后生视频，真要跟 Renoise 锁死了。
+
+最让我开心的事情就是看到AIGC的模型越来越稳定，生成单价也被 Renoise + MAGI-2 直接打下来了！！
+以后不会技术，不会代码也没关系，哪怕是只会描述想法、写文案、构思画面的文科生，或者 AI 小白，我们都可以尽情地发挥想象力、大胆创作，这一点真的让我很开心！！
+剩下的交给 Renoise！卷起来！！
+
+《圣诞来临之前》的完整 56 秒成片放在转发帖里！
+猜猜我在里面藏了多少个小彩蛋？嘿嘿 :p
+👉 Renoise 体验入口（含 MAGI-2）：https://renoise.onelink.me/Gxyb?pid=xcom&c=bbkirstry-livia-202611&af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dbbkirstry-livia-202611
+海外 Apple ID 注册与付费图文教程（中国大陆苹果商店搜不到，需海外 Apple ID；安卓需海外 Google Play）
+如果你也用这套流程做出了好玩的小动画，欢迎丢到评论区给我看！！
+小晚不在，但又无处不在🥣✌️
+
+### 2. 2026-11-30 22:27 北京时间 · https://x.com/bbkirstry/status/2127409063076225369
+
+想做同款圣诞小动画的，入口在这里 👇
+https://t.co/bCYTQyYI5v
+
+💰 MAGI-2 每秒低至 $0.033，比 Seedance 2.5 便宜一大截，多跑几版挑最可爱的那一秒也不心疼
+🎨 先用关键帧锁画风再生成视频，积分花在刀刃上
+🎄 黑五：年付首年最高 2.1 折，部分套餐 Seedance 2.5 / Wan 3.0 不限量
+⏰ 北京时间 12 月 3 日中午 12 点截止
+
+做出来记得丢回评论区给我看呀 🥣✌️
+
+## 2026-11-30 20:14 北京时间 · 长帖 · 赞 20
+- 链接：https://x.com/bbkirstry/status/2127375744871608712
+- 是否有全文：是（note_tweet）
+
+### 1. 2026-11-30 20:14 北京时间 · https://x.com/bbkirstry/status/2127375744871608712
+
+上周刷到 1951 年唐老鸭经典爆米花短片《Corn Chips》，突然特别想自己也做一个圣诞小动画！！
+
+熬了一晚，用 Renoise + 刚上线的 MAGI-2 做出了这条 56 秒复古水彩手绘默片《圣诞来临之前》🎄✨
+
+以前只能做 IP 策划，现在有了 AI能自己做 IP 小动画了😭好感动555 猜猜我在里面致敬了多少部经典电影、埋了几个小彩蛋？嘿嘿 :p
+
+实测下来 MAGI-2 的手绘质感简直绝了！！
+而且性价比太香了——比 Seedance 2.5 便宜一大截😭同样跑 MAGI-2 在 Renoise 上比 Higgsfield 还要划算！它还带画布、自动配乐和 MCP，聊完创意直接让自己的 Agent 操控出片🚀
+
+从灵感、分镜对话、24 帧锁画风、水彩提示词到避坑指南，完整手记都整理在引用我下面这篇长文里了！
+
+新手小白直接抄作业 👇
+
+### 2. 2026-11-30 22:27 北京时间 · https://x.com/bbkirstry/status/2127409294916345977
+
+56 秒小熊就是在这里做的！🧸 
+想自己做一条的话，戳这里 👇
+https://t.co/bCYTQyYI5v
+
+💰 MAGI-2 一次直出 30 秒 1080P，成本约 Seedance 2.5 的十分之一！
+🎄 黑五年付首年最高 2.1 折，12 月 3 日中午 12 点（北京时间）截止
+
+完整创作手记、分镜对话和水彩风格提示词都在引用的长文里，欢迎无脑抄作业～
+
+## 2026-11-30 20:35 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127380926380581177
+- 是否有全文：是（post.text）
+
+@qingj1314 很治愈吧！！
+
+## 2026-11-30 20:35 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127380998891712684
+- 是否有全文：是（post.text）
+
+@dingwenlei1 ☺️ 多多尝试！
+
+## 2026-11-30 20:36 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127381190642655729
+- 是否有全文：是（post.text）
+
+@RaiseInAU 非常可爱☺️
+
+## 2026-11-30 20:51 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127385105815794081
+- 是否有全文：是（post.text）
+
+@CXiaoYiYi 嘿嘿～～好治愈
+
+## 2026-11-30 20:53 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127385464617521465
+- 是否有全文：是（post.text）
+
+@FiniYang 我爱的迪士尼～😆🥰
+
+## 2026-11-30 21:24 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127393340799025214
+- 是否有全文：是（post.text）
+
+@XiaosaGe1231 @bot 笑死我了！
+
+## 2026-11-30 21:28 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127394298786427209
+- 是否有全文：是（post.text）
+
+@Huouo908070 很幸福了
+
+## 2026-11-30 22:35 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127411195540037910
+- 是否有全文：是（post.text）
+
+@ALSK_ai 把猪骗进来杀
+
+## 2026-12-01 00:12 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127435515272315032
+- 是否有全文：是（post.text）
+
+@27huff 嘿嘿😈 圣诞节相关的 速度做
+
+## 2026-12-01 00:41 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127442829056331789
+- 是否有全文：是（post.text）
+
+@itssoeasy666 @gengdaJ 一些神秘的来信 📨
+
+## 2026-12-01 07:33 北京时间 · 回复 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2127546600834867436
+- 是否有全文：是（post.text）
+
+@btc5767 不标出处？
+
+## 2026-12-01 07:46 北京时间 · 引用帖 · 赞 3
+- 链接：https://x.com/bbkirstry/status/2127549794243723578
+- 是否有全文：是（post.text）
+
+我已经get到了Ego Lite的强大❗️❗️
+今天开始感受一下Cua
+
+无脑抄作业！余温弟弟推荐的一定NB😉 https://t.co/0sCkdMg9zd
+
+引用：https://x.com/i/status/2127375467552587921
+
+## 2026-12-01 07:49 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127550615589196198
+- 是否有全文：是（post.text）
+
+@cgnot996 好可爱！
+
+## 2026-12-01 07:55 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127552157645975573
+- 是否有全文：是（post.text）
+
+@Li665508Li 笑死我了🤣
+
+：1kb小脑正在思考
+
+## 2026-12-01 08:23 北京时间 · 帖子 · 赞 12
+- 链接：https://x.com/bbkirstry/status/2127559147248050215
+- 是否有全文：是（post.text）
+
+我们每天都在被各种信息和评价冲击
+很多东西，只能参悟后内化
+
+我时常警惕和感受某些话语/事件/时刻突然激起的强烈情绪，因为这意味着“我很在意”，而太在意是一种注意力的极大消耗🫠
+
+他人即地狱，所以不要太在意
+借他人了解他人，从而校准自己👇🏻
+
+当他人的话语让你情绪波动的时候
+
+## 2026-12-01 08:27 北京时间 · 引用帖 · 赞 13
+- 链接：https://x.com/bbkirstry/status/2127560074268930474
+- 是否有全文：是（post.text）
+
+搬运我的原文，深度脱敏我的信息
+点赞我的回复但是闷声不吭
+
+我是否可以把这理解为一种挑衅？🤔 https://t.co/jHGmG0u94g https://t.co/Rq93KMZhQQ
+
+引用：https://x.com/i/status/2125408575589609601
+
+## 2026-12-01 08:29 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127560670325665872
+- 是否有全文：是（post.text）
+
+@zi_xiang5806 @ai_xiaomu 🥰🥰幸福！
+
+## 2026-12-01 08:31 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127561222115700836
+- 是否有全文：是（post.text）
+
+@Lonely__MH 胆子肥嘟嘟的
+
+## 2026-12-01 08:34 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127561885004541993
+- 是否有全文：是（post.text）
+
+@leaf_sanren 再一次体现了IP的重要性🤪
+
+## 2026-12-01 08:36 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127562396294381661
+- 是否有全文：是（post.text）
+
+@cgnot996 我在试着用Bot帮我举报🤣
+
+## 2026-12-01 08:55 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127567208901701927
+- 是否有全文：是（post.text）
+
+@ai_xiaomu @zi_xiang5806 最精彩的用来压轴🥳没毛病
+
+## 2026-12-01 08:55 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127567254300889098
+- 是否有全文：是（post.text）
+
+@qifenglelelelel 干他
+
+## 2026-12-01 08:56 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127567361154940996
+- 是否有全文：是（post.text）
+
+@jev_chat 正在举报✋🏻
+
+## 2026-12-01 08:56 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127567578893889899
+- 是否有全文：是（post.text）
+
+@DDDDDDayu 坏得很
+
+## 2026-12-01 08:57 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127567631284871218
+- 是否有全文：是（post.text）
+
+@amiffyblue 哎呀还是成功了
+
+## 2026-12-01 09:03 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127569214559096893
+- 是否有全文：是（post.text）
+
+@DDDDDDayu 让反重力+Bot在做了 ( ´▽` )ﾉ
+
+## 2026-12-01 09:05 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127569724989120896
+- 是否有全文：是（post.text）
+
+@leo_xiaolei Bot好聪明啊！ https://t.co/cFOv4vyzSZ
+
+## 2026-12-01 09:06 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127570118087749691
+- 是否有全文：是（post.text）
+
+牛逼啊 小bot https://t.co/hD0BjP5W6g
+
+## 2026-12-01 09:10 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127570951319822374
+- 是否有全文：是（post.text）
+
+@OpenRange_ 提醒我了 🤣我的天才少年团大军！出动
+
+## 2026-12-01 09:11 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127571134166221273
+- 是否有全文：是（post.text）
+
+@ChrisHKAI 干就完了 https://t.co/xmioSpVkzj
+
+## 2026-12-01 09:17 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127572712315035848
+- 是否有全文：是（post.text）
+
+@OpenRange_ 天啊谢谢你☺️
+土豆姐太优秀了！！我默默继续学习
+
+## 2026-12-01 09:30 北京时间 · 帖子 · 赞 5
+- 链接：https://x.com/bbkirstry/status/2127575911000113450
+- 是否有全文：是（post.text）
+
+最近看到身边的朋友陷入了一种虚无感，状态有点低落。。
+
+一下子联想到我自己之前——因为学得太快、看得太多，身边一时找不到同频的人聊，就变得越来越沉默
+
+其实学 AI 或者走得快的时候，真的很容易这样
+这时候更该学会往前看，不用一直往两边看，也不用回头看 https://t.co/In6Cptdcez
+
+## 2026-12-01 09:31 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127576196913467743
+- 是否有全文：是（post.text）
+
+@caravfxaigc 直接脱敏搬运，我在研究他别的帖子，找到背后的脱敏工作流
+
+## 2026-12-01 09:32 北京时间 · 回复 · 赞 2
+- 链接：https://x.com/bbkirstry/status/2127576520189526139
+- 是否有全文：是（post.text）
+
+视频里用到的两个开源 Skill 放这里，感兴趣可以直接去试试：
+
+1️⃣ @CrazyKaomei 烤妹儿的火柴人动画 Skill：
+https://t.co/O5Y3t68mFL
+
+2️⃣ 我自己的赛博小晚 3.0 Skill：
+https://t.co/6wDEkK6zsB
+
+## 2026-12-01 09:32 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127576557787226163
+- 是否有全文：是（post.text）
+
+视频里提到的几篇长文也顺手放一下，都很值得静下来细读：
+
+1️⃣ Addy Osmani《Critical thinking when agents do the work》（@MarkBaii 中文精校版，讲 Agent 时代的「理解债」）：
+https://t.co/usCTySiFfl
+
+2️⃣ Dan Koe《The deep work routine that changed my life》（150 万浏览）：
+
+引用：https://x.com/i/status/2127214025541050517
+
+## 2026-12-01 09:37 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/bbkirstry/status/2127577747031724289
+- 是否有全文：是（post.text）
+
+@CrazyAIAgent 好形象啊！液压机
+
+## 2026-12-01 09:53 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127581836209799502
+- 是否有全文：是（post.text）
+
+@4399wjw4080 没有哦！我复制粘贴的嘿嘿😈
+想日常聊天沟通的话可以接飞书
+
+## 2026-12-01 09:58 北京时间 · 回复 · 赞 0
+- 链接：https://x.com/bbkirstry/status/2127583054692753835
+- 是否有全文：是（post.text）
+
+@xiping_ai 那个 DMCA 表单会把我的姓名、邮箱和地址发给对方，所以我没交🤔 
+
+顺便我已经在研究反搬运的逻辑调研了！
