@@ -1,4 +1,4 @@
-# this is a huge release! i shipped 1000 PRs last month and am on track to doubling that this month, all thanks to cloud a
+# this is a huge release! i shipped 1000 PRs last month and am on track to doubling that this month, all thanks to cloud agents. you can also launch cloud agents with Grok @Bot btw!
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2090141955695198633

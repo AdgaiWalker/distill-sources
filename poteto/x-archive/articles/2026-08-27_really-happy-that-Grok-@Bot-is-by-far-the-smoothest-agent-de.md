@@ -1,4 +1,4 @@
-# really happy that Grok @Bot is by far the smoothest agent desktop and mobile app out there. there's still more to improv
+# really happy that Grok @Bot is by far the smoothest agent desktop and mobile app out there. there's still more to improve, but our cpu and memory usage is highly efficient and Bot stays buttery smooth under any condition.
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2092714420296433935

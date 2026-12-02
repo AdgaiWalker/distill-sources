@@ -1,4 +1,4 @@
-# one of the best ways to get the most out of grok bot is with our many connectors. the more context and tools your bot ha
+# one of the best ways to get the most out of grok bot is with our many connectors. the more context and tools your bot has, the more helpful it can be to your work and life!
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2120967515224609057

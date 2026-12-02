@@ -1,4 +1,4 @@
-# i've gotten a lot of questions about how i manage my X account with grok bot, so i'm sharing my bot tibot today! he watc
+# i've gotten a lot of questions about how i manage my X account with grok bot, so i'm sharing my bot tibot today! he watches your mentions and:
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2115205951649423585

@@ -1,4 +1,4 @@
-# here’s a short grok bot guide on how i create high quality bots and manage my team. ask @bot to read this post and help 
+# here’s a short grok bot guide on how i create high quality bots and manage my team. ask @bot to read this post and help you improve your team!
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2116576229319233596

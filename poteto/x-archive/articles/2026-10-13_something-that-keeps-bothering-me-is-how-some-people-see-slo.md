@@ -1,9 +1,9 @@
-# something that keeps bothering me is how some people see slop as something that is happening to them, like they're some 
+# something that keeps bothering me is how some people see slop as something that is happening to them, like they're some kind of helpless bystander powerless to do anything about it
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2109699980248408574
 - 时间：2026-10-13 01:37 北京时间（原文 UTC 2026-10-12T17:37:26.000Z）
-- 数据：赞 4621 · 转帖 339 · 回复 231 · 引用 103 · 书签 2647 · 曝光 336774
+- 数据：赞 4624 · 转帖 339 · 回复 229 · 引用 104 · 书签 2643 · 曝光 337813
 - 是否有全文：是（note_tweet）
 - 帖子 ID：2109699980248408574
 

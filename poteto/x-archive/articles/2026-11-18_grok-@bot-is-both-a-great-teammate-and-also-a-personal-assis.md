@@ -1,4 +1,4 @@
-# grok @bot is both a great teammate and also a personal assistant! the more context you give it through connectors, the m
+# grok @bot is both a great teammate and also a personal assistant! the more context you give it through connectors, the more powerful and capable it becomes
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2122774297840398639

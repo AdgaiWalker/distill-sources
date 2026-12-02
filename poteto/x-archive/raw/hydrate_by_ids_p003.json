@@ -1,0 +1,3994 @@
+{
+  "data": [
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2111911178503082422",
+      "created_at": "2026-10-18T20:03:57.000Z",
+      "display_text_range": [
+        0,
+        271
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-18T21:03:57.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2111911178503082422"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/poteto/status/…",
+            "end": 295,
+            "expanded_url": "https://twitter.com/poteto/status/2111321176769442251",
+            "start": 272,
+            "url": "https://t.co/EQgwU0e5sv"
+          }
+        ]
+      },
+      "id": "2111911178503082422",
+      "lang": "en",
+      "note_tweet": {
+        "text": "these results are really interesting! i can see two sides forming: one that sees agents as an extension of their own mind - like a cyborg, and the other that sees a future version of them as independent artificial beings, capable of making their own decisions and working alongside us.\n\nwith that framing, i can see why ~70% of people said no: they imagine a future where you have brain computer interfaces that remove the need to type words into an input box. there may come a time where it no longer feels like you're chatting with another entity, agents augment you in a way that feels like an intuitive system 1 extension of your body, removing the barrier between thought and action. \n\ni can see the argument for why chat might be final too: just think about how we collaborate with our colleagues, friends, and family: we just talk to them. you don't need anything else. i think voice chat and text chat are actually the same thing in this sense. in this category you see an agent as more of an \"other\", it's own entity, rather than a part of you.\n\nwhich side are you on? or are you somewhere in the middle?"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 427,
+        "impression_count": 121478,
+        "like_count": 1193,
+        "quote_count": 23,
+        "reply_count": 226,
+        "repost_count": 35
+      },
+      "referenced_tweets": [
+        {
+          "id": "2111321176769442251",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "these results are really interesting! i can see two sides forming: one that sees agents as an extension of their own mind - like a cyborg, and the other that sees a future version of them as independent artificial beings, capable of making their own decisions and working https://t.co/EQgwU0e5sv",
+      "url": "https://x.com/poteto/status/2111911178503082422"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2092481293741076881",
+      "created_at": "2026-08-26T07:22:06.000Z",
+      "display_text_range": [
+        25,
+        303
+      ],
+      "edit_controls": {
+        "editable_until": "2026-08-26T08:22:06.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2092512896408592713"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1593667131249418240",
+            "start": 0,
+            "username": "bigp34ch"
+          },
+          {
+            "end": 24,
+            "id": "1574209048425242624",
+            "start": 10,
+            "username": "TheCyberverse"
+          }
+        ]
+      },
+      "id": "2092512896408592713",
+      "in_reply_to_user_id": "1593667131249418240",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 646,
+              "id": "2085838061347217408",
+              "start": 642,
+              "username": "bot"
+            }
+          ]
+        },
+        "text": "i still look at the code! i review what my agents land, and also what other engineers on my team are merging and i try to be observant about where the code smells are. then i either refactor the code to eliminate the problem entirely or i add lints to prevent it from happening. this is where i always have my agents working 24/7 just silently observing and improving the codebase continuously. over time it means that landing code becomes very safe as long as CI passes. reading the code gives you a ton of insights and it gives me a lot of ideas about things to improve, which is why i'm able to ship so much.\n\nfor architecture (eg in grok @bot's code), i started by looking at what we had built in our first prototype and then reflecting on the cursor codebase and seeing where agents most commonly tripped up. what were the causes of perf problems or regressions? what made the code difficult to understand and maintain? it took a bit of reflection (with the help of an agent of course) to come up with the design principles that went into Dune, our client framework for grok bot. i actually wrote Dune with a \"readme driven design\" approach using /technical-writing from pstack, where i had my agent come up with a tutorial and guide on how to write a Dune app, and that was really useful in understanding what the hell my agent was saying"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 8,
+        "impression_count": 1929,
+        "like_count": 17,
+        "quote_count": 1,
+        "reply_count": 0,
+        "repost_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2092509680274985066",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@bigp34ch @TheCyberverse i still look at the code! i review what my agents land, and also what other engineers on my team are merging and i try to be observant about where the code smells are. then i either refactor the code to eliminate the problem entirely or i add lints to prevent it from happening.",
+      "url": "https://x.com/poteto/status/2092512896408592713"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974596740190208",
+            "name": "CPG"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10024019927",
+            "name": "Band-Aid"
+          }
+        }
+      ],
+      "conversation_id": "2092953342238720203",
+      "created_at": "2026-08-28T01:38:20.000Z",
+      "display_text_range": [
+        15,
+        287
+      ],
+      "edit_controls": {
+        "editable_until": "2026-08-28T02:38:20.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2093151162333880463"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "30273948",
+            "start": 0,
+            "username": "jamonholmgren"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Cursor plugin specification and official plugins. Contribute to cursor/plugins development by creating an account on GitHub.",
+            "display_url": "github.com/cursor/plugins…",
+            "end": 287,
+            "expanded_url": "https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md",
+            "images": [
+              {
+                "height": 400,
+                "url": "https://pbs.twimg.com/news_img/2126474154946035713/TzicM9x3?format=png&name=orig",
+                "width": 400
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2126474154946035713/TzicM9x3?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 264,
+            "status": 200,
+            "title": "plugins/pstack/skills/no-comments/SKILL.md at main · cursor/plugins",
+            "unwound_url": "https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md",
+            "url": "https://t.co/jWyuhe2xUs"
+          }
+        ]
+      },
+      "id": "2093151162333880463",
+      "in_reply_to_user_id": "30273948",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 532,
+        "impression_count": 33018,
+        "like_count": 687,
+        "quote_count": 16,
+        "reply_count": 21,
+        "repost_count": 20
+      },
+      "referenced_tweets": [
+        {
+          "id": "2092953342238720203",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@jamonholmgren yup, we ban comments in the grok bot codebase too. also made a skill for it. agents just seem to use comments as a way to justify some workaround or bandaid instead of addressing the core problem. over time you just get hacks built on top of hacks\n\nhttps://t.co/jWyuhe2xUs",
+      "url": "https://x.com/poteto/status/2093151162333880463"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10042877598",
+            "name": "Slack"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Enterprise software",
+            "id": "848959158082617344",
+            "name": "Enterprise software"
+          }
+        }
+      ],
+      "conversation_id": "2096089814672314420",
+      "created_at": "2026-09-05T04:20:36.000Z",
+      "display_text_range": [
+        22,
+        295
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-05T05:20:36.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2096091102311051665"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1828750560776118272",
+            "start": 0,
+            "username": "Michael_Fenech_"
+          },
+          {
+            "end": 21,
+            "id": "2085838061347217408",
+            "start": 17,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2096091102311051665",
+      "in_reply_to_user_id": "1828750560776118272",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 17,
+        "impression_count": 3771,
+        "like_count": 21,
+        "quote_count": 1,
+        "reply_count": 4,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2096090740409676004",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Michael_Fenech_ @bot \"can you subscribe to &lt;slack channel&gt;? i want to kick off a triage cloud agent for every mention of \"poteto poteto poteto\", \"poteto\", \"lauren\". the agent should use /lauren-mode to investigate, use /control-grok-bot to repro and tell me if it's still broken on main.\"",
+      "url": "https://x.com/poteto/status/2096091102311051665"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10042877598",
+            "name": "Slack"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Enterprise software",
+            "id": "848959158082617344",
+            "name": "Enterprise software"
+          }
+        }
+      ],
+      "conversation_id": "2106051199959265652",
+      "created_at": "2026-10-02T18:08:50.000Z",
+      "display_text_range": [
+        15,
+        292
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-02T19:08:50.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2106084005682790549"
+      ],
+      "id": "2106084005682790549",
+      "in_reply_to_user_id": "20796464",
+      "lang": "en",
+      "note_tweet": {
+        "text": "a lot of our skills are shared, like for example the verification skills benefit everyone contributing code to our products. the actual projects and chats aren't shared yet, but that's where a shared place for communication like slack comes in useful. we can share context with each other, and have our grok bots send them to our cursor projects and agents"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1210,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2106077281571729710",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@GregorVucajnk a lot of our skills are shared, like for example the verification skills benefit everyone contributing code to our products. the actual projects and chats aren't shared yet, but that's where a shared place for communication like slack comes in useful. we can share context with",
+      "url": "https://x.com/poteto/status/2106084005682790549"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2106746806147350633",
+      "created_at": "2026-10-04T17:03:35.000Z",
+      "display_text_range": [
+        8,
+        286
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-04T18:03:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2106792360143454465"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "1648182403",
+            "start": 0,
+            "username": "vinvan"
+          }
+        ]
+      },
+      "id": "2106792360143454465",
+      "in_reply_to_user_id": "1648182403",
+      "lang": "en",
+      "note_tweet": {
+        "text": "for me projects are a way to group things that are related, to make it easier for my brain to manage context switching. for example I have a project each for grok bot perf, ci improvements, bug fixes, o11y, i18n, etc \n\nyou can certainly have one big one but it comes down to how your brain works and how you like to work"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 9,
+        "impression_count": 1259,
+        "like_count": 20,
+        "quote_count": 0,
+        "reply_count": 4,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2106746806147350633",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@vinvan for me projects are a way to group things that are related, to make it easier for my brain to manage context switching. for example I have a project each for grok bot perf, ci improvements, bug fixes, o11y, i18n, etc \n\nyou can certainly have one big one but it comes down to how",
+      "url": "https://x.com/poteto/status/2106792360143454465"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974596752842752",
+            "name": "Services"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to sports nutrition, athletic apparel, sports apps, fitness venues",
+            "id": "1557697289971322880",
+            "name": "Sports & Fitness Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026378521",
+            "name": "Google "
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1395474411180892160",
+            "name": "Google brand conversation"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "10026378521",
+            "name": "Google "
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10042877598",
+            "name": "Slack"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Enterprise software",
+            "id": "848959158082617344",
+            "name": "Enterprise software"
+          }
+        }
+      ],
+      "conversation_id": "2107830403549831186",
+      "created_at": "2026-10-07T13:48:24.000Z",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-07T14:48:24.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2107830403549831186"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 30,
+            "id": "2085838061347217408",
+            "start": 26,
+            "username": "Bot"
+          }
+        ]
+      },
+      "id": "2107830403549831186",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 30,
+              "id": "2085838061347217408",
+              "start": 26,
+              "username": "Bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.ai/bot/marketplace",
+              "end": 1107,
+              "expanded_url": "https://x.ai/bot/marketplace",
+              "start": 1084,
+              "url": "https://t.co/VwX8eKMN1l"
+            },
+            {
+              "display_url": "x.ai/bot/_jOdbfkB16…",
+              "end": 1234,
+              "expanded_url": "https://x.ai/bot/_jOdbfkB16zxu7MRcmReE",
+              "start": 1211,
+              "url": "https://t.co/ajrjeHdzUO"
+            }
+          ]
+        },
+        "text": "if you’re trying out Grok @Bot for the first time today, I suggest first connecting apps that you use regularly so that your bot has enough context about the work you do, and  the tools it needs to do the job. for example, your calendar, slack, issue tracker, CRM, Google Drive etc\n\nyou don’t need to rush into making multiple bots! your primary bot is very capable even on its own. i’d even recommend doing everything with one bot first before you make new ones. the reason you might want to add new bots is for specialization and organization, but that can come later \n\nin a one bot setup, your bot does all the work that your normally do. when you have multiple bots, it’s more like having a team, and you can design that team in a way that matches how you like to best work. for example, if you work in GTM, you might want one bot to organize all work for a single customer. or you may want to have specialists that handle one small part of the overall workflow, like an Outreach bot\n\nwhen you feel like it makes sense to add new bots to your team, check out our bot marketplace: https://t.co/VwX8eKMN1l \n\nor if you want to design your own, try my bot designer Dr Eggbot who can make you high quality bots: https://t.co/ajrjeHdzUO"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 819,
+        "impression_count": 167444,
+        "like_count": 1695,
+        "quote_count": 36,
+        "reply_count": 179,
+        "repost_count": 95
+      },
+      "reply_settings": "everyone",
+      "text": "if you’re trying out Grok @Bot for the first time today, I suggest first connecting apps that you use regularly so that your bot has enough context about the work you do, and  the tools it needs to do the job. for example, your calendar, slack, issue tracker, CRM, Google Drive",
+      "url": "https://x.com/poteto/status/2107830403549831186"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2119521036660314339",
+      "created_at": "2026-11-09T01:48:00.000Z",
+      "display_text_range": [
+        16,
+        295
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-09T02:48:00.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2119607908338168214"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1214279737599594496",
+            "start": 0,
+            "username": "skylar_b_payne"
+          }
+        ]
+      },
+      "id": "2119607908338168214",
+      "in_reply_to_user_id": "1214279737599594496",
+      "lang": "en",
+      "note_tweet": {
+        "text": "i use this for end to end flows that i want to verify work correctly. for example in grok bot, i used this pattern to fix bugs with our notifications system as it was spamming people on their phones even though they were on the desktop client. i find this especially helpful when the state machine spans the network or ipc/rpc layers (hence \"implicit\")"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 3361,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 4,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119532802861625717",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@skylar_b_payne i use this for end to end flows that i want to verify work correctly. for example in grok bot, i used this pattern to fix bugs with our notifications system as it was spamming people on their phones even though they were on the desktop client. i find this especially helpful when",
+      "url": "https://x.com/poteto/status/2119607908338168214"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123159537016533493",
+      "created_at": "2026-11-18T21:01:48.000Z",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-18T22:01:48.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2123159763626430464"
+      ],
+      "id": "2123159763626430464",
+      "in_reply_to_user_id": "2832427459",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.ai/bot/rJW52lmFLt…",
+              "end": 303,
+              "expanded_url": "https://x.ai/bot/rJW52lmFLtCvy2tSHcIag",
+              "start": 280,
+              "url": "https://t.co/wjUP052SmV"
+            }
+          ]
+        },
+        "text": "There's also a new Dr Eggbot v2 bot template that you can install. It comes with new skills that help with automating your work and life. It's different from the old template, so reinstall this one and ask the old eggbot to transfer anything you want to preserve in the new bot!\n\nhttps://t.co/wjUP052SmV"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2385,
+        "impression_count": 336658,
+        "like_count": 1667,
+        "quote_count": 77,
+        "reply_count": 502,
+        "repost_count": 121
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123159537016533493",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "There's also a new Dr Eggbot v2 bot template that you can install. It comes with new skills that help with automating your work and life. It's different from the old template, so reinstall this one and ask the old eggbot to transfer anything you want to preserve in the new bot!",
+      "url": "https://x.com/poteto/status/2123159763626430464"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2123824683862855898",
+      "created_at": "2026-11-20T17:03:58.000Z",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T18:03:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2123824683862855898"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+            "display_url": "x.ai/bot/plugin/971…",
+            "end": 275,
+            "expanded_url": "https://x.ai/bot/plugin/9717366",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2123356480329924608/N13FaKg4?format=png&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2123356480329924608/N13FaKg4?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 252,
+            "status": 200,
+            "title": "pstack for Grok Bot",
+            "unwound_url": "https://x.ai/bot/plugin/9717366",
+            "url": "https://t.co/lOpojdZtT2"
+          }
+        ]
+      },
+      "id": "2123824683862855898",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1427,
+        "impression_count": 474976,
+        "like_count": 3970,
+        "quote_count": 40,
+        "reply_count": 249,
+        "repost_count": 238
+      },
+      "reply_settings": "everyone",
+      "text": "small updates in pstack v0.15.46\n\n• lots of pruning, skills are now much shorter\n• gemini 4 neon is added as a panel reviewer \n\nit's autoupdated for grok bot / cursor users! if you want to change any of the model routing, just run /setup-pstack again\n\nhttps://t.co/lOpojdZtT2",
+      "url": "https://x.com/poteto/status/2123824683862855898"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        }
+      ],
+      "conversation_id": "2108697834581340358",
+      "created_at": "2026-10-09T23:15:16.000Z",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-10T00:15:16.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2108697834581340358"
+      ],
+      "id": "2108697834581340358",
+      "lang": "en",
+      "note_tweet": {
+        "text": "on a related note, there's been some chatter recently about software engineering skills (eg the ruby/rust/elixir drama). i'm a bit torn because while i do feel like they're software engineering principles and patterns are still important, at the same time i wonder if there will come a point in time when they just won't matter anymore. not that they're no longer useful, but that your own intuition can fill in the gaps as you use agents in an intuitive sense rather than knowing explicitly what they're doing\n\nif that doesn't make sense, the analogy i have is the first iphone. 20 years ago you had to be a professional with expensive equipment, now just with a phone and some creativity you can film content that's compelling to a new audience. i don't know if there's a term for this but i want to call it \"skill compression\". where what used to be gatekept and prohibitive to experts becomes accessible to a new audience of creators with a whole new meta. the details have sort of faded away and now the craft is not in knowing the equipment and how to use it, but how you use it creatively\n\nwe're going to see a whole new generation of builders who've never seen or written a line of code build incredible things"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1347,
+        "impression_count": 276254,
+        "like_count": 3810,
+        "quote_count": 85,
+        "reply_count": 302,
+        "repost_count": 211
+      },
+      "reply_settings": "everyone",
+      "text": "on a related note, there's been some chatter recently about software engineering skills (eg the ruby/rust/elixir drama). i'm a bit torn because while i do feel like they're software engineering principles and patterns are still important, at the same time i wonder if there will",
+      "url": "https://x.com/poteto/status/2108697834581340358"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1447598669843156992",
+            "name": "Translation"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Design",
+            "id": "847872720331079681",
+            "name": "Design"
+          }
+        }
+      ],
+      "conversation_id": "2108689504811012135",
+      "created_at": "2026-10-09T22:42:10.000Z",
+      "display_text_range": [
+        0,
+        278
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-09T23:42:10.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2108689504811012135"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/GeoffreyHuntle…",
+            "end": 302,
+            "expanded_url": "https://twitter.com/GeoffreyHuntley/status/2108484955437416543",
+            "start": 279,
+            "url": "https://t.co/4fB7n0rtYm"
+          }
+        ]
+      },
+      "id": "2108689504811012135",
+      "lang": "en",
+      "note_tweet": {
+        "text": "i feel like swe interviews could probably collapse into just 2 technical rounds:\n\n• system design (how well can you articulate your ideas, do you actually know how to engineer something)\n• onsite project to build a real thing with agents (can you translate your intent into high quality outcomes)\n\neverything else we used to ask is no longer necessary"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3433,
+        "impression_count": 430933,
+        "like_count": 6448,
+        "quote_count": 113,
+        "reply_count": 291,
+        "repost_count": 411
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108484955437416543",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "i feel like swe interviews could probably collapse into just 2 technical rounds:\n\n• system design (how well can you articulate your ideas, do you actually know how to engineer something)\n• onsite project to build a real thing with agents (can you translate your intent into high https://t.co/4fB7n0rtYm",
+      "url": "https://x.com/poteto/status/2108689504811012135"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2107422050990084228",
+      "created_at": "2026-10-06T19:37:51.000Z",
+      "display_text_range": [
+        25,
+        302
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-06T20:37:51.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2107555957584937373"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "123024132",
+            "start": 0,
+            "username": "brophdawg11"
+          },
+          {
+            "end": 24,
+            "id": "1646065309973880834",
+            "start": 13,
+            "username": "AlemTuzlak"
+          }
+        ]
+      },
+      "id": "2107555957584937373",
+      "in_reply_to_user_id": "123024132",
+      "lang": "en",
+      "note_tweet": {
+        "text": "i work on more than one thing! i also make PRs to our mobile apps, our backends, CI infra, etc. also these are not like thousand-line PRs each, they're maybe in the few hundred LOC\n\njust think about all the things that go into maintaining great products - it's not just feature development, there's a lot of things you can improve about how the work gets done too"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 916,
+        "like_count": 8,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2107554650321039733",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@brophdawg11 @AlemTuzlak i work on more than one thing! i also make PRs to our mobile apps, our backends, CI infra, etc. also these are not like thousand-line PRs each, they're maybe in the few hundred LOC\n\njust think about all the things that go into maintaining great products - it's not just feature",
+      "url": "https://x.com/poteto/status/2107555957584937373"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2091763563354587137"
+        ]
+      },
+      "author_id": "2832427459",
+      "conversation_id": "2091768756687258052",
+      "created_at": "2026-08-24T06:05:09.000Z",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "edit_controls": {
+        "editable_until": "2026-08-24T07:05:09.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_post_ids": [
+        "2091768756687258052"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/Nc9Vf6uFgB",
+            "end": 299,
+            "expanded_url": "https://x.com/poteto/status/2091768756687258052/photo/1",
+            "media_key": "3_2091763563354587137",
+            "start": 276,
+            "url": "https://t.co/Nc9Vf6uFgB"
+          }
+        ]
+      },
+      "id": "2091768756687258052",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 314,
+              "id": "11320942",
+              "start": 304,
+              "username": "wifelette"
+            },
+            {
+              "end": 327,
+              "id": "668863",
+              "start": 319,
+              "username": "tomdale"
+            },
+            {
+              "end": 467,
+              "id": "2278613437",
+              "start": 457,
+              "username": "EmberConf"
+            },
+            {
+              "end": 949,
+              "id": "18545770",
+              "start": 940,
+              "username": "DockYard"
+            },
+            {
+              "end": 973,
+              "id": "18787589",
+              "start": 961,
+              "username": "bcardarella"
+            },
+            {
+              "end": 1267,
+              "id": "16573941",
+              "start": 1259,
+              "username": "netflix"
+            },
+            {
+              "end": 2007,
+              "id": "1661523610111193088",
+              "start": 1998,
+              "username": "spacexai"
+            },
+            {
+              "end": 2305,
+              "id": "783214",
+              "start": 2303,
+              "username": "X"
+            }
+          ]
+        },
+        "text": "the reason i'm so chronically online on X is that i owe my entire career to it. every job i've had has been through relationships i've made here, and as i hit 50k - a number i never thought i'd see on my profile - i can't help but feel a little emotional.\n\nyou see, i started building up my profile when @wifelette and @tomdale took a chance on me many years ago - a nobody in melbourne who was still learning how to code in js - and invited me to speak at @EmberConf. i had never been to a conference at that point in my life, let alone speak at one. they found me through my tweets sharing my blogposts about learning the framework.\n\ni'm not exaggerating when i say that my life changed after doing that talk. public speaking was my greatest fear and i was visibly shaking for the first 5 minutes of my talk, but somehow i managed to remember everything i had practiced. that talk was how i got my first real job (and moved to the US) at @DockYard, thanks to @bcardarella also taking a chance on me. throughout this time i continued posting on twitter and building up my profile little by little.\n\nafter you've done one talk, the next one is a little easier and so i kept doing more of it - seeing the world i had never been exposed to before. i got my job @netflix the same way, through doing a talk, and people taking a chance on me. some of you may be surprised to know that i never majored in CS and that i'm a self taught programmer. so going through a FAANG interview was inconceivable to me at that point in my life. i actually tried to back out of the interview, but they convinced me to do it anyway, and im glad that i did.\n\ni then got my job at facebook through Dan Abramov (i miss him here!!), who i met at a conference talk i did in London. we stayed in touch on twitter for a while before he reached out to me asking if i would be interested in working on the react team (uh, hell yes?! but wait, me??). massive imposter syndrome has followed me everywhere. \n\nnow at @cursor_ai and @spacexai, i feel so lucky that i get to work alongside such crazy talented, driven, and ambitious people who want to build beautiful products for everyone. and i'm also still in disbelief that this many people care about what i have to say here.\n\nthank you everyone for taking a chance on me, and thanks @X for being there for me this whole time 🤍"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 375,
+        "impression_count": 454195,
+        "like_count": 3710,
+        "quote_count": 28,
+        "reply_count": 302,
+        "repost_count": 158
+      },
+      "reply_settings": "everyone",
+      "text": "the reason i'm so chronically online on X is that i owe my entire career to it. every job i've had has been through relationships i've made here, and as i hit 50k - a number i never thought i'd see on my profile - i can't help but feel a little emotional.\n\nyou see, i started https://t.co/Nc9Vf6uFgB",
+      "url": "https://x.com/poteto/status/2091768756687258052"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "id": "2089731543006613504",
+            "name": "test (us,en)"
+          }
+        },
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "id": "2089732538029793280",
+            "name": "test (other,en)"
+          }
+        }
+      ],
+      "conversation_id": "2107527180263829827",
+      "created_at": "2026-10-06T21:30:28.000Z",
+      "display_text_range": [
+        13,
+        289
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-06T22:30:28.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2107584297351970839"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "460451827",
+            "start": 0,
+            "username": "andrestaltz"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Cursor plugin specification and official plugins. Contribute to cursor/plugins development by creating an account on GitHub.",
+            "display_url": "github.com/cursor/plugins…",
+            "end": 289,
+            "expanded_url": "https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md",
+            "images": [
+              {
+                "height": 400,
+                "url": "https://pbs.twimg.com/news_img/2123074236596244480/lfGRwdpV?format=png&name=orig",
+                "width": 400
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2123074236596244480/lfGRwdpV?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 266,
+            "status": 200,
+            "title": "plugins/pstack/skills/create-verification-skill/SKILL.md at main · cursor/plugins",
+            "unwound_url": "https://github.com/cursor/plugins/blob/main/pstack/skills/create-verification-skill/SKILL.md",
+            "url": "https://t.co/LTkFSzFc4n"
+          }
+        ]
+      },
+      "id": "2107584297351970839",
+      "in_reply_to_user_id": "460451827",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 2327,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2107583147491611066",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@andrestaltz we use this to make a verification skill for our apps, then fuzzing just means running through all the features like an e2e test on a real test user account against the prod backend. the agent will click around and try to use features like a real user\n\nhttps://t.co/LTkFSzFc4n",
+      "url": "https://x.com/poteto/status/2107584297351970839"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108270779200852148",
+      "created_at": "2026-10-09T15:18:39.000Z",
+      "display_text_range": [
+        20,
+        289
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-09T16:18:39.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2108577890904535372"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 5,
+            "id": "2475171",
+            "start": 0,
+            "username": "rsms"
+          },
+          {
+            "end": 19,
+            "id": "1255500442898964481",
+            "start": 6,
+            "username": "emilkowalski"
+          }
+        ]
+      },
+      "id": "2108577890904535372",
+      "in_reply_to_user_id": "2475171",
+      "lang": "en",
+      "note_tweet": {
+        "text": "Agreed! But i think people are only looking at the tip of the iceberg. Products that are used at scale require a lot of maintenance to keep running for millions of users. And keeping it performant is a constant effort and team culture. So most of my work is not feature development"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 634,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108568619592659252",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@rsms @emilkowalski Agreed! But i think people are only looking at the tip of the iceberg. Products that are used at scale require a lot of maintenance to keep running for millions of users. And keeping it performant is a constant effort and team culture. So most of my work is not feature",
+      "url": "https://x.com/poteto/status/2108577890904535372"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108270779200852148",
+      "created_at": "2026-10-09T08:21:03.000Z",
+      "display_text_range": [
+        27,
+        307
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-09T09:21:03.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2108472800289915096"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "15687937",
+            "start": 0,
+            "username": "devongovett"
+          },
+          {
+            "end": 26,
+            "id": "1255500442898964481",
+            "start": 13,
+            "username": "emilkowalski"
+          }
+        ]
+      },
+      "id": "2108472800289915096",
+      "in_reply_to_user_id": "15687937",
+      "lang": "en",
+      "note_tweet": {
+        "text": "well for one we get a lot of user feedback both internally and externally so there’s plenty of bugs to fix and things to polish. also with the rate that others are contributing it’s easy for me to identify agent footguns with our APIs, which gives me an opportunity to think about lint rules or refactoring"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 1454,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108404644913533420",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@devongovett @emilkowalski well for one we get a lot of user feedback both internally and externally so there’s plenty of bugs to fix and things to polish. also with the rate that others are contributing it’s easy for me to identify agent footguns with our APIs, which gives me an opportunity to think about",
+      "url": "https://x.com/poteto/status/2108472800289915096"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        }
+      ],
+      "conversation_id": "2108290818746528017",
+      "created_at": "2026-10-09T08:01:38.000Z",
+      "display_text_range": [
+        13,
+        281
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-09T09:01:38.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2108467914282275069"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1767953999192301570",
+            "start": 0,
+            "username": "backnotprop"
+          }
+        ]
+      },
+      "id": "2108467914282275069",
+      "in_reply_to_user_id": "1767953999192301570",
+      "lang": "en",
+      "note_tweet": {
+        "text": "why does the consumer need to understand the work for it to be valuable? there’s a lot of work that goes into maintaining software at scale. none of these are new problems, big cos have faced this forever - creating and maintaining their own infra, tooling, libraries, observability. users don’t see them but they are still valuable"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2175,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108304511051710677",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@backnotprop why does the consumer need to understand the work for it to be valuable? there’s a lot of work that goes into maintaining software at scale. none of these are new problems, big cos have faced this forever - creating and maintaining their own infra, tooling, libraries,",
+      "url": "https://x.com/poteto/status/2108467914282275069"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2107804228211130435",
+      "created_at": "2026-10-07T12:25:35.000Z",
+      "display_text_range": [
+        14,
+        275
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-07T13:25:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2107809560388108392"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1499460382158725120",
+            "start": 0,
+            "username": "TokenGremlin"
+          }
+        ]
+      },
+      "id": "2107809560388108392",
+      "in_reply_to_user_id": "1499460382158725120",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 42,
+        "impression_count": 58311,
+        "like_count": 1486,
+        "quote_count": 6,
+        "reply_count": 89,
+        "repost_count": 18
+      },
+      "referenced_tweets": [
+        {
+          "id": "2107804228211130435",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@TokenGremlin roast away!\n\npersonally i only care about building the best product for our users. whether its our model or someone else’s doesn’t really bother me. this is my own opinion of course\n\nbut i do hope that our next models will be competitive. let’s see what happens",
+      "url": "https://x.com/poteto/status/2107809560388108392"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2110312251463028844",
+      "created_at": "2026-10-15T00:59:05.000Z",
+      "display_text_range": [
+        10,
+        273
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-15T01:59:05.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2110535901600481520"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "890818115474341888",
+            "start": 0,
+            "username": "osaka_87"
+          }
+        ]
+      },
+      "id": "2110535901600481520",
+      "in_reply_to_user_id": "890818115474341888",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 669,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2110312251463028844",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@osaka_87 yeah all the skills are disable-model-invocation: true by default so they don't get loaded unless you invoke it. you can setup a personal rule to always run /poteto-mode if you truly want it for every session! \n\nor just manually call /poteto-mode when you need it",
+      "url": "https://x.com/poteto/status/2110535901600481520"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2110204272436740166",
+      "created_at": "2026-10-14T03:40:49.000Z",
+      "display_text_range": [
+        10,
+        278
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-14T04:40:49.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2110214216783401042"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1576075120778559488",
+            "start": 0,
+            "username": "wangzhr4"
+          }
+        ]
+      },
+      "id": "2110214216783401042",
+      "in_reply_to_user_id": "1576075120778559488",
+      "lang": "en",
+      "note_tweet": {
+        "text": "• comments go stale very quickly and confuse agents and people\n• they are often used by agents to explain workarounds that would've been better off actually fixing the code instead\n• they are not enforceable and waste your agents' tokens\n\nmy point is that moving prose (comments, rules, agent.md, skills) into deterministic lint rules, better API design/types, is far more effective, enforceable, and token efficient.\n\ncomments are simply a crutch that agents will happily misuse"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 128,
+        "impression_count": 36640,
+        "like_count": 311,
+        "quote_count": 6,
+        "reply_count": 23,
+        "repost_count": 8
+      },
+      "referenced_tweets": [
+        {
+          "id": "2110204272436740166",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@wangzhr4 • comments go stale very quickly and confuse agents and people\n• they are often used by agents to explain workarounds that would've been better off actually fixing the code instead\n• they are not enforceable and waste your agents' tokens\n\nmy point is that moving prose",
+      "url": "https://x.com/poteto/status/2110214216783401042"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2110179454454563198",
+      "created_at": "2026-10-14T03:40:36.000Z",
+      "display_text_range": [
+        16,
+        284
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-14T04:40:36.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2110214162400137637"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "213506390",
+            "start": 0,
+            "username": "abimaelmartell"
+          }
+        ]
+      },
+      "id": "2110214162400137637",
+      "in_reply_to_user_id": "213506390",
+      "lang": "en",
+      "note_tweet": {
+        "text": "• comments go stale very quickly and confuse agents and people\n• they are often used by agents to explain workarounds that would've been better off actually fixing the code instead\n• they are not enforceable and waste your agents' tokens\n\nmy point is that moving prose (comments, rules, agent.md, skills) into deterministic lint rules, better API design/types, is far more effective, enforceable, and token efficient.\n\ncomments are simply a crutch that agents will happily misuse"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 171,
+        "impression_count": 27330,
+        "like_count": 618,
+        "quote_count": 11,
+        "reply_count": 43,
+        "repost_count": 18
+      },
+      "referenced_tweets": [
+        {
+          "id": "2110179454454563198",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@abimaelmartell • comments go stale very quickly and confuse agents and people\n• they are often used by agents to explain workarounds that would've been better off actually fixing the code instead\n• they are not enforceable and waste your agents' tokens\n\nmy point is that moving prose",
+      "url": "https://x.com/poteto/status/2110214162400137637"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2110207401534378373",
+      "created_at": "2026-10-14T03:40:11.000Z",
+      "display_text_range": [
+        30,
+        298
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-14T04:40:11.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2110214054950408610"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "14237028",
+            "start": 0,
+            "username": "SuperIronBob"
+          },
+          {
+            "end": 29,
+            "id": "1413994775267643396",
+            "start": 14,
+            "username": "LundukeJournal"
+          }
+        ]
+      },
+      "id": "2110214054950408610",
+      "in_reply_to_user_id": "14237028",
+      "lang": "en",
+      "note_tweet": {
+        "text": "• comments go stale very quickly and confuse agents and people\n• they are often used by agents to explain workarounds that would've been better off actually fixing the code instead\n• they are not enforceable and waste your agents' tokens\n\nmy point is that moving prose (comments, rules, agent.md, skills) into deterministic lint rules, better API design/types, is far more effective, enforceable, and token efficient.\n\ncomments are simply a crutch that agents will happily misuse"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 716,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2110209697441783993",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@SuperIronBob @LundukeJournal • comments go stale very quickly and confuse agents and people\n• they are often used by agents to explain workarounds that would've been better off actually fixing the code instead\n• they are not enforceable and waste your agents' tokens\n\nmy point is that moving prose",
+      "url": "https://x.com/poteto/status/2110214054950408610"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2110149626133438732",
+      "created_at": "2026-10-14T03:07:58.000Z",
+      "display_text_range": [
+        16,
+        292
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-14T04:07:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2110205947079721252"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "328250510",
+            "start": 0,
+            "username": "CanadianOddity"
+          }
+        ]
+      },
+      "id": "2110205947079721252",
+      "in_reply_to_user_id": "328250510",
+      "lang": "en",
+      "note_tweet": {
+        "text": "I would turn architectural rules into deterministic lint rules or construct the types so there’s only one way to do something. Far more effective and token efficient than just prose, which can and will be ignored and go stale\n\nAPI drift can be solved by codegen or things like tRPC/gRPC. \n\nWhy waste your tokens?"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 40,
+        "impression_count": 11119,
+        "like_count": 90,
+        "quote_count": 0,
+        "reply_count": 2,
+        "repost_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2110168576162496891",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@CanadianOddity I would turn architectural rules into deterministic lint rules or construct the types so there’s only one way to do something. Far more effective and token efficient than just prose, which can and will be ignored and go stale\n\nAPI drift can be solved by codegen or things like",
+      "url": "https://x.com/poteto/status/2110205947079721252"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026364281",
+            "name": "Apple"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "10026364281",
+            "name": "Apple"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1303989823011606528",
+            "name": "Tech events"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1436053202835689485",
+            "name": "Events"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026364281",
+            "name": "Apple"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026820777",
+            "name": "Android"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "10044903039",
+            "name": "Apple - iOS"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Mobile",
+            "id": "848985956778561538",
+            "name": "Mobile"
+          }
+        }
+      ],
+      "conversation_id": "2119521036660314339",
+      "created_at": "2026-11-09T01:42:33.000Z",
+      "display_text_range": [
+        13,
+        287
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-09T02:42:33.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_post_ids": [
+        "2119606538054840602"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "3419771205",
+            "start": 0,
+            "username": "enekes_abel"
+          }
+        ]
+      },
+      "id": "2119606538054840602",
+      "in_reply_to_user_id": "3419771205",
+      "lang": "en",
+      "note_tweet": {
+        "text": "where i've found this the most useful is when i'm trying to validate some end to end part of my app. for example, user notifications across multiple clients like desktop, iOS, android and making sure you don't duplicate notifications and mark them as read correctly\n\nyou can certainly do this upfront or also after the fact"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1689,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "repost_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119539812478992496",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@enekes_abel where i've found this the most useful is when i'm trying to validate some end to end part of my app. for example, user notifications across multiple clients like desktop, iOS, android and making sure you don't duplicate notifications and mark them as read correctly\n\nyou can",
+      "url": "https://x.com/poteto/status/2119606538054840602"
+    }
+  ],
+  "errors": [
+    {
+      "detail": "Could not find post with referenced_tweets.id: [2110312251463028844].",
+      "parameter": "referenced_tweets.id",
+      "resource_id": "2110312251463028844",
+      "resource_type": "post",
+      "title": "Not Found Error",
+      "type": "https://api.x.com/2/problems/resource-not-found",
+      "value": "2110312251463028844"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 1720,
+        "media_key": "3_2108484644136210432",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HULXnNQa0AABTCC.jpg",
+        "width": 1556
+      },
+      {
+        "height": 66,
+        "media_key": "3_2091763563354587137",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HQdv4NPbAAEjcRN.png",
+        "width": 244
+      }
+    ],
+    "posts": [
+      {
+        "attachments": {
+          "poll_ids": [
+            "2111321176362655744"
+          ]
+        },
+        "author_id": "2832427459",
+        "conversation_id": "2111321176769442251",
+        "created_at": "2026-10-17T04:59:29.000Z",
+        "display_text_range": [
+          0,
+          52
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T05:59:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2111321176769442251"
+        ],
+        "id": "2111321176769442251",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 261,
+          "impression_count": 469343,
+          "like_count": 1041,
+          "quote_count": 103,
+          "reply_count": 1221,
+          "repost_count": 21
+        },
+        "reply_settings": "everyone",
+        "text": "is chat the final form of agent ui? please share why"
+      },
+      {
+        "author_id": "1593667131249418240",
+        "conversation_id": "2092481293741076881",
+        "created_at": "2026-08-26T07:09:19.000Z",
+        "display_text_range": [
+          23,
+          302
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-26T08:09:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2092509680274985066"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 22,
+              "id": "1574209048425242624",
+              "start": 8,
+              "username": "TheCyberverse"
+            }
+          ]
+        },
+        "id": "2092509680274985066",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Watched your viral interview. How do you maintain context when you’re neither writing or reviewing code? When someone comes to my team to ask about how to do X, am I just feeding those questions to an agent and parroting the response? How do I know how to prompt/guide the agents if I have no clue how the code works? How do I know what primitive/abstractions the system needs? What context do you find important / how do you get it without being in the code?"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 933,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2092500605348765769",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto @TheCyberverse Watched your viral interview. How do you maintain context when you’re neither writing or reviewing code? When someone comes to my team to ask about how to do X, am I just feeding those questions to an agent and parroting the response? How do I know how to prompt/guide the agents"
+      },
+      {
+        "author_id": "30273948",
+        "conversation_id": "2092953342238720203",
+        "created_at": "2026-08-27T12:32:16.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-08-27T13:32:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2092953342238720203"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/eeuoss/status/…",
+              "end": 90,
+              "expanded_url": "https://twitter.com/eeuoss/status/2092705785625346432",
+              "start": 67,
+              "url": "https://t.co/7d1RB5Cj0A"
+            }
+          ]
+        },
+        "id": "2092953342238720203",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 346,
+          "impression_count": 96437,
+          "like_count": 758,
+          "quote_count": 7,
+          "reply_count": 38,
+          "repost_count": 14
+        },
+        "referenced_tweets": [
+          {
+            "id": "2092705785625346432",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Ban agent comments. You will have fewer bugs. (I’m being serious.) https://t.co/7d1RB5Cj0A"
+      },
+      {
+        "author_id": "1828750560776118272",
+        "conversation_id": "2096089814672314420",
+        "created_at": "2026-09-05T04:19:10.000Z",
+        "display_text_range": [
+          13,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-05T05:19:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2096090740409676004"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 12,
+              "id": "2085838061347217408",
+              "start": 8,
+              "username": "bot"
+            }
+          ]
+        },
+        "id": "2096090740409676004",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1094,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2096089814672314420",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto @bot Would love a breakdown of how you handle bugs via your bots/cloud agents? Can you build a poteto explainer bot? :)"
+      },
+      {
+        "author_id": "20796464",
+        "conversation_id": "2106051199959265652",
+        "created_at": "2026-10-02T17:42:07.000Z",
+        "display_text_range": [
+          8,
+          263
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-02T18:42:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2106077281571729710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2106077281571729710",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 771,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2106051199959265652",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto It was very good. Thanks for sharing. \n\nOne of my questions that did not come through is, do folks at xAI share “the kitchen or restaurants“? \n\nOr is it via Bot as external connector (slack, origin, etc) and skills themselves for specific CI/CD grounding?"
+      },
+      {
+        "author_id": "1648182403",
+        "conversation_id": "2106746806147350633",
+        "created_at": "2026-10-04T14:02:34.000Z",
+        "display_text_range": [
+          0,
+          236
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-04T15:02:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2106746806147350633"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2106746806147350633",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 2867,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 3,
+          "repost_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "@poteto how do you decide when to create a project?\n\ni read that you have ~10 parallel projects and was curious why you don't have a single, big one!\n\nsince the benefit of projects seems to me that you don't have to worry about routing."
+      },
+      {
+        "author_id": "1214279737599594496",
+        "conversation_id": "2119521036660314339",
+        "created_at": "2026-11-08T20:49:33.000Z",
+        "display_text_range": [
+          8,
+          218
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T21:49:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2119532802861625717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119532802861625717",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3796,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto How often do you find that state machines in apps are complex enough to warrant this? Most of the time, an app has many state machines… but each one is kind of small. And this starts to feel a bit like overkill"
+      },
+      {
+        "article": {
+          "cover_media": "3_2122921811239157760",
+          "entities": {
+            "urls": [
+              {
+                "text": "https://x.ai/bot/rJW52lmFLtCvy2tSHcIag"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2122923508481081344",
+            "3_2122923874048208896",
+            "3_2122924062435409920"
+          ],
+          "plain_text": "Automation can be surprisingly hard to get right, even for people who do it every day. I’d like to share how I approach it, at work and in my personal life, and how Grok Bot can help you take on more ambitious goals.\nA way of thinking\nAutomation is really just a way of thinking that anyone can learn. It's about thinking systematically and logically, breaking things down into small steps while keeping a goal in mind. \nThere are 2 parts to it: a goal, and a process.\nAn everyday example of this is baking an apple pie (the goal). You follow a recipe or process which has clearly laid out steps - buying and preparing the right ingredients, assembling the pie and decorating it, baking it, letting it cool, and so on. Or if you're replacing a flat tire (also a goal), you might need to find a way to jack the car up so you can reach the tire, find the tools to remove and replace it with a new one, and then put everything back together again.\nSimply put, the goal is what you want at the end, and the process is how you get there.\n \nAutomation is the same thing: a goal and a process, but with the addition of something like a machine, like the ones a bakery might use to bake lots of apple pies. Or code, what software engineers used to write by hand to automate stuff that could be done by a computer. It's about breaking things down into steps towards a goal, then automating the process so you don't have to personally do it every time.\nGrok Bot is automation for everyone\nJust a year or two ago, automation was limited to those with the technical know-how of how to build or put together machines or write code. With Grok Bot, automating anything that can be done with a computer is now in reach even for people who aren't technical or software engineers! And the really surprising thing is just how much computers can do, even on tasks that you might not think a bot is capable of doing. \nYou don’t need to know how to write code to start automating tasks with Grok Bot. You can describe what you want in plain English, then work with your bot to figure out the steps. Bots can write code for you, and use its own computer to do pretty much anything that you can do on your own computer or smartphone. \nIf you're not technical, I want you to suspend your disbelief for a moment. Bots really can do anything that you can do on a computer. It can move its own mouse around and click on things, install or connect to apps and software that you use everyday, browse the internet on its own browser, join meetings and take notes for you, and so much more. \nAnd because so much of our work and life these days relies on technology, it means that more and more work can be done by a bot instead, freeing you up to focus on other things.\nStart with the goal\nTo make this concrete, let's build a new bot together that will automate something for you. Go to Grok Bot, then make a new bot and give it any name you like. If you're struggling to find a name, just call it Potato and ask it to name itself later.\nBefore we start chatting with the bot: when I think about automation, I always start with thinking about the goal. What are we trying to do here? \nOne mistake I often see is that people confuse the process for the goal. For example, you may already have a well-defined process at work for the tasks that you do. But the goal is not to fill up a form, or to send an email. That's just a step in the process. \nInstead, think about the goal at the end: what is this process for, and where does it fit into the business? Does it help increase revenue (eg processing a sale, building new features), or does it reduce costs (eg ordering just the right amount of inventory)? If you're not sure, chat with your manager or colleagues, or even ask Bot to help you figure it out!\nClarifying what the goal is the best place to start because it focuses you and Grok Bot on the end result. You may actually find that bots can figure out how to make the process more efficient too, so it's important not to be too attached to a specific process, since it's a means to an end after all.\nOnce you're figured out the goal, start by describing it to the new bot, then ask it to pick a name for itself if you'd rather not call it Potato. \n\"Hi Potato, this is the goal I want you to be responsible for: <goal>. Pick out a name and picture for yourself based on it.\"\nHere are some starter goal ideas you can tell your bot:\nSave money towards buying a new car, house, college fund for my kids\nSchedule new customer bookings for my small business\nImprove my customer experience for my small business so they leave me good reviews\nHire new employee for my small business\nGather feedback for my product so I can make improvements to it\nPrepare slides for a weekly meeting\nBuild new features for my product\nIf you're not quite sure how to describe your goal, ask Potato to help you! Tell it:\n\"Hi Potato, I'd like you to be responsible for a goal, but I'm not sure how to best describe it. Can you ask me some questions and interview me until we have a goal that I'm happy with?\"\nThe process\nOnce you've told it your goal, think about how you would achieve this goal if you were doing it, then ask the bot to see where it can make things more efficient. If you'd rather it do a task exactly following your process, you can tell it that too.\nThe best way to give bot this information is to use voice dictation in Grok Bot and speak for a while, brain dump everything it needs to know to do the job, and don't worry about the stream of consciousness or organizing your thoughts first. Tell it:\nThe steps you usually take\nThe things you watch out for and pay attention to\nThe apps and tools you use to do it\nHow you check that the work was done right\nWhere you get the information you need to do it (eg email, Slack/Teams, a ticket, an app or website)\nWhere you get feedback on how it went (eg customer feedback/review, feedback from colleagues)\n\"Potato, this is how I usually do this goal myself: <process>\n\nI want you to think about how you can take this over completely from me. Before you begin, restate what you think my goal and process is in simple English so I can give you feedback and confirm it. I don't want you to start executing on this yet, let's focus on getting the process planned first.\"\n \nDon't worry about getting it right on the first pass. Review what the bot says and then correct it by giving it more information. Once you've done this a few times, you should have something you're happy with. You can then tell bot to proceed, and to start connecting to the apps and tools it needs to do the job correctly.\nIf you're feeling ambitious, you can even ask it to review the process against the goal and see if it can think of a better or more efficient way to do it.\n\"Review our process against my original goal, and if you see a way to make it better or more efficient, let me know.\"\nTeach your bot how you think\nOne thing that's easy to forget when explaining a process is how much you do without really thinking about it. If you're booking customers, you probably know which services take longer, who can do each job, and when to leave extra time between appointments. These decisions might feel obvious to you, but your bot needs that context too. Think about what you're paying attention to when you do the task yourself, and what makes you do something differently.\nTell it where you get that information and how you check that the work is done right. For example, if an email and your booking system show different appointment times, which should it trust? A booking also isn't finished just because an email was sent. The appointment needs to be saved correctly and the customer needs a confirmation. If you're still waiting for details, have the bot keep track of that so it can pick things back up later without accidentally creating another booking.\nDon't worry about explaining every possible situation upfront. Start with a few real examples, including ones where something went wrong or you had to do something differently. Ask the bot how it would handle them, then give it feedback. You can also ask it to help you figure out what you've forgotten to explain!\n“Potato, help me figure out what I haven't told you about this process yet. Ask me questions about how I make decisions, where I get my information, how I check the work, and when you should ask me for help. Ask one question at a time, then walk me through a few examples so I can give you feedback before we automate this.”\nLet your bots improve themselves\nOnce your bot is performing the workflow, it's important to give it feedback so it can improve. The best way to do it is to equip your bot with the apps and tools it needs to get that feedback for itself. The way I approach this is to think about what I would do if it was me doing the task and I wanted to self improve.\nFor example, if your bot is managing new customer bookings for you, a way to let it improve itself is by letting it monitor your emails, social media, or Google/Yelp reviews for customer feedback. It can look out for that feedback and then take the initiative to propose improvements to your process. \nMaybe a customer says on Yelp that they had to wait very long before someone could attend to them. If your bot can look up this information on Yelp for itself, and also look up any records you have for the customer that day, it could see what might have gone wrong. \n \nIn that sense, the more computerized your business is, the better for bots and automation. The availability of that data is what gives your bot the ability to come up with better improvements. And the best part is that Grok Bot can build tools for you to get this data! For example, if you're operating a car repair service, you could ask bot to build you an app that you can use on your computer and phone to log details about a customer visit. \nIf you log the time of: \nwhen they got to your shop\nwhen they were able to speak to a service rep\nwhen you took possession of their keys\nwhen service started and finished\nYou could work out how long they spent waiting and better diagnose why. This is just a simple example, but the key lesson here is that the more data you have available to Grok Bot, the better it can help you and your business and work. \nBots can also cross reference data across multiple sources if you have something like an ID - some kind of number or unique text like an email address that gives that data an identity. This could be a customer ID or email address, an order number, a part number, a barcode, an employee ID, and so on. If you use multiple apps and services, having unique and consistent IDs across all these tools will help you bring that data together so bot can fully understand what's going on. \nMaking bots do work automatically\nThe next thing is, when should the bot do the work?  Should it start when an email arrives, when someone sends a message, or on a regular schedule? In Grok Bot, you set this up with routines.\nWithout a routine, bots will only do the work when you ask them to. This is fine when you're first starting out with using bot, but if you want to streamline things, you'll want to figure out how to get the bot to do it automatically, so you're no longer the bottleneck.\nUsually, the work happens with some kind of trigger like an email or Slack/Teams message. Or maybe it happens on a regular schedule, like once a week or every other day. Either way, if you ask your bot to set it up, it will! \nInstall Dr Eggbot\nI taught everything I know about automating work to Dr Eggbot, so if you want to start automating your work more, install it and ask it to help you! Dr Eggbot is a bot designer - it will create high quality bots for you.\n \nThanks for reading!",
+          "preview_text": "Automation can be surprisingly hard to get right, even for people who do it every day. I’d like to share how I approach it, at work and in my personal life, and how Grok Bot can help you take on more",
+          "title": "Automate Anything with Grok Bot"
+        },
+        "article_title": {
+          "title": "Automate Anything with Grok Bot"
+        },
+        "author_id": "2832427459",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2123159537016533493",
+        "created_at": "2026-11-18T21:00:54.000Z",
+        "display_text_range": [
+          0,
+          259
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T22:00:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2123159537016533493"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2122…",
+              "end": 259,
+              "expanded_url": "https://x.com/i/article/2122921713864171520",
+              "start": 236,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2122921713864171520",
+              "url": "https://t.co/FwJ4AwuHeU"
+            }
+          ]
+        },
+        "id": "2123159537016533493",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 33995,
+          "impression_count": 3200964,
+          "like_count": 18697,
+          "quote_count": 638,
+          "reply_count": 1316,
+          "repost_count": 2024
+        },
+        "reply_settings": "everyone",
+        "text": "I think a lot of people aren't using Grok Bot to its full potential, because knowing how to automate things is actually quite a difficult skill to learn. I wrote this post to break down how I approach automating anything with Grok Bot! https://t.co/FwJ4AwuHeU"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2108484644136210432"
+          ]
+        },
+        "author_id": "14961859",
+        "conversation_id": "2108484955437416543",
+        "created_at": "2026-10-09T09:09:21.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T10:09:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2108484955437416543"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "When Ralph was published last year, I sat on it. People who have been reading this blog for a while know this. I first came across the idea of loop engineering in early January last year, sat on it for four months, and then started writing a lot, begging people",
+              "display_url": "ghuntley.com/replaced/",
+              "end": 137,
+              "expanded_url": "https://ghuntley.com/replaced/",
+              "images": [
+                {
+                  "height": 670,
+                  "url": "https://pbs.twimg.com/news_img/2127893931014664193/pOSz-rEh?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2127893931014664193/pOSz-rEh?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 114,
+              "status": 200,
+              "title": "if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced",
+              "unwound_url": "https://ghuntley.com/replaced/",
+              "url": "https://t.co/k27fch9xVa"
+            },
+            {
+              "display_url": "pic.x.com/3MIUXut2Nm",
+              "end": 302,
+              "expanded_url": "https://x.com/GeoffreyHuntley/status/2108484955437416543/photo/1",
+              "media_key": "3_2108484644136210432",
+              "start": 279,
+              "url": "https://t.co/3MIUXut2Nm"
+            }
+          ]
+        },
+        "id": "2108484955437416543",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "ghuntley.com/replaced/",
+                "end": 137,
+                "expanded_url": "https://ghuntley.com/replaced/",
+                "start": 114,
+                "url": "https://t.co/KTaIgFpvpK"
+              }
+            ]
+          },
+          "text": "🗞️ if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced\n\nhttps://t.co/KTaIgFpvpK\n\nIn this post, I guess this's the last time I'll say it. AI use is no longer optional if you wish to be employed. What follows is advice for current employees and hiring managers on how to hire in 2026 to source AI-first candidates."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4176,
+          "impression_count": 822041,
+          "like_count": 2898,
+          "quote_count": 128,
+          "reply_count": 122,
+          "repost_count": 341
+        },
+        "reply_settings": "everyone",
+        "text": "🗞️ if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced\n\nhttps://t.co/k27fch9xVa\n\nIn this post, I guess this's the last time I'll say it. AI use is no longer optional if you wish to be employed. What follows is advice for https://t.co/3MIUXut2Nm"
+      },
+      {
+        "author_id": "123024132",
+        "conversation_id": "2107422050990084228",
+        "created_at": "2026-10-06T19:32:39.000Z",
+        "display_text_range": [
+          20,
+          267
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T20:32:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2107554650321039733"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 19,
+              "id": "1646065309973880834",
+              "start": 8,
+              "username": "AlemTuzlak"
+            }
+          ]
+        },
+        "id": "2107554650321039733",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 473,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107538850344296622",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto @AlemTuzlak I assumed as much!  My general concern still holds though. Its easy to see how a broader scope like that can result in a larger surface area.  But I'm still skeptical that there are 2000+ objectively *good* refactors, perf improvements, bug fixes."
+      },
+      {
+        "author_id": "460451827",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Television shows from around the world",
+              "id": "3",
+              "name": "TV Shows"
+            },
+            "entity": {
+              "id": "1645481766226993163",
+              "name": "Swarm"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to movies, music, television, franchises, venues, theme parks, toys, tourism, hotels",
+              "id": "1557696802391859201",
+              "name": "Entertainment & Leisure Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "839544274442051584",
+              "name": "Entertainment"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Television",
+              "id": "1072937043393560576",
+              "name": "Television"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1276514328007467008",
+              "name": "Movies & TV"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1645481766226993163",
+              "name": "Swarm"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1645491688658411539",
+              "name": "Thriller series"
+            }
+          }
+        ],
+        "conversation_id": "2107527180263829827",
+        "created_at": "2026-10-06T21:25:54.000Z",
+        "display_text_range": [
+          8,
+          104
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T22:25:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2107583147491611066"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2107583147491611066",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2071,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107527180263829827",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto I'm still trying to understand what is the fuzz swarm actually doing. Would appreciate some tips"
+      },
+      {
+        "author_id": "2475171",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2108270779200852148",
+        "created_at": "2026-10-09T14:41:48.000Z",
+        "display_text_range": [
+          22,
+          300
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T15:41:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2108568619592659252"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1255500442898964481",
+              "start": 0,
+              "username": "emilkowalski"
+            },
+            {
+              "end": 21,
+              "id": "2832427459",
+              "start": 14,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2108568619592659252",
+        "in_reply_to_user_id": "1255500442898964481",
+        "lang": "en",
+        "note_tweet": {
+          "text": "My adverse reaction to “I ship a lot” roots in my care for quality. Even before AI bots, software quality was generally bad, even from big companies with excellent designers and engineers, and now it seems to be even worse.\n\nMany people who care about quality would say that you have to do a few things really well, rather than many things hastily.\n\nThat’s where—for me at least—I have a knee-jerk reaction to “we ship a lot, quickly”\n\nI don’t want to use software with 100 functions that all “mostly work”, I want to use products that does a few things really well, crafted with care and intention."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 1975,
+          "like_count": 18,
+          "quote_count": 3,
+          "reply_count": 2,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108282336475537573",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@emilkowalski @poteto My adverse reaction to “I ship a lot” roots in my care for quality. Even before AI bots, software quality was generally bad, even from big companies with excellent designers and engineers, and now it seems to be even worse.\n\nMany people who care about quality would say that you"
+      },
+      {
+        "author_id": "15687937",
+        "conversation_id": "2108270779200852148",
+        "created_at": "2026-10-09T03:50:14.000Z",
+        "display_text_range": [
+          22,
+          163
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-09T04:50:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2108404644913533420"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 21,
+              "id": "1255500442898964481",
+              "start": 8,
+              "username": "emilkowalski"
+            }
+          ]
+        },
+        "id": "2108404644913533420",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1813,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 2,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108279582088671583",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto @emilkowalski How do you even decide what to build and plan ahead fast enough to feed this machine? I can barely keep up with a single thread at a time lol"
+      },
+      {
+        "author_id": "1767953999192301570",
+        "conversation_id": "2108290818746528017",
+        "created_at": "2026-10-08T21:12:20.000Z",
+        "display_text_range": [
+          8,
+          283
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-08T22:12:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2108304511051710677"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2108304511051710677",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "note_tweet": {
+          "text": "I think the issue is grepping this amount of volume in terms of measured return & one’s ability to coordinate all this work in a controlled manner. Put up the guardrails and let it spray” is not much of a compelling story right now to engineers. \n\nAt some point there are diminishing returns - you can’t move faster than yourself, and the ability to let autonomous agents mass produce becomes less impressive the moment a consumer can no longer understand “what exactly is that person shipping all day and how are they rationalizing it all” And you say “I don’t, I just twist the knobs and put in fault tolerance” which doesn’t mean much to be honest."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2288,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 3,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108290818746528017",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto I think the issue is grepping this amount of volume in terms of measured return &amp; one’s ability to coordinate all this work in a controlled manner. Put up the guardrails and let it spray” is not much of a compelling story right now to engineers. \n\nAt some point there are"
+      },
+      {
+        "author_id": "1499460382158725120",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1559921267322433536",
+              "name": "Midjourney"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1462809879609950219",
+              "name": "Digital artwork"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1537182142450372608",
+              "name": "AI image generation"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1559921267322433536",
+              "name": "Midjourney"
+            }
+          }
+        ],
+        "conversation_id": "2107804228211130435",
+        "created_at": "2026-10-07T12:04:23.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-07T13:04:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2107804228211130435"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/elonmusk/statu…",
+              "end": 300,
+              "expanded_url": "https://twitter.com/elonmusk/status/2107724314451878104",
+              "start": 277,
+              "url": "https://t.co/AlBWpr491z"
+            }
+          ]
+        },
+        "id": "2107804228211130435",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Two things we can probably take away from this:\n\n1. Anthropic built a model so fucking good that even competitors need to use it.\n\n2. Grok is still kind of shit, and Elon clearly knows how far behind it is, which is probably why Opus 5.5 ended up inside Grok Bot.\n\nAnd Lauren, after all that shit-talking toward Tibo, now absolutely deserves to get roasted twice as hard by him. Lol."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 68,
+          "impression_count": 81591,
+          "like_count": 659,
+          "quote_count": 6,
+          "reply_count": 65,
+          "repost_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107724314451878104",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Two things we can probably take away from this:\n\n1. Anthropic built a model so fucking good that even competitors need to use it.\n\n2. Grok is still kind of shit, and Elon clearly knows how far behind it is, which is probably why Opus 5.5 ended up inside Grok Bot.\n\nAnd Lauren, https://t.co/AlBWpr491z"
+      },
+      {
+        "author_id": "1576075120778559488",
+        "conversation_id": "2110204272436740166",
+        "created_at": "2026-10-14T03:01:18.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:01:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2110204272436740166"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/poteto/status/…",
+              "end": 304,
+              "expanded_url": "https://twitter.com/poteto/status/2110149626133438732",
+              "start": 281,
+              "url": "https://t.co/UyFS0EFYhQ"
+            }
+          ]
+        },
+        "id": "2110204272436740166",
+        "lang": "en",
+        "note_tweet": {
+          "text": "No. Instead, please ban and delete most if not all technical documentations. They can be stale compared to the codes and code comments. Code comments are the most dynamic stuff explains how the code works. They are fine. The long, verbose, fancy documentations are usually bad and misleading."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 20,
+          "impression_count": 17032,
+          "like_count": 47,
+          "quote_count": 1,
+          "reply_count": 9,
+          "repost_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110149626133438732",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "No. Instead, please ban and delete most if not all technical documentations. They can be stale compared to the codes and code comments. Code comments are the most dynamic stuff explains how the code works. They are fine. The long, verbose, fancy documentations are usually bad and https://t.co/UyFS0EFYhQ"
+      },
+      {
+        "author_id": "213506390",
+        "conversation_id": "2110179454454563198",
+        "created_at": "2026-10-14T01:22:41.000Z",
+        "display_text_range": [
+          0,
+          184
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T02:22:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_post_ids": [
+          "2110179454454563198"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/poteto/status/…",
+              "end": 208,
+              "expanded_url": "https://twitter.com/poteto/status/2110149626133438732",
+              "start": 185,
+              "url": "https://t.co/mR11aEoztK"
+            }
+          ]
+        },
+        "id": "2110179454454563198",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 24196,
+          "like_count": 42,
+          "quote_count": 0,
+          "reply_count": 7,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110149626133438732",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Bad take, comments work great to get instant context on code and decisions. Older models used to be incredibly annoying, but Opus 5.5 and all the latest models are really good at this. https://t.co/mR11aEoztK"
+      },
+      {
+        "author_id": "14237028",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974596752842752",
+              "name": "Services"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1412579054855671809",
+              "name": "Google Innovation"
+            }
+          }
+        ],
+        "conversation_id": "2110207401534378373",
+        "created_at": "2026-10-14T03:22:52.000Z",
+        "display_text_range": [
+          16,
+          290
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T04:22:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2110209697441783993"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1413994775267643396",
+              "start": 0,
+              "username": "LundukeJournal"
+            }
+          ]
+        },
+        "id": "2110209697441783993",
+        "in_reply_to_user_id": "1413994775267643396",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 543,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 1,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110207401534378373",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@LundukeJournal I'm not sure I agree with this, it's correct for most AI originated comments in code, and for most human comments. But for AI midtask the comments as ledger help with not repeating mistakes in this current push. And for future humans and AI a good comment has immense value."
+      },
+      {
+        "author_id": "328250510",
+        "conversation_id": "2110149626133438732",
+        "created_at": "2026-10-14T00:39:28.000Z",
+        "display_text_range": [
+          8,
+          286
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-14T01:39:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2110168576162496891"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2110168576162496891",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "note_tweet": {
+          "text": "I think there's a nugget of truth here.  I don't think no-comments is the way to go.  The bad cases we're all trying to avoid are some alteration is made, and the bot does a \n// never blorgle the flimflam!\nAnd that becomes ETERNAL LAW.\nor\n// this sometimes leaks a flubble\nturns into \"Always assume flubbles can leak, and no other bugs are real!\"\n\nGood comments:\n-architectural rules.  the 'why' something exists.\n-api/endpoints/public interfaces.  so they don't drift.\n\nBad comments:\n-bug avoided/documented\n-an indicator of \"how we got here\"\n-any comment that is just englishified code.  We can all read code.  We dont need to read it twice."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 16480,
+          "like_count": 24,
+          "quote_count": 0,
+          "reply_count": 2,
+          "repost_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2110149626133438732",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto I think there's a nugget of truth here.  I don't think no-comments is the way to go.  The bad cases we're all trying to avoid are some alteration is made, and the bot does a \n// never blorgle the flimflam!\nAnd that becomes ETERNAL LAW.\nor\n// this sometimes leaks a flubble\nturns"
+      },
+      {
+        "author_id": "3419771205",
+        "conversation_id": "2119521036660314339",
+        "created_at": "2026-11-08T21:17:25.000Z",
+        "display_text_range": [
+          8,
+          287
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-08T22:17:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_post_ids": [
+          "2119539812478992496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119539812478992496",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "note_tweet": {
+          "text": "I'm planning to do a refactoring on some server-side areas, managing agent connections and stuff. \nThought about building a statchart and doing formal verification on it continuously as the new seam shapes. Then pass the model to /to-spec \nDo you think it's also good for working on emergent areas like this, upfront?"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1647,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "repost_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto I'm planning to do a refactoring on some server-side areas, managing agent connections and stuff. \nThought about building a statchart and doing formal verification on it continuously as the new seam shapes. Then pass the model to /to-spec \nDo you think it's also good for working"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2014-09-26T01:06:36.000Z",
+        "description": "Grok @Bot at @SpaceXSI",
+        "id": "2832427459",
+        "location": "OC",
+        "name": "lauren",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357608,
+          "following_count": 911,
+          "like_count": 20235,
+          "listed_count": 2780,
+          "media_count": 546,
+          "post_count": 8319
+        },
+        "url": "https://t.co/nqeRdY62ee",
+        "username": "poteto",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-11-18T18:08:09.000Z",
+        "description": "software nepo baby",
+        "id": "1593667131249418240",
+        "name": "James",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1923469877685227520/lRt5C1Mw_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 367,
+          "following_count": 565,
+          "like_count": 3856,
+          "listed_count": 0,
+          "media_count": 12,
+          "post_count": 875
+        },
+        "url": "",
+        "username": "bigp34ch",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2022-09-26T01:27:57.000Z",
+        "description": "modern day magician @cyberverse_labs",
+        "id": "1574209048425242624",
+        "location": "Cyberverse",
+        "name": "Celestine",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078733004373954560/0N1fADSm_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2185,
+          "following_count": 1181,
+          "like_count": 33615,
+          "listed_count": 11,
+          "media_count": 652,
+          "post_count": 10164
+        },
+        "url": "https://t.co/GI4WUjMKkW",
+        "username": "TheCyberverse",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-04-10T18:09:08.000Z",
+        "description": "Coding since 1992. CEO of software agency @infinite_red, founder game dev @jammingames, hockey goalie, Lutheran, dad x4, gpa x1",
+        "id": "30273948",
+        "location": "Vancouver, WA",
+        "name": "Jamon",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086337074161131520/De7aZsyL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 35764,
+          "following_count": 4482,
+          "like_count": 231080,
+          "listed_count": 453,
+          "media_count": 9740,
+          "post_count": 117086
+        },
+        "url": "https://t.co/TQfdwMEOcS",
+        "username": "jamonholmgren",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-08-28T11:04:56.000Z",
+        "description": "🤖 Building AI agents that do real work. \n📈 3 startups, $8M raised, still shipping. \n👀 Sharing everything I learn from building.",
+        "id": "1828750560776118272",
+        "name": "Michael | AI + Agents",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2086676724440612864/Wzr3NkOE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 62710,
+          "following_count": 135,
+          "like_count": 16791,
+          "listed_count": 230,
+          "media_count": 583,
+          "post_count": 9339
+        },
+        "url": "",
+        "username": "Michael_Fenech_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "id": "2085838061347217408",
+        "name": "Grok Bot",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579519,
+          "following_count": 4,
+          "like_count": 3,
+          "listed_count": 2103,
+          "media_count": 60,
+          "post_count": 132071
+        },
+        "url": "https://t.co/PWG6KKqmBy",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2009-02-13T19:11:47.000Z",
+        "description": "Foremost a geek. A nice guy on a good day. Basketball fan. Nico forced me to be a Laker fan. Tweets are my own.",
+        "id": "20796464",
+        "location": "Orlando, FL",
+        "name": "Gregor Vučajnk",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1887142597472178176/-ilvPAeg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2553,
+          "following_count": 1700,
+          "like_count": 15226,
+          "listed_count": 95,
+          "media_count": 1792,
+          "post_count": 27907
+        },
+        "url": "",
+        "username": "GregKnowsAI",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2013-08-05T16:25:56.000Z",
+        "description": "co-founder @mainframe. prev: @figma @diagram @facebook.",
+        "id": "1648182403",
+        "location": "NYC",
+        "name": "Vincent van der Meulen",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1005529542373457920/PLm2vl58_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 10148,
+          "following_count": 1873,
+          "like_count": 32675,
+          "listed_count": 125,
+          "media_count": 502,
+          "post_count": 4646
+        },
+        "url": "",
+        "username": "vinvan",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-01-06T20:17:35.000Z",
+        "description": "DSPy didn't work. LangChain was a mess. I share lessons from over a decade of building AI at Google, LinkedIn, and startups.",
+        "id": "1214279737599594496",
+        "location": "Keep Learning →",
+        "name": "Skylar Payne",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038970466027921408/C4s5A4PE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1608,
+          "following_count": 615,
+          "like_count": 5092,
+          "listed_count": 40,
+          "media_count": 224,
+          "post_count": 5428
+        },
+        "url": "https://t.co/vStVLZoFGx",
+        "username": "skylar_b_payne",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-03-14T18:37:25.000Z",
+        "description": "Helping folks Build Better Websites 💿 @remix_run @ReactRouter / @shopify",
+        "id": "123024132",
+        "location": "Philadelphia, PA",
+        "name": "Matt Brophy",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/752518815/me_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1413,
+          "following_count": 461,
+          "like_count": 5204,
+          "listed_count": 28,
+          "media_count": 214,
+          "post_count": 7271
+        },
+        "url": "https://t.co/OiOojmD50k",
+        "username": "brophdawg11",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-04-12T08:19:05.000Z",
+        "description": "A journey of a thousand miles begins with a single step\n \n👨‍💻 Maintainer of TanStack AI & Devtools\n📚 Cooking at @CopilotKit",
+        "id": "1646065309973880834",
+        "location": "Bosnia and Herzegovina",
+        "name": "Alem Tuzlak 🇧🇦",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103103009483796480/zutrRGtN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4255,
+          "following_count": 767,
+          "like_count": 19485,
+          "listed_count": 40,
+          "media_count": 824,
+          "post_count": 12309
+        },
+        "url": "https://t.co/Jiv243tH7b",
+        "username": "AlemTuzlak",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-01-10T19:36:53.000Z",
+        "description": "I make software. Working at @SocketSecurity Previously @manyver_se, SSB, @cyclejs, RxJS. Opinions expressed are my own.",
+        "id": "460451827",
+        "location": "Helsinki, Finland",
+        "name": "André Staltz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834561694682451968/KshTAeET_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25033,
+          "following_count": 326,
+          "like_count": 16472,
+          "listed_count": 838,
+          "media_count": 919,
+          "post_count": 13572
+        },
+        "url": "https://t.co/y24kmdZZOF",
+        "username": "andrestaltz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2007-03-27T11:55:39.000Z",
+        "description": "Adventures in software & design. Founder of @playbit_, designer of Inter, @Figma, @Spotify. Eng & design @Facebook",
+        "id": "2475171",
+        "location": "Berkeley",
+        "name": "Rasmus Andersson",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1996997851591917568/4zelt7SC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 95253,
+          "following_count": 3018,
+          "like_count": 56191,
+          "listed_count": 1584,
+          "media_count": 4617,
+          "post_count": 48585
+        },
+        "url": "https://t.co/lZOwz3qtCD",
+        "username": "rsms",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-04-29T14:13:35.000Z",
+        "description": "Teaching at https://t.co/8oTR8kCPmr. Previously @linear, @vercel",
+        "id": "1255500442898964481",
+        "name": "Emil Kowalski",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1469017066795679751/CjEOyirb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124681,
+          "following_count": 175,
+          "like_count": 5844,
+          "listed_count": 1253,
+          "media_count": 263,
+          "post_count": 1251
+        },
+        "url": "https://t.co/sFR78xS9QA",
+        "username": "emilkowalski",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-08-01T11:21:38.000Z",
+        "description": "Creator of @parceljs and @lightningcss. Engineer @adobe working on React Aria and React Spectrum.",
+        "id": "15687937",
+        "location": "San Francisco",
+        "name": "Devon Govett",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1703999923153436672/CsOAxp9d_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 43578,
+          "following_count": 1144,
+          "like_count": 10464,
+          "listed_count": 679,
+          "media_count": 1381,
+          "post_count": 58538
+        },
+        "url": "https://t.co/VPxX4pWjiU",
+        "username": "devongovett",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-03-13T16:41:12.000Z",
+        "description": "Cofounder, AI @EQTYLab / prev dc - complex systems / veteran / For fun: @plannotator",
+        "id": "1767953999192301570",
+        "location": "NYC",
+        "name": "Michael Ramos",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1993077560985767936/kJPMmCOb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2646,
+          "following_count": 1127,
+          "like_count": 5392,
+          "listed_count": 35,
+          "media_count": 263,
+          "post_count": 2205
+        },
+        "url": "https://t.co/M5cGbVzkMD",
+        "username": "backnotprop",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-03-03T19:03:30.000Z",
+        "description": "Tracking the AI frontier: models, agents, research, leaks & pre-release signals. I test, investigate and build. ⛄❄️🌲🌌⭐",
+        "id": "1499460382158725120",
+        "location": "Tips, leaks & collabs → DM 🦌⭐",
+        "name": "Token Gremlin",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126212729622896640/CJStKaB7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24329,
+          "following_count": 1784,
+          "like_count": 139024,
+          "listed_count": 244,
+          "media_count": 1915,
+          "post_count": 10029
+        },
+        "url": "https://t.co/UYfd5oObu2",
+        "username": "TokenGremlin",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-07-28T06:16:04.000Z",
+        "description": "Drinking sake on a Suzuki, we in Osaka Bay",
+        "id": "890818115474341888",
+        "location": "Japan",
+        "name": "◢ smokedsausagesupper46",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094026958749466624/i9fMs-UL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 23,
+          "following_count": 53,
+          "like_count": 253,
+          "listed_count": 0,
+          "media_count": 32,
+          "post_count": 198
+        },
+        "url": "",
+        "username": "osaka_87",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2022-10-01T05:03:01.000Z",
+        "description": "Creating the computing engine for next era. Cloud | Backend | Frontend | AI Infra",
+        "id": "1576075120778559488",
+        "location": "Shanghai, China",
+        "name": "wang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2002296930400120832/nUmhlcb6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4184,
+          "following_count": 1228,
+          "like_count": 11333,
+          "listed_count": 23,
+          "media_count": 720,
+          "post_count": 9306
+        },
+        "url": "",
+        "username": "wangzhr4",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-11-09T02:43:46.000Z",
+        "description": "Member of Technical Staff @Firecrawl\n\nfueled by tacos and cortados",
+        "id": "213506390",
+        "location": "~/tijuana/",
+        "name": "Abimael Martell",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2017351383108976640/BLMYC17G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1472,
+          "following_count": 362,
+          "like_count": 9987,
+          "listed_count": 16,
+          "media_count": 491,
+          "post_count": 10952
+        },
+        "url": "https://t.co/PiszcLIqDB",
+        "username": "abimaelmartell",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-03-27T17:25:44.000Z",
+        "description": "",
+        "id": "14237028",
+        "name": "SuperIronBob🐺🎖🧪🗡️",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/898271603275948032/GQEeyyMN_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 269,
+          "following_count": 3610,
+          "like_count": 528285,
+          "listed_count": 2,
+          "media_count": 508,
+          "post_count": 13405
+        },
+        "url": "",
+        "username": "SuperIronBob",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2021-07-10T22:55:35.000Z",
+        "description": "Tech Journalism with zero ads, & zero Big Tech influence.  We cover the Big Tech stories that other publications are afraid to touch.",
+        "id": "1413994775267643396",
+        "name": "The Lunduke Journal",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1784836672175120384/XH6pIfYL_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 40119,
+          "following_count": 704,
+          "like_count": 50887,
+          "listed_count": 311,
+          "media_count": 4133,
+          "post_count": 10281
+        },
+        "url": "https://t.co/mF63OK7BTn",
+        "username": "LundukeJournal",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2011-07-03T01:13:26.000Z",
+        "description": "",
+        "id": "328250510",
+        "name": "Sherlock",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1424055028/SmallFox_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 47,
+          "following_count": 44,
+          "like_count": 4019,
+          "listed_count": 0,
+          "media_count": 31,
+          "post_count": 173
+        },
+        "url": "",
+        "username": "CanadianOddity",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2015-08-13T09:46:24.000Z",
+        "description": "frontend engineer & test enthusiast\nworking relentlessly on https://t.co/I0rJUXmyGr, closing the gap between the inner and outer verification loop",
+        "id": "3419771205",
+        "location": "Wien, Österreich",
+        "name": "Ábel Énekes",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115777391884713984/76UaijtF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 72,
+          "like_count": 654,
+          "listed_count": 0,
+          "media_count": 49,
+          "post_count": 670
+        },
+        "url": "https://t.co/1HnsQEZqeR",
+        "username": "enekes_abel",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "result_count": 25
+  }
+}

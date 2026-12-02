@@ -1,4 +1,4 @@
-# i asked grok bot to make a video about how the music in https://t.co/sa18sM28uD was made! i started by clumsily describi
+# i asked grok bot to make a video about how the music in https://t.co/sa18sM28uD was made! i started by clumsily describing something i wanted (i have 0 experience making music): gameboyish music, seamlessly transitioning between variations of a main melody like another game i had played (genshin)
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2119313621188849806

@@ -78,6 +78,11 @@ people:
         source_type: x
         visibility: public
         scanner: x-archive
+      - path: poteto/talks
+        source_type: notes
+        visibility: public
+        scanner: files
+        glob: "*.md"
   - slug: bbkirstry
     name: 小晚不在
     primary_purpose: 自媒体

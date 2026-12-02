@@ -1,4 +1,4 @@
-# my number 1 tip for controlling your grok @bot usage is to avoid scheduled routines that run too frequently. for example
+# my number 1 tip for controlling your grok @bot usage is to avoid scheduled routines that run too frequently. for example, a 15 min routine runs almost 100 times a day, and every run consumes tokens. hourly or a few times a day is usually good enough.
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2091368467060662497

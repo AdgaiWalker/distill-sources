@@ -1,0 +1,3393 @@
+{
+  "data": [
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109259204351381971",
+      "created_at": "2026-10-11T15:43:37.000Z",
+      "display_text_range": [
+        20,
+        44
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:43:37.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109308950952980816"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "18191376",
+            "start": 0,
+            "username": "waldekm"
+          },
+          {
+            "end": 19,
+            "id": "3432386097",
+            "start": 9,
+            "username": "bendee983"
+          }
+        ]
+      },
+      "id": "2109308950952980816",
+      "in_reply_to_user_id": "18191376",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 869,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109307098710376725",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@waldekm @bendee983 yeah I’d agree with that",
+      "url": "https://x.com/poteto/status/2109308950952980816"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109161829146706167",
+      "created_at": "2026-10-11T15:39:03.000Z",
+      "display_text_range": [
+        13,
+        204
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:39:03.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109307800367337744"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1256230723067011073",
+            "start": 0,
+            "username": "RaresPortan"
+          }
+        ]
+      },
+      "id": "2109307800367337744",
+      "in_reply_to_user_id": "1256230723067011073",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 384,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109162810366177458",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@RaresPortan humans are still responsible, but they effect change by designing a better agent loop, not hand editing the code. in that sense i think agents are just tools, the wielder is still on the hook",
+      "url": "https://x.com/poteto/status/2109307800367337744"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109186363673465337",
+      "created_at": "2026-10-11T15:37:23.000Z",
+      "display_text_range": [
+        17,
+        251
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:37:23.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109307380605595996"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "569274844",
+            "start": 0,
+            "username": "enjoyingthewind"
+          }
+        ]
+      },
+      "id": "2109307380605595996",
+      "in_reply_to_user_id": "2832427459",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 4993,
+        "like_count": 11,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109307096152092880",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@enjoyingthewind i will also add that there are many human written codebases no one fully understands. you simply cannot fit all the details in your brain when the code has grown large enough. we have always needed to deal with imperfect understanding",
+      "url": "https://x.com/poteto/status/2109307380605595996"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109186363673465337",
+      "created_at": "2026-10-11T15:36:15.000Z",
+      "display_text_range": [
+        17,
+        295
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:36:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109307096152092880"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "569274844",
+            "start": 0,
+            "username": "enjoyingthewind"
+          }
+        ]
+      },
+      "id": "2109307096152092880",
+      "in_reply_to_user_id": "569274844",
+      "lang": "en",
+      "note_tweet": {
+        "text": "i think my point is that agents are like a mirror. If you guide it and constrain it well, it can produce code you consider good. so that point doesn’t change, if the code is slop it’s because the pilot doesn’t recognize what good code is and how to design a system that produces the good stuff"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 5177,
+        "like_count": 23,
+        "quote_count": 1,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109187472236433490",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@enjoyingthewind i think my point is that agents are like a mirror. If you guide it and constrain it well, it can produce code you consider good. so that point doesn’t change, if the code is slop it’s because the pilot doesn’t recognize what good code is and how to design a system that produces",
+      "url": "https://x.com/poteto/status/2109307096152092880"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109225830148690226",
+      "created_at": "2026-10-11T15:33:57.000Z",
+      "display_text_range": [
+        14,
+        293
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:33:57.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109306518869008470"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1489295812848926722",
+            "start": 0,
+            "username": "rockatanescu"
+          }
+        ]
+      },
+      "id": "2109306518869008470",
+      "in_reply_to_user_id": "1489295812848926722",
+      "lang": "en",
+      "note_tweet": {
+        "text": "my argument is that all code is slop. slop is simply a slur and not a real objective definition. everyone considers code they wrote good and what others wrote that they don’t understand slop \n\nit’s not a useful term for a true discussion on the topic. I’d maybe ask you to define what you mean when you say slop"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 54,
+        "impression_count": 55803,
+        "like_count": 702,
+        "quote_count": 15,
+        "reply_count": 50,
+        "retweet_count": 18
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109225830148690226",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@rockatanescu my argument is that all code is slop. slop is simply a slur and not a real objective definition. everyone considers code they wrote good and what others wrote that they don’t understand slop \n\nit’s not a useful term for a true discussion on the topic. I’d maybe ask you to define",
+      "url": "https://x.com/poteto/status/2109306518869008470"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109259204351381971",
+      "created_at": "2026-10-11T15:32:06.000Z",
+      "display_text_range": [
+        11,
+        287
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:32:06.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109306052495946239"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "3432386097",
+            "start": 0,
+            "username": "bendee983"
+          }
+        ]
+      },
+      "id": "2109306052495946239",
+      "in_reply_to_user_id": "3432386097",
+      "lang": "en",
+      "note_tweet": {
+        "text": "my hypothesis is that maintainability is not as important as it used to be. the whole point of “making code easy to change” was because it took a lot of human effort to change code. well, agents make it trivial! \n\nthought experiment: if the code is correct, bug free, fast and efficient with resources, and the agent is always easily able to change it, why does it matter?\n\nnot to mention that agents will continue getting more and more capable. my argument is that the definition of Good Code has changed"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 222,
+        "impression_count": 116817,
+        "like_count": 821,
+        "quote_count": 29,
+        "reply_count": 101,
+        "retweet_count": 34
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109259204351381971",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@bendee983 my hypothesis is that maintainability is not as important as it used to be. the whole point of “making code easy to change” was because it took a lot of human effort to change code. well, agents make it trivial! \n\nthought experiment: if the code is correct, bug free, fast and",
+      "url": "https://x.com/poteto/status/2109306052495946239"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10045225402",
+            "name": "X"
+          }
+        }
+      ],
+      "conversation_id": "2109283123162673418",
+      "created_at": "2026-10-11T15:28:25.000Z",
+      "display_text_range": [
+        11,
+        115
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:28:25.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109305125781299432"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "142731803",
+            "start": 0,
+            "username": "karlhorky"
+          }
+        ]
+      },
+      "id": "2109305125781299432",
+      "in_reply_to_user_id": "142731803",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 4068,
+        "like_count": 33,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109283123162673418",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@karlhorky i do talk about the drawbacks and how I solve them, that’s my whole thing lol. check out my pinned tweet",
+      "url": "https://x.com/poteto/status/2109305125781299432"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109199699878252697",
+      "created_at": "2026-10-11T15:20:32.000Z",
+      "display_text_range": [
+        22,
+        301
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:20:32.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109303139224698943"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "1688091027964563457",
+            "start": 0,
+            "username": "fjzeit"
+          },
+          {
+            "end": 21,
+            "id": "783293966",
+            "start": 8,
+            "username": "voidcompiler"
+          }
+        ]
+      },
+      "id": "2109303139224698943",
+      "in_reply_to_user_id": "1688091027964563457",
+      "lang": "en",
+      "note_tweet": {
+        "text": "i actually intentionally left out maintainability/complexity as properties of good code. not that I don’t think they’re relevant, but they’re properties of the syntax not properties of the output, which are the 3 I landed on. it’s also weird for me to say this (as i do take care with my agents to write maintainable code), but my hypothesis is that it was only good because humans wrote the code. the real goal with those best practices was to make “code easy to change” (by humans). \n\nwell, agents, especially those running on the latest frontier models, can work in any codebase. code is easy to change! you can simply refactor and rewrite code trivially by just telling it to. therefore the only properties that matter are the runtime aspects: correctness, bug free, fast and efficient\n\nput another way: when agents write everything, does it matter if the code is concise or clean if the other 3 properties are true?"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 408,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109205444912906732",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@fjzeit @voidcompiler i actually intentionally left out maintainability/complexity as properties of good code. not that I don’t think they’re relevant, but they’re properties of the syntax not properties of the output, which are the 3 I landed on. it’s also weird for me to say this (as i do take care",
+      "url": "https://x.com/poteto/status/2109303139224698943"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10045225402",
+            "name": "X"
+          }
+        }
+      ],
+      "conversation_id": "2109110547824378140",
+      "created_at": "2026-10-11T15:10:02.000Z",
+      "display_text_range": [
+        11,
+        85
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:10:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109300499153555513"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1433952902243094530",
+            "start": 0,
+            "username": "friedglue"
+          }
+        ]
+      },
+      "id": "2109300499153555513",
+      "in_reply_to_user_id": "1433952902243094530",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1031,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109127424688734468",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@friedglue in my pinned tweet i talk about how we should use agents to pay down debt!",
+      "url": "https://x.com/poteto/status/2109300499153555513"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109110547824378140",
+      "created_at": "2026-10-11T15:07:49.000Z",
+      "display_text_range": [
+        10,
+        82
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:07:49.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109299942988890141"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1040038874007797760",
+            "start": 0,
+            "username": "PEpigone"
+          }
+        ]
+      },
+      "id": "2109299942988890141",
+      "in_reply_to_user_id": "1040038874007797760",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 780,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109181147829735746",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@PEpigone i did: I think people use slop more as a slur. it has no real definition",
+      "url": "https://x.com/poteto/status/2109299942988890141"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109110547824378140",
+      "created_at": "2026-10-11T15:06:48.000Z",
+      "display_text_range": [
+        11,
+        59
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:06:48.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109299685982929063"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1322871835",
+            "start": 0,
+            "username": "CoderCarl"
+          }
+        ]
+      },
+      "id": "2109299685982929063",
+      "in_reply_to_user_id": "1322871835",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1403,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109139012883796046",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@CoderCarl if your agent is writing bad code, that’s on you",
+      "url": "https://x.com/poteto/status/2109299685982929063"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109110547824378140",
+      "created_at": "2026-10-11T15:05:22.000Z",
+      "display_text_range": [
+        9,
+        78
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:05:22.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109299324983370061"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "14955023",
+            "start": 0,
+            "username": "Donny_V"
+          }
+        ]
+      },
+      "id": "2109299324983370061",
+      "in_reply_to_user_id": "14955023",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 765,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109284089601589515",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@Donny_V it’s our job now to figure out how to get agents to write better code",
+      "url": "https://x.com/poteto/status/2109299324983370061"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109110547824378140",
+      "created_at": "2026-10-11T15:01:24.000Z",
+      "display_text_range": [
+        17,
+        91
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T16:01:24.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109298326718050736"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1941737278478680064",
+            "start": 0,
+            "username": "stephenandstuff"
+          }
+        ]
+      },
+      "id": "2109298326718050736",
+      "in_reply_to_user_id": "1941737278478680064",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 979,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109281442530459984",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@stephenandstuff usually no, you just delete it and if you need it back there’s git history",
+      "url": "https://x.com/poteto/status/2109298326718050736"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109110547824378140",
+      "created_at": "2026-10-11T14:59:44.000Z",
+      "display_text_range": [
+        20,
+        37
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T15:59:44.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109297906620723673"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "285243804",
+            "start": 0,
+            "username": "followbl"
+          },
+          {
+            "end": 19,
+            "id": "2100244184389107712",
+            "start": 10,
+            "username": "bendlang"
+          }
+        ]
+      },
+      "id": "2109297906620723673",
+      "in_reply_to_user_id": "285243804",
+      "lang": "ht",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2104,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109121180397605375",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@followbl @bendlang lol rip Ben Dlang",
+      "url": "https://x.com/poteto/status/2109297906620723673"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109110547824378140",
+      "created_at": "2026-10-11T14:54:14.000Z",
+      "display_text_range": [
+        13,
+        49
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T15:54:14.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109296524777967881"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "460451827",
+            "start": 0,
+            "username": "andrestaltz"
+          }
+        ]
+      },
+      "id": "2109296524777967881",
+      "in_reply_to_user_id": "460451827",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 1406,
+        "like_count": 10,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109240262018867603",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@andrestaltz my posts are all 100% organic poteto",
+      "url": "https://x.com/poteto/status/2109296524777967881"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Cities around the world",
+            "id": "156",
+            "name": "Cities"
+          },
+          "entity": {
+            "description": "london",
+            "id": "855412191050121217",
+            "name": "London"
+          }
+        }
+      ],
+      "conversation_id": "2109173263159202265",
+      "created_at": "2026-10-11T06:44:27.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T07:44:27.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109173263159202265"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2832427459",
+            "start": 3,
+            "username": "poteto"
+          }
+        ]
+      },
+      "id": "2109173263159202265",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 0,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1970
+      },
+      "referenced_tweets": [
+        {
+          "id": "2102050467505430555",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @poteto: here's how i shipped 2,500 PRs last month to production\n\nthis was originally supposed to be for Cursor Compile in London. i cou…",
+      "url": "https://x.com/poteto/status/2109173263159202265"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        }
+      ],
+      "conversation_id": "2109161032837124357",
+      "created_at": "2026-10-11T05:55:51.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:55:51.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109161032837124357"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "175592485",
+            "start": 3,
+            "username": "bradzacher"
+          }
+        ]
+      },
+      "id": "2109161032837124357",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2534,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 21
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109159474518728831",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @bradzacher: Speaking as someone whose career mission has been linting, guardrails, and code quality at massive scales -- I can whole-he…",
+      "url": "https://x.com/poteto/status/2109161032837124357"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108865540735349239",
+      "created_at": "2026-10-11T05:32:16.000Z",
+      "display_text_range": [
+        7,
+        12
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:32:16.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109155099616624657"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 6,
+            "id": "1769408431423643648",
+            "start": 0,
+            "username": "lypnv"
+          }
+        ]
+      },
+      "id": "2109155099616624657",
+      "in_reply_to_user_id": "1769408431423643648",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3792,
+        "like_count": 59,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108865540735349239",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@lypnv fixed",
+      "url": "https://x.com/poteto/status/2109155099616624657"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108872588029997299",
+      "created_at": "2026-10-11T05:32:06.000Z",
+      "display_text_range": [
+        14,
+        19
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:32:06.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109155056134357222"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1319617668186542087",
+            "start": 0,
+            "username": "oxfrancesco_"
+          }
+        ]
+      },
+      "id": "2109155056134357222",
+      "in_reply_to_user_id": "1319617668186542087",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3205,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108872588029997299",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@oxfrancesco_ we do",
+      "url": "https://x.com/poteto/status/2109155056134357222"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108881401718141329",
+      "created_at": "2026-10-11T05:31:56.000Z",
+      "display_text_range": [
+        12,
+        42
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:31:56.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109155016640758071"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "49582952",
+            "start": 0,
+            "username": "mariusfanu"
+          }
+        ]
+      },
+      "id": "2109155016640758071",
+      "in_reply_to_user_id": "49582952",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11177,
+        "like_count": 156,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108881401718141329",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@mariusfanu this might be considered abuse",
+      "url": "https://x.com/poteto/status/2109155016640758071"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108887407923982447",
+      "created_at": "2026-10-11T05:31:39.000Z",
+      "display_text_range": [
+        17,
+        47
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:31:39.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109154943240483110"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1175081803314585600",
+            "start": 0,
+            "username": "dhruvalgolakiya"
+          }
+        ]
+      },
+      "id": "2109154943240483110",
+      "in_reply_to_user_id": "1175081803314585600",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 4339,
+        "like_count": 60,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108887407923982447",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@dhruvalgolakiya webhooks are already available",
+      "url": "https://x.com/poteto/status/2109154943240483110"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108598136096657892",
+      "created_at": "2026-10-11T05:30:47.000Z",
+      "display_text_range": [
+        28,
+        49
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:30:47.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109154725421871392"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1319617668186542087",
+            "start": 0,
+            "username": "oxfrancesco_"
+          },
+          {
+            "end": 27,
+            "id": "1825243355501973504",
+            "start": 14,
+            "username": "noah_z_zhang"
+          }
+        ]
+      },
+      "id": "2109154725421871392",
+      "in_reply_to_user_id": "1319617668186542087",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 569,
+        "like_count": 3,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2108962704874426671",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@oxfrancesco_ @noah_z_zhang this has been deleted",
+      "url": "https://x.com/poteto/status/2109154725421871392"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2108649508955648408",
+      "created_at": "2026-10-11T05:30:04.000Z",
+      "display_text_range": [
+        25,
+        26
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:30:04.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109154546455117930"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "2269676263",
+            "start": 0,
+            "username": "thecsguy"
+          },
+          {
+            "end": 24,
+            "id": "2048564521631916032",
+            "start": 10,
+            "username": "ConnorTalksAI"
+          }
+        ]
+      },
+      "id": "2109154546455117930",
+      "in_reply_to_user_id": "2269676263",
+      "lang": "qme",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 549,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109094232149643632",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@thecsguy @ConnorTalksAI 👀",
+      "url": "https://x.com/poteto/status/2109154546455117930"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109114554823188554",
+      "created_at": "2026-10-11T05:29:35.000Z",
+      "display_text_range": [
+        10,
+        15
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:29:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109154423952036272"
+      ],
+      "id": "2109154423952036272",
+      "in_reply_to_user_id": "1742578012820824064",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3962,
+        "like_count": 24,
+        "quote_count": 0,
+        "reply_count": 7,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109114554823188554",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@dbocar12 doubt",
+      "url": "https://x.com/poteto/status/2109154423952036272"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2109024196760305861",
+      "created_at": "2026-10-11T05:24:25.000Z",
+      "display_text_range": [
+        17,
+        33
+      ],
+      "edit_controls": {
+        "editable_until": "2026-10-11T06:24:25.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2109153122526662682"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "3091161",
+            "start": 0,
+            "username": "TheNicholasNick"
+          }
+        ]
+      },
+      "id": "2109153122526662682",
+      "in_reply_to_user_id": "3091161",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1410,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2109070632491303140",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@TheNicholasNick try /poteto-help",
+      "url": "https://x.com/poteto/status/2109153122526662682"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "18191376",
+        "conversation_id": "2109259204351381971",
+        "created_at": "2026-10-11T15:36:16.000Z",
+        "display_text_range": [
+          19,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:36:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109307098710376725"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 18,
+              "id": "3432386097",
+              "start": 8,
+              "username": "bendee983"
+            }
+          ]
+        },
+        "id": "2109307098710376725",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 864,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109306052495946239",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto @bendee983 Would you say that changing code that’s “easy to change” cheaper than equivalent that’s “hard to change”?"
+      },
+      {
+        "author_id": "1256230723067011073",
+        "conversation_id": "2109161829146706167",
+        "created_at": "2026-10-11T06:02:54.000Z",
+        "display_text_range": [
+          0,
+          180
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T07:02:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109162810366177458"
+        ],
+        "id": "2109162810366177458",
+        "in_reply_to_user_id": "1256230723067011073",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 189,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109161829146706167",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "the main problem now is with the ownership of the code. who is responsible for 10x more code that is never read by a human? who is responsible for any damage produced by that code?"
+      },
+      {
+        "author_id": "2832427459",
+        "conversation_id": "2109186363673465337",
+        "created_at": "2026-10-11T15:36:15.000Z",
+        "display_text_range": [
+          17,
+          295
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T16:36:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109307096152092880"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "569274844",
+              "start": 0,
+              "username": "enjoyingthewind"
+            }
+          ]
+        },
+        "id": "2109307096152092880",
+        "in_reply_to_user_id": "569274844",
+        "lang": "en",
+        "note_tweet": {
+          "text": "i think my point is that agents are like a mirror. If you guide it and constrain it well, it can produce code you consider good. so that point doesn’t change, if the code is slop it’s because the pilot doesn’t recognize what good code is and how to design a system that produces the good stuff"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 5177,
+          "like_count": 23,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109187472236433490",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@enjoyingthewind i think my point is that agents are like a mirror. If you guide it and constrain it well, it can produce code you consider good. so that point doesn’t change, if the code is slop it’s because the pilot doesn’t recognize what good code is and how to design a system that produces"
+      },
+      {
+        "author_id": "569274844",
+        "conversation_id": "2109186363673465337",
+        "created_at": "2026-10-11T07:40:54.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T08:40:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109187472236433490"
+        ],
+        "id": "2109187472236433490",
+        "in_reply_to_user_id": "569274844",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 452,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109187018131493064",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "BUT where I disagree: usually human written code has been understood by a human, so there is certain intentionality - it tracks, and it can be understood by spending time with it. Where as LLM written code shows these slopmarkers, the immersion breaks - hand has six fingers."
+      },
+      {
+        "author_id": "1489295812848926722",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2109225830148690226",
+        "created_at": "2026-10-11T10:13:20.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T11:13:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109225830148690226"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/poteto/status/…",
+              "end": 300,
+              "expanded_url": "https://twitter.com/poteto/status/2109110547824378140",
+              "start": 277,
+              "url": "https://t.co/qhPmgVJ7gE"
+            }
+          ]
+        },
+        "id": "2109225830148690226",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 50,
+          "impression_count": 48405,
+          "like_count": 716,
+          "quote_count": 10,
+          "reply_count": 38,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "\"codebases have always contained slop. we have always been okay with this\"\n\nNo, we have not been okay with slop.\n\nAsk any developer about some slop they wrote and you will get back an explanation about time constraints or unclear specifications and how they had to compromise. https://t.co/qhPmgVJ7gE"
+      },
+      {
+        "author_id": "3432386097",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2109259204351381971",
+        "created_at": "2026-10-11T12:25:57.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T13:25:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109259204351381971"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/poteto/status/…",
+              "end": 304,
+              "expanded_url": "https://twitter.com/poteto/status/2109110547824378140",
+              "start": 281,
+              "url": "https://t.co/xsuRklaQcY"
+            }
+          ]
+        },
+        "id": "2109259204351381971",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Thought-provoking take on AI and coding. I would make one small correction. I think good code is:\n\n1- Correct\n2- Bug-free\n3- Fast and cost-efficient to run\n4- Well-architected\n\nBy no. 4 I mean it should have the right set of abstractions and hierarchies to be able to expand it in directions that matter. Not overdesigned to make it hard to navigate, and not too flat to make it hard to make changes without breaking other parts.\n\nAdmittedly, AI can produce code that has all these characteristics and be testable. But it takes a software engineer to get the AI coding agents to produce that code. \n\nWhen you're not specific enough in your request, you leave it to the agent to make those design decisions, and the agent does not know beforehand what kind of future plans you might have, so it will make decisions that might be functional but not optimal."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 100,
+          "impression_count": 31905,
+          "like_count": 171,
+          "quote_count": 1,
+          "reply_count": 18,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Thought-provoking take on AI and coding. I would make one small correction. I think good code is:\n\n1- Correct\n2- Bug-free\n3- Fast and cost-efficient to run\n4- Well-architected\n\nBy no. 4 I mean it should have the right set of abstractions and hierarchies to be able to expand it in https://t.co/xsuRklaQcY"
+      },
+      {
+        "author_id": "142731803",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2109283123162673418",
+        "created_at": "2026-10-11T14:00:59.000Z",
+        "display_text_range": [
+          0,
+          275
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:00:59.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109283123162673418"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/poteto/status/…",
+              "end": 299,
+              "expanded_url": "https://twitter.com/poteto/status/2109110547824378140",
+              "start": 276,
+              "url": "https://t.co/3qQZebRkOE"
+            }
+          ]
+        },
+        "id": "2109283123162673418",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 7871,
+          "like_count": 104,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "this seems like an AI sales pitch wrapped in rhetoric\n\nAI slop is a thing, not the same as human slop (more insidious: multiplies much faster + heavy AI reliance decreases your skills to detect it)\n\nI think people working at AI companies could talk less hype + more drawbacks https://t.co/3qQZebRkOE"
+      },
+      {
+        "author_id": "1688091027964563457",
+        "conversation_id": "2109199699878252697",
+        "created_at": "2026-10-11T08:52:19.000Z",
+        "display_text_range": [
+          14,
+          272
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T09:52:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109205444912906732"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "783293966",
+              "start": 0,
+              "username": "voidcompiler"
+            }
+          ]
+        },
+        "id": "2109205444912906732",
+        "in_reply_to_user_id": "783293966",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 431,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109204298420678758",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@voidcompiler well she did talk about mental models. i carried that through. might be my inference there, but i think those mental models are still relevant, although now we have the option of higher-level mental models when it's appropriate and responsible to adopt them."
+      },
+      {
+        "author_id": "1433952902243094530",
+        "conversation_id": "2109110547824378140",
+        "created_at": "2026-10-11T03:42:18.000Z",
+        "display_text_range": [
+          8,
+          143
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T04:42:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109127424688734468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109127424688734468",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 848,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto Do you think we have a need for tech debt anymore? Or is anything that would put us in debt an agentic misfire that should be corrected"
+      },
+      {
+        "author_id": "1040038874007797760",
+        "conversation_id": "2109110547824378140",
+        "created_at": "2026-10-11T07:15:46.000Z",
+        "display_text_range": [
+          8,
+          146
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T08:15:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109181147829735746"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109181147829735746",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 679,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto If you're going to write an essay on slop, perhaps you should define it. Especially when deciding the prevalence of slop over \"good code\"."
+      },
+      {
+        "author_id": "1322871835",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          }
+        ],
+        "conversation_id": "2109110547824378140",
+        "created_at": "2026-10-11T04:28:21.000Z",
+        "display_text_range": [
+          8,
+          102
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T05:28:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109139012883796046"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109139012883796046",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1363,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto “Some code was bad before AI, so let’s just give up completely and ship bad AI generated code”"
+      },
+      {
+        "author_id": "14955023",
+        "conversation_id": "2109110547824378140",
+        "created_at": "2026-10-11T14:04:50.000Z",
+        "display_text_range": [
+          8,
+          288
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T15:04:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109284089601589515"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109284089601589515",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 624,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto You're missing the scale of slop being created.JR devs submit slop,but you can catch it,correct them, and help them improve.Everyone owns that code.But what happens when an agent builds an entire feature set or app?It works, but nobody owns it,and it keeps producing the same slop"
+      },
+      {
+        "author_id": "1941737278478680064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2109110547824378140",
+        "created_at": "2026-10-11T13:54:19.000Z",
+        "display_text_range": [
+          8,
+          118
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T14:54:19.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109281442530459984"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109281442530459984",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 862,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto Do pro software people ever keep code they no longer use? Like in case they need a feature they’ve removed etc"
+      },
+      {
+        "author_id": "285243804",
+        "conversation_id": "2109110547824378140",
+        "created_at": "2026-10-11T03:17:29.000Z",
+        "display_text_range": [
+          8,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T04:17:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109121180397605375"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 25,
+              "id": "2100244184389107712",
+              "start": 16,
+              "username": "bendlang"
+            }
+          ]
+        },
+        "id": "2109121180397605375",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2295,
+          "like_count": 6,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto thought @bendlang was a person, and said, damn, Ben's gotta a lot of work to do"
+      },
+      {
+        "author_id": "460451827",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10045225402",
+              "name": "X"
+            }
+          }
+        ],
+        "conversation_id": "2109110547824378140",
+        "created_at": "2026-10-11T11:10:40.000Z",
+        "display_text_range": [
+          8,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T12:10:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109240262018867603"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109240262018867603",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1442,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto Given how many tweets you've been posting, let me ask: is writing now \"solved\" too? 👀"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2101938030122868736"
+          ]
+        },
+        "author_id": "2832427459",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026364234",
+              "name": "Samsung "
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "10026230384",
+              "name": "Samsung Galaxy"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Cell phones",
+              "id": "848920700073123840",
+              "name": "Cell Phones"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Mobile",
+              "id": "848985956778561538",
+              "name": "Mobile"
+            }
+          },
+          {
+            "domain": {
+              "description": "Cities around the world",
+              "id": "156",
+              "name": "Cities"
+            },
+            "entity": {
+              "description": "london",
+              "id": "855412191050121217",
+              "name": "London"
+            }
+          }
+        ],
+        "conversation_id": "2102050467505430555",
+        "created_at": "2026-09-21T15:01:00.000Z",
+        "display_text_range": [
+          0,
+          270
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-21T16:01:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2102050467505430555"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 180,
+              "id": "2085838061347217408",
+              "start": 176,
+              "username": "Bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/NgrGz7tmPM",
+              "end": 294,
+              "expanded_url": "https://x.com/poteto/status/2102050467505430555/video/1",
+              "media_key": "13_2101938030122868736",
+              "start": 271,
+              "url": "https://t.co/NgrGz7tmPM"
+            }
+          ]
+        },
+        "id": "2102050467505430555",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38080,
+          "impression_count": 4759037,
+          "like_count": 22630,
+          "quote_count": 668,
+          "reply_count": 851,
+          "retweet_count": 1970
+        },
+        "reply_settings": "everyone",
+        "text": "here's how i shipped 2,500 PRs last month to production\n\nthis was originally supposed to be for Cursor Compile in London. i couldn't make it since i was livestreaming for Grok @Bot Galaxy so i'm making it available for free here on X! watch it on 2x speed, i talk slowly https://t.co/NgrGz7tmPM"
+      },
+      {
+        "author_id": "175592485",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2109159474518728831",
+        "created_at": "2026-10-11T05:49:39.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T06:49:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109159474518728831"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/poteto/status/…",
+              "end": 302,
+              "expanded_url": "https://twitter.com/poteto/status/2109110547824378140",
+              "start": 279,
+              "url": "https://t.co/2NSAkKZcce"
+            }
+          ]
+        },
+        "id": "2109159474518728831",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Speaking as someone whose career mission has been linting, guardrails, and code quality at massive scales -- I can whole-heartedly vouch for the fact that most of humanity is, in fact, a slop factory and that all codebases have always contained slop.\n\nBy-and-large agents aren't much sloppier than the average human now-a-days.\n\nSure they do generate plenty of garbage -- but you only notice it because you're pair-programming with them. If you pair-programmed with some of the people you work with you'd probably see rounds of slop many of those people also go through before eventually refining and producing a reviewable PR.\n\nI could fill many volumes about the slop I've seen over the last decade. I have seen some of the \"war crimes\" committed to a codebase by humans. I've also seen a lot of complete and utter filth produced by agents and committed to a codebase! \n\nBut the common theme you'd find across all the volumes is this: as disgusting as the code may have been, the code did, in fact, work and it did what it needed to."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 112,
+          "impression_count": 27292,
+          "like_count": 352,
+          "quote_count": 5,
+          "reply_count": 19,
+          "retweet_count": 21
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109110547824378140",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Speaking as someone whose career mission has been linting, guardrails, and code quality at massive scales -- I can whole-heartedly vouch for the fact that most of humanity is, in fact, a slop factory and that all codebases have always contained slop.\n\nBy-and-large agents aren't https://t.co/2NSAkKZcce"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2108865455435714560"
+          ]
+        },
+        "author_id": "1769408431423643648",
+        "conversation_id": "2108865540735349239",
+        "created_at": "2026-10-10T10:21:40.000Z",
+        "display_text_range": [
+          0,
+          153
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:21:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108865540735349239"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/NlhJ4XpqPD",
+              "end": 177,
+              "expanded_url": "https://x.com/lypnv/status/2108865540735349239/photo/1",
+              "media_key": "3_2108865455435714560",
+              "start": 154,
+              "url": "https://t.co/NlhJ4XpqPD"
+            }
+          ]
+        },
+        "id": "2108865540735349239",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3951,
+          "like_count": 8,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "poteto poteto poteto this is getting annoying since my update this morning... \"Couldn't refresh\" / \"Can't load notifications\" (unsure of the latter text) https://t.co/NlhJ4XpqPD"
+      },
+      {
+        "author_id": "1319617668186542087",
+        "conversation_id": "2108872588029997299",
+        "created_at": "2026-10-10T10:49:40.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T11:49:40.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108872588029997299"
+        ],
+        "id": "2108872588029997299",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3110,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "Hey poteto poteto poteto can we pls have a ctrl 1,2,3 shortcut to change across Bot's profiles like we do in superhuman?"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2108881327936212992"
+          ]
+        },
+        "author_id": "49582952",
+        "conversation_id": "2108881401718141329",
+        "created_at": "2026-10-10T11:24:41.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:24:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108881401718141329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/EpVMMzJOjq",
+              "end": 72,
+              "expanded_url": "https://x.com/mariusfanu/status/2108881401718141329/photo/1",
+              "media_key": "3_2108881327936212992",
+              "start": 49,
+              "url": "https://t.co/EpVMMzJOjq"
+            }
+          ]
+        },
+        "id": "2108881401718141329",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 12500,
+          "like_count": 46,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "poteto poteto poteto would this trigger Opus 5.5 https://t.co/EpVMMzJOjq"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2108886968872644608"
+          ]
+        },
+        "author_id": "1175081803314585600",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1407811550987972617",
+              "name": "Industries"
+            }
+          }
+        ],
+        "conversation_id": "2108887407923982447",
+        "created_at": "2026-10-10T11:48:33.000Z",
+        "display_text_range": [
+          0,
+          252
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T12:48:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2108887407923982447"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 131,
+              "id": "2832427459",
+              "start": 124,
+              "username": "poteto"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/U6evklXAHs",
+              "end": 276,
+              "expanded_url": "https://x.com/dhruvalgolakiya/status/2108887407923982447/video/1",
+              "media_key": "13_2108886968872644608",
+              "start": 253,
+              "url": "https://t.co/U6evklXAHs"
+            },
+            {
+              "display_url": "x.com/bot/status/210…",
+              "end": 300,
+              "expanded_url": "https://twitter.com/bot/status/2108609764766908772",
+              "start": 277,
+              "url": "https://t.co/OCf4oLMIkv"
+            }
+          ]
+        },
+        "id": "2108887407923982447",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 13,
+          "impression_count": 6644,
+          "like_count": 22,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108609764766908772",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Asked bot to \"create interface that you think I can use with your connected email\" and it came up with this \n\npoteto poteto @poteto \n\nis there any plans in future to expose api or webhook something so we can built actual working interface from grokbot? https://t.co/U6evklXAHs https://t.co/OCf4oLMIkv"
+      },
+      {
+        "author_id": "1319617668186542087",
+        "conversation_id": "2108598136096657892",
+        "created_at": "2026-10-10T16:47:46.000Z",
+        "display_text_range": [
+          14,
+          60
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-10T17:47:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2108962704874426671"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1825243355501973504",
+              "start": 0,
+              "username": "noah_z_zhang"
+            }
+          ]
+        },
+        "id": "2108962704874426671",
+        "in_reply_to_user_id": "1825243355501973504",
+        "lang": "ht",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 394,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108598136096657892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@noah_z_zhang Poteto poteto poteto we found a critical bug 😂"
+      },
+      {
+        "author_id": "2269676263",
+        "conversation_id": "2108649508955648408",
+        "created_at": "2026-10-11T01:30:24.000Z",
+        "display_text_range": [
+          15,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T02:30:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109094232149643632"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2048564521631916032",
+              "start": 0,
+              "username": "ConnorTalksAI"
+            }
+          ]
+        },
+        "id": "2109094232149643632",
+        "in_reply_to_user_id": "2048564521631916032",
+        "lang": "pl",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 385,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2108649508955648408",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@ConnorTalksAI poteto poteto poteto"
+      },
+      {
+        "author_id": "1742578012820824064",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2109114554823188554",
+        "created_at": "2026-10-11T02:51:09.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T03:51:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2109114554823188554"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 137,
+              "id": "2832427459",
+              "start": 130,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109114554823188554",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 4009,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "It seems when you say poteto poteto poteto three times you might get an answer from someone and also get a Grok Bot 3 month Trail @poteto \n\nDo not ask where I heard that 🤭"
+      },
+      {
+        "author_id": "3091161",
+        "conversation_id": "2109024196760305861",
+        "created_at": "2026-10-10T23:56:38.000Z",
+        "display_text_range": [
+          8,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-11T00:56:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2109070632491303140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2109070632491303140",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1381,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2109024196760305861",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto Having to know all these /slash commands feels very unhelpful - is it really the only way?\n\nWhen you crack that omg 🚀 🌕"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2014-09-26T01:06:36.000Z",
+        "description": "Grok @Bot at @SpaceXSI",
+        "id": "2832427459",
+        "location": "OC",
+        "name": "lauren",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357591,
+          "following_count": 911,
+          "like_count": 20235,
+          "listed_count": 2780,
+          "media_count": 546,
+          "tweet_count": 8319
+        },
+        "url": "https://t.co/nqeRdY62ee",
+        "username": "poteto",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-12-17T15:44:13.000Z",
+        "description": "I help teams establish what good Agent Experience means, measure it credibly, and use that evidence to guide investments. DevRel @ Microsoft",
+        "id": "18191376",
+        "location": "Alphen aan den Rijn, NL",
+        "name": "Waldek Mastykarz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1670040743006617602/N5VnH4YU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 11662,
+          "following_count": 461,
+          "like_count": 39801,
+          "listed_count": 377,
+          "media_count": 2695,
+          "tweet_count": 36287
+        },
+        "url": "https://t.co/G55VObwehF",
+        "username": "waldekm",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2015-08-20T05:35:50.000Z",
+        "description": "Software Engineer | Tech analyst | Thinker | Student of life | Founder of @bdtechtalks",
+        "id": "3432386097",
+        "location": "In a private namespace",
+        "name": "Ben Dickson",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/641843731834998784/nu0IyFv0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7570,
+          "following_count": 691,
+          "like_count": 18212,
+          "listed_count": 617,
+          "media_count": 779,
+          "tweet_count": 11735
+        },
+        "url": "https://t.co/vzSLFmNk2d",
+        "username": "bendee983",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-05-01T14:35:38.000Z",
+        "description": "I'm a web developer & designer living in Timisoara, Romania 🇷🇴. I prefer to code in HTML, CSS & JavaScript and I love simple and fast software 🚀.",
+        "id": "1256230723067011073",
+        "location": "Timisoara",
+        "name": "Rares Portan",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1256230894026752002/5W8iCyEQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 75,
+          "following_count": 290,
+          "like_count": 2092,
+          "listed_count": 2,
+          "media_count": 54,
+          "tweet_count": 1713
+        },
+        "url": "https://t.co/aIg993FehN",
+        "username": "RaresPortan",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2012-05-02T17:26:20.000Z",
+        "description": "",
+        "id": "569274844",
+        "location": "Helsinki, Finland",
+        "name": "//TODO: fix later 🐳",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1594805085040779264/jal9fmrR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 900,
+          "following_count": 7505,
+          "like_count": 214666,
+          "listed_count": 12,
+          "media_count": 1097,
+          "tweet_count": 47336
+        },
+        "url": "",
+        "username": "enjoyingthewind",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-02-03T17:52:55.000Z",
+        "description": "Junior applied AI engineer, ex-Ruby developer",
+        "id": "1489295812848926722",
+        "location": "Bucharest, Romania",
+        "name": "Andrei Maxim",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2094511041765883904/b5n8bFxk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 793,
+          "following_count": 453,
+          "like_count": 18259,
+          "listed_count": 10,
+          "media_count": 768,
+          "tweet_count": 5279
+        },
+        "url": "https://t.co/zUfnCbV1dv",
+        "username": "rockatanescu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-05-11T16:18:24.000Z",
+        "description": "Technical Founder, Curriculum Engineer @upleveled_io .\nOrg Team React Amsterdam, AmsterdamJS.\nCanadian, Austrian, he/him",
+        "id": "142731803",
+        "location": "Amsterdam",
+        "name": "Karl Horky",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/858703912769081345/edLyRpPr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2031,
+          "following_count": 4844,
+          "like_count": 39912,
+          "listed_count": 54,
+          "media_count": 574,
+          "tweet_count": 10993
+        },
+        "url": "https://t.co/xTtRcopDxi",
+        "username": "karlhorky",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2023-08-06T07:34:29.000Z",
+        "description": "original lode coder · story teller\nsystems programmer · architect\nOwnership-First · cognitive ownership\nAgentic software development · Rust, C# AoT",
+        "id": "1688091027964563457",
+        "location": "Sydney",
+        "name": "fj",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127675656553349120/MfRCJ-Sj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3458,
+          "following_count": 1743,
+          "like_count": 59711,
+          "listed_count": 25,
+          "media_count": 2787,
+          "tweet_count": 39324
+        },
+        "url": "https://t.co/YAdxpjDOFT",
+        "username": "fjzeit",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-08-26T22:16:40.000Z",
+        "description": "In code space, no one can hear you scream.\n\nStaring into the void* ptr = NULL;\n\n.NET dev\nAI and maths nerd\nBitcoin enthusiast\nCrusader against fake agile",
+        "id": "783293966",
+        "location": "UK",
+        "name": "Void Compiler 💾⚡",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1771858046618157056/iERXXlpe_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 335,
+          "following_count": 445,
+          "like_count": 33997,
+          "listed_count": 11,
+          "media_count": 135,
+          "tweet_count": 8734
+        },
+        "url": "",
+        "username": "voidcompiler",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2021-09-04T00:39:57.000Z",
+        "description": "software engineer",
+        "id": "1433952902243094530",
+        "name": "Joshua Hayes",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112370164016496640/zG1fjnvy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27,
+          "following_count": 186,
+          "like_count": 2909,
+          "listed_count": 0,
+          "media_count": 25,
+          "tweet_count": 236
+        },
+        "url": "",
+        "username": "friedglue",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2018-09-13T00:46:05.000Z",
+        "description": "He/Him | INTP | Brogrammer\nNew Atlanticist | Pessoan Flaneurist\nBurkian, Semicolon Extremist\nWarrior Poet - Spiritual Kshatriya",
+        "id": "1040038874007797760",
+        "name": "Mikon",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2008775667161174016/3FjFkHNE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 321,
+          "following_count": 565,
+          "like_count": 130299,
+          "listed_count": 2,
+          "media_count": 198,
+          "tweet_count": 20507
+        },
+        "url": "",
+        "username": "PEpigone",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2013-04-02T16:52:46.000Z",
+        "description": "C/C++ programmer, systems, new Rubyist, old Pythoneer.",
+        "id": "1322871835",
+        "location": "New York",
+        "name": "Carl The Great",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/950912172707794944/2UKWNsd8_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41,
+          "following_count": 21,
+          "like_count": 1762,
+          "listed_count": 0,
+          "media_count": 105,
+          "tweet_count": 2139
+        },
+        "url": "",
+        "username": "CoderCarl",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2008-05-30T14:36:29.000Z",
+        "description": "Musician & Comic fan.",
+        "id": "14955023",
+        "name": "Don Vin",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1478850443392561163/yJ_awmAZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 924,
+          "following_count": 1770,
+          "like_count": 179718,
+          "listed_count": 106,
+          "media_count": 1463,
+          "tweet_count": 88229
+        },
+        "url": "",
+        "username": "Donny_V",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2025-07-06T05:53:48.000Z",
+        "description": "I'm an accountant. I talk a lot about stocks.",
+        "id": "1941737278478680064",
+        "name": "Stephen Y",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1941745539369889792/42Uo4dsM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 32,
+          "following_count": 235,
+          "like_count": 5676,
+          "listed_count": 0,
+          "media_count": 70,
+          "tweet_count": 2002
+        },
+        "url": "",
+        "username": "stephenandstuff",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2011-04-20T20:04:09.000Z",
+        "description": "cto @metaintro - getting you ready for the ai revolution",
+        "id": "285243804",
+        "location": "context obj of an llm",
+        "name": "Brad Larson",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2001683788208668673/Jsw7Z3nS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 921,
+          "following_count": 689,
+          "like_count": 3295,
+          "listed_count": 19,
+          "media_count": 137,
+          "tweet_count": 2836
+        },
+        "url": "https://t.co/0r1r9EjkOj",
+        "username": "followbl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-09-16T15:24:15.000Z",
+        "description": "A fast language that blocks AI mistakes by proof.",
+        "id": "2100244184389107712",
+        "name": "Bend Lang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100317373035061248/277Q_44z_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3206,
+          "following_count": 2,
+          "like_count": 2,
+          "listed_count": 24,
+          "media_count": 0,
+          "tweet_count": 3
+        },
+        "url": "https://t.co/LdP18yX6VP",
+        "username": "bendlang",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-01-10T19:36:53.000Z",
+        "description": "I make software. Working at @SocketSecurity Previously @manyver_se, SSB, @cyclejs, RxJS. Opinions expressed are my own.",
+        "id": "460451827",
+        "location": "Helsinki, Finland",
+        "name": "André Staltz",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1834561694682451968/KshTAeET_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 25033,
+          "following_count": 326,
+          "like_count": 16472,
+          "listed_count": 838,
+          "media_count": 919,
+          "tweet_count": 13572
+        },
+        "url": "https://t.co/y24kmdZZOF",
+        "username": "andrestaltz",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-08-07T01:34:13.000Z",
+        "description": "Computer scientist Cider drinker Dungeon Master\n@TSESLint Maintainer\nSoftware Engineer @SpaceXSI (prev @Canva, @Meta)",
+        "id": "175592485",
+        "location": "Adelaide, Australia",
+        "name": "Brad Zacher",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107320668987809792/D9AMR38I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1155,
+          "following_count": 388,
+          "like_count": 2598,
+          "listed_count": 21,
+          "media_count": 271,
+          "tweet_count": 2729
+        },
+        "url": "https://t.co/AP2Os7901R",
+        "username": "bradzacher",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-03-17T17:00:48.000Z",
+        "description": "Lead programmer working on a Readwise / Pocket / Reader replacement in React Native. https://t.co/AxfBHPXDwD",
+        "id": "1769408431423643648",
+        "location": "Earth, for now.",
+        "name": "lypanov",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2127001016667193344/fULJ6rYd_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 88,
+          "following_count": 192,
+          "like_count": 17518,
+          "listed_count": 1,
+          "media_count": 93,
+          "tweet_count": 5358
+        },
+        "url": "https://t.co/LcK2kkSEUL",
+        "username": "lypnv",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-10-23T12:32:35.000Z",
+        "description": "🇮🇹, AI Addict & Advisor, Anime Lover. | Head of AI @Humane_Lab | Best AI News @Mirai_Newz | @DevinAI Ambassador",
+        "id": "1319617668186542087",
+        "location": "Palermo, Sicily",
+        "name": "Francesco Oddo | AI Arc",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113648208685436928/43Sy7_FF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2279,
+          "following_count": 1121,
+          "like_count": 22159,
+          "listed_count": 20,
+          "media_count": 1611,
+          "tweet_count": 10567
+        },
+        "url": "https://t.co/WXmAXwpPK6",
+        "username": "oxfrancesco_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-06-22T09:27:59.000Z",
+        "description": "iOS Engineer. Technology Enthusiast. Opinionated.",
+        "id": "49582952",
+        "location": "London, UK",
+        "name": "Marius Fanu",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1275067129750933513/TLrYqnOR_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 959,
+          "following_count": 204,
+          "like_count": 7107,
+          "listed_count": 14,
+          "media_count": 8414,
+          "tweet_count": 25287
+        },
+        "url": "https://t.co/wNyn1v9Pw5",
+        "username": "mariusfanu",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2019-09-20T16:18:42.000Z",
+        "description": "23, full time building products. part time code, design, and posting what i’m on.",
+        "id": "1175081803314585600",
+        "name": "Dhruval",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120191391058042880/4vtXXXCV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8431,
+          "following_count": 896,
+          "like_count": 20539,
+          "listed_count": 67,
+          "media_count": 2000,
+          "tweet_count": 13689
+        },
+        "url": "https://t.co/qwzfA8QQU7",
+        "username": "dhruvalgolakiya",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-08-18T18:48:31.000Z",
+        "description": "You can stop at any time, so why now?\nhttps://t.co/wEnXWLKUUR\n18yo solo founder\nhttps://t.co/soWONryurU\n$337.14 MRR\nGoal: 1K MRR",
+        "id": "1825243355501973504",
+        "location": "Montreal, Qc, Canada",
+        "name": "Noah Zixin Zhang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2099182325481246721/gZF23vxS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 908,
+          "following_count": 576,
+          "like_count": 3162,
+          "listed_count": 2,
+          "media_count": 807,
+          "tweet_count": 4770
+        },
+        "url": "https://t.co/p8eZpp1gF1",
+        "username": "noah_z_zhang",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2013-12-31T01:34:46.000Z",
+        "description": "software engineer @google. prev: @aws\nmaking TPUs faster for Gemini\nopinions are my own",
+        "id": "2269676263",
+        "location": "San Francisco, CA",
+        "name": "nick",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1880377637086064640/FT14IBXr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9023,
+          "following_count": 4092,
+          "like_count": 43881,
+          "listed_count": 62,
+          "media_count": 800,
+          "tweet_count": 41460
+        },
+        "url": "https://t.co/3DWxmIengZ",
+        "username": "thecsguy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-04-27T00:46:57.000Z",
+        "description": "17. Building with AI after school. Projects, experiments, and what actually works on a regular laptop.",
+        "id": "2048564521631916032",
+        "name": "Connor",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072770014290059264/WE2Iad86_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4717,
+          "following_count": 2204,
+          "like_count": 21666,
+          "listed_count": 19,
+          "media_count": 416,
+          "tweet_count": 20715
+        },
+        "url": "",
+        "username": "ConnorTalksAI",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2024-01-03T16:06:09.000Z",
+        "description": "🌐 A Lifelong Learner",
+        "id": "1742578012820824064",
+        "location": "Paris",
+        "name": "Racob",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1840719852907966464/zLPJzBkZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 65,
+          "following_count": 535,
+          "like_count": 138,
+          "listed_count": 0,
+          "media_count": 36,
+          "tweet_count": 119
+        },
+        "url": "",
+        "username": "d_racob",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2007-04-01T00:48:24.000Z",
+        "description": "“The eighties” are way more than 10yrs ago, brain takes a while to catch up when doing the math on that…",
+        "id": "3091161",
+        "location": "I'm around, DM me",
+        "name": "Nicholas Nick",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1920452040985083905/X5Ew6tBj_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 476,
+          "following_count": 2134,
+          "like_count": 10211,
+          "listed_count": 36,
+          "media_count": 435,
+          "tweet_count": 9791
+        },
+        "url": "",
+        "username": "TheNicholasNick",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2109308950952980816",
+    "next_token": "b26v89c19zqg8o3juzizkmeoim6xbl6vax419rv4czo8t",
+    "oldest_id": "2109153122526662682",
+    "result_count": 25
+  }
+}

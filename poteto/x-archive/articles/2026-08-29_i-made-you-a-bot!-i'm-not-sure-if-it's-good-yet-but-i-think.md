@@ -1,4 +1,4 @@
-# i made you a bot! i'm not sure if it's good yet but i think if you talk to it, give it a lot of context about the most t
+# i made you a bot! i'm not sure if it's good yet but i think if you talk to it, give it a lot of context about the most tedious parts of your business, and connect it to apps you already use, it would maybe help you automate some of it. if you have processes that aren't digitized (eg paperwork) then you might need to figure out how to do that so Grok @Bot can see that data and actually work with it
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2093544292660965749

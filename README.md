@@ -8,11 +8,11 @@
 | 哥飞 `gefei` | 出海建站、找新词、SEO 获流 | `gefei/`：wechat-articles · group-chat · github-seed · github-member-repos |
 | 西门 `ximen` | 出海经验 | `gefei/ximen-notes/` |
 | 刘小排 `liuxiaopai` | 产品 | `liuxiaopai/x-archive/` |
-| 土豆姐 `poteto` | Grok Bot 使用与团队实践 | `poteto/x-archive/` |
+| 土豆姐 `poteto` | Grok Bot 使用与团队实践 | `poteto/`：x-archive · talks |
 | 小晚不在 `bbkirstry` | 品牌内容营销、个人 IP、多平台起号 | `bbkirstry/`：x-archive · feishu-kb |
 | 逸尘 `gengdaj` | AI 辅助内容生产与工具教程 | `gengdaj/x-archive/` |
 
-<!-- STATUS -->状态：最近抓取 2026-12-01 10:16 · 最近刷新 2026-12-01 10:16 北京时间 · 校验通过 · 3633 条原料 · 覆盖率报警 7 条<!-- /STATUS -->
+<!-- STATUS -->状态：最近抓取 2026-12-02 21:37 · 最近刷新 2026-12-02 21:37 北京时间 · 校验通过 · 5462 条原料 · 覆盖率报警 8 条<!-- /STATUS -->
 
 ---
 

@@ -1,4 +1,4 @@
-# i tend to use my swarm for refactoring, for example i made a skill that goes through all the commits to the grok bot cod
+# i tend to use my swarm for refactoring, for example i made a skill that goes through all the commits to the grok bot codebase and checks if we let any slop or perf regressions in. if we do i add new lint rules to guard against them
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2093070988074508763

@@ -1,0 +1,2088 @@
+{
+  "data": [
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T05:48:28.000Z",
+      "edit_history_tweet_ids": [
+        "2119668423617851876"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "14930686",
+            "start": 0,
+            "username": "ezyang"
+          }
+        ]
+      },
+      "id": "2119668423617851876",
+      "in_reply_to_user_id": "14930686",
+      "public_metrics": {
+        "bookmark_count": 6,
+        "impression_count": 6959,
+        "like_count": 42,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119628194475037033",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ezyang great thread!",
+      "url": "https://x.com/poteto/status/2119668423617851876"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T04:14:06.000Z",
+      "edit_history_tweet_ids": [
+        "2119644677276352758"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1513875445",
+            "start": 3,
+            "username": "mdamore9"
+          }
+        ]
+      },
+      "id": "2119644677276352758",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3869,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 109
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119623664941584718",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @mdamore9: We hear all your feedback, especially on usage limits and model routing and will be improving things overnight. Over the comi…",
+      "url": "https://x.com/poteto/status/2119644677276352758"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T04:10:28.000Z",
+      "edit_history_tweet_ids": [
+        "2119643763052261598"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "44196397",
+            "start": 3,
+            "username": "elonmusk"
+          },
+          {
+            "end": 62,
+            "id": "2085838061347217408",
+            "start": 58,
+            "username": "Bot"
+          }
+        ]
+      },
+      "id": "2119643763052261598",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2405,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5216
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119617455102333206",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @elonmusk: Just did a round table review with the Grok @Bot engineering team. \n\nFixes are being implemented overnight and you should not…",
+      "url": "https://x.com/poteto/status/2119643763052261598"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:48:48.000Z",
+      "edit_history_tweet_ids": [
+        "2119608110709198875"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "3110009052",
+            "start": 0,
+            "username": "0xDataWolf"
+          }
+        ]
+      },
+      "id": "2119608110709198875",
+      "in_reply_to_user_id": "3110009052",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1583,
+        "like_count": 3,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119606930889195710",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@0xDataWolf yep! you can also try /poteto-help and ask questions about what skills might be helpful",
+      "url": "https://x.com/poteto/status/2119608110709198875"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:48:00.000Z",
+      "edit_history_tweet_ids": [
+        "2119607908338168214"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1214279737599594496",
+            "start": 0,
+            "username": "skylar_b_payne"
+          }
+        ]
+      },
+      "id": "2119607908338168214",
+      "in_reply_to_user_id": "1214279737599594496",
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 3361,
+        "like_count": 13,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119532802861625717",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@skylar_b_payne i use this for end to end flows that i want to verify work correctly. for example in grok bot, i used this pattern to fix bugs with our notifications system as it was spamming people on their phones even though they were on the desktop client. i find this especially helpful when",
+      "url": "https://x.com/poteto/status/2119607908338168214"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:45:47.000Z",
+      "edit_history_tweet_ids": [
+        "2119607350453776677"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2060451201125376000",
+            "start": 0,
+            "username": "ASaltyVet"
+          }
+        ]
+      },
+      "id": "2119607350453776677",
+      "in_reply_to_user_id": "2060451201125376000",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2959,
+        "like_count": 5,
+        "quote_count": 1,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119530707026653650",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ASaltyVet we are working on the usage issue! i think these deterministic checks actually help you save on tokens in the long run, as the checks are done through code rather than through the agent. it's a one time token cost to create the skill",
+      "url": "https://x.com/poteto/status/2119607350453776677"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:44:05.000Z",
+      "edit_history_tweet_ids": [
+        "2119606923700117568"
+      ],
+      "id": "2119606923700117568",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1365,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "@dkfiander i did add it to /setup-pstack but you can also run it independently",
+      "url": "https://x.com/poteto/status/2119606923700117568"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:43:39.000Z",
+      "edit_history_tweet_ids": [
+        "2119606813767385164"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "1233500053882441731",
+            "start": 0,
+            "username": "bckth34d"
+          }
+        ]
+      },
+      "id": "2119606813767385164",
+      "in_reply_to_user_id": "1233500053882441731",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1552,
+        "like_count": 6,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119562743225450646",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@bckth34d that's what /statechart is for, it lets you visually verify that it's correct since only you know what your product is supposed to do",
+      "url": "https://x.com/poteto/status/2119606813767385164"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:43:07.000Z",
+      "edit_history_tweet_ids": [
+        "2119606681743339774"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2505293024",
+            "start": 0,
+            "username": "YuriKushch"
+          }
+        ]
+      },
+      "id": "2119606681743339774",
+      "in_reply_to_user_id": "2505293024",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1323,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119546216346456247",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@YuriKushch yea it's just another tool to add to the toolbox",
+      "url": "https://x.com/poteto/status/2119606681743339774"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:42:33.000Z",
+      "edit_history_tweet_ids": [
+        "2119606538054840602"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "3419771205",
+            "start": 0,
+            "username": "enekes_abel"
+          }
+        ]
+      },
+      "id": "2119606538054840602",
+      "in_reply_to_user_id": "3419771205",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 1689,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119539812478992496",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@enekes_abel where i've found this the most useful is when i'm trying to validate some end to end part of my app. for example, user notifications across multiple clients like desktop, iOS, android and making sure you don't duplicate notifications and mark them as read correctly\n\nyou can",
+      "url": "https://x.com/poteto/status/2119606538054840602"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:40:53.000Z",
+      "edit_history_tweet_ids": [
+        "2119606119559782488"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "3110009052",
+            "start": 0,
+            "username": "0xDataWolf"
+          }
+        ]
+      },
+      "id": "2119606119559782488",
+      "in_reply_to_user_id": "3110009052",
+      "public_metrics": {
+        "bookmark_count": 7,
+        "impression_count": 3580,
+        "like_count": 19,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119597906823168072",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@0xDataWolf that will create a new skill for you, eg /verify-notifications. that skill will contain a formal spec of your notifications system, stating what properties must hold true, then it will do model checking against various possible states to confirm that it's always true\n\n/statechart",
+      "url": "https://x.com/poteto/status/2119606119559782488"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-09T01:37:50.000Z",
+      "edit_history_tweet_ids": [
+        "2119605348751548684"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "706976922001997832",
+            "start": 0,
+            "username": "Fdfdz90"
+          }
+        ]
+      },
+      "id": "2119605348751548684",
+      "in_reply_to_user_id": "706976922001997832",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2063,
+        "like_count": 5,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119601396454740133",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Fdfdz90 i think it will be interesting to see how the programming language &amp; runtime community evolves over the next few years. i expect that we will see a renaissance in PL research and practitioners and perhaps someone will invent a language that would offer much more guarantees\n\nin",
+      "url": "https://x.com/poteto/status/2119605348751548684"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T23:15:09.000Z",
+      "edit_history_tweet_ids": [
+        "2119569442908803536"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "2269676263",
+            "start": 0,
+            "username": "thecsguy"
+          }
+        ]
+      },
+      "id": "2119569442908803536",
+      "in_reply_to_user_id": "2269676263",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11064,
+        "like_count": 16,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119553418868175166",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@thecsguy nice!",
+      "url": "https://x.com/poteto/status/2119569442908803536"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T23:04:22.000Z",
+      "edit_history_tweet_ids": [
+        "2119566727310901670"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1535225423658770434",
+            "start": 0,
+            "username": "maid_crypto"
+          }
+        ]
+      },
+      "id": "2119566727310901670",
+      "in_reply_to_user_id": "1535225423658770434",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 15554,
+        "like_count": 132,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119561518715117975",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@maid_crypto don’t worry about it!",
+      "url": "https://x.com/poteto/status/2119566727310901670"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T22:12:14.000Z",
+      "edit_history_tweet_ids": [
+        "2119553608081719316"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "58865213",
+            "start": 0,
+            "username": "ajambrosino"
+          },
+          {
+            "end": 25,
+            "id": "1535225423658770434",
+            "start": 13,
+            "username": "maid_crypto"
+          },
+          {
+            "end": 52,
+            "id": "1720665183188922368",
+            "start": 47,
+            "username": "grok"
+          }
+        ]
+      },
+      "id": "2119553608081719316",
+      "in_reply_to_user_id": "58865213",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 11078,
+        "like_count": 49,
+        "quote_count": 0,
+        "reply_count": 5,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119551563194912991",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ajambrosino @maid_crypto can't let our friend @grok think this is real 💀",
+      "url": "https://x.com/poteto/status/2119553608081719316"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T21:55:21.000Z",
+      "edit_history_tweet_ids": [
+        "2119549361323639139"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1535225423658770434",
+            "start": 0,
+            "username": "maid_crypto"
+          }
+        ]
+      },
+      "id": "2119549361323639139",
+      "in_reply_to_user_id": "1535225423658770434",
+      "public_metrics": {
+        "bookmark_count": 44,
+        "impression_count": 96887,
+        "like_count": 1713,
+        "quote_count": 2,
+        "reply_count": 62,
+        "retweet_count": 16
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119502389178974620",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@maid_crypto lol where did you get this from? i’ve been writing code since i was in high school",
+      "url": "https://x.com/poteto/status/2119549361323639139"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T20:12:51.000Z",
+      "edit_history_tweet_ids": [
+        "2119523566886785274"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1711580364886429696",
+            "start": 0,
+            "username": "HimanshuRawal05"
+          }
+        ]
+      },
+      "id": "2119523566886785274",
+      "in_reply_to_user_id": "1711580364886429696",
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 6943,
+        "like_count": 52,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119474599708827957",
+          "type": "quoted"
+        },
+        {
+          "id": "2119522888617533706",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@HimanshuRawal05 yup it’s being worked on! \n\nhttps://t.co/GdKa4IGUPj",
+      "url": "https://x.com/poteto/status/2119523566886785274"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T20:12:05.000Z",
+      "edit_history_tweet_ids": [
+        "2119523374200500615"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1510028300",
+            "start": 0,
+            "username": "rainwaterJay"
+          }
+        ]
+      },
+      "id": "2119523374200500615",
+      "in_reply_to_user_id": "1510028300",
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 3456,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119523322757325117",
+          "type": "quoted"
+        },
+        {
+          "id": "2119521996308631558",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@rainwaterJay https://t.co/DWX6wCXZ9M",
+      "url": "https://x.com/poteto/status/2119523374200500615"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T20:11:53.000Z",
+      "edit_history_tweet_ids": [
+        "2119523322757325117"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "73760911",
+            "start": 0,
+            "username": "TheRealAdilP"
+          }
+        ]
+      },
+      "id": "2119523322757325117",
+      "in_reply_to_user_id": "73760911",
+      "public_metrics": {
+        "bookmark_count": 21,
+        "impression_count": 18287,
+        "like_count": 38,
+        "quote_count": 3,
+        "reply_count": 1,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119521192969408576",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@TheRealAdilP the formal one uses formal verification languages to model your systems and check it. the regular one teaches your agent how to run and debug your app. \n\nboth work great together!",
+      "url": "https://x.com/poteto/status/2119523322757325117"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T20:08:44.000Z",
+      "edit_history_tweet_ids": [
+        "2119522528842649949"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "832218563964444672",
+            "start": 0,
+            "username": "spcxGOD"
+          }
+        ]
+      },
+      "id": "2119522528842649949",
+      "in_reply_to_user_id": "832218563964444672",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4899,
+        "like_count": 23,
+        "quote_count": 1,
+        "reply_count": 2,
+        "retweet_count": 2
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119474599708827957",
+          "type": "quoted"
+        },
+        {
+          "id": "2119521112673394807",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@spcxGOD we are working on it \n\nhttps://t.co/WSCcKFP758",
+      "url": "https://x.com/poteto/status/2119522528842649949"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T20:06:04.000Z",
+      "edit_history_tweet_ids": [
+        "2119521857997246890"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "3289695011",
+            "start": 0,
+            "username": "aaroncortes05"
+          }
+        ]
+      },
+      "id": "2119521857997246890",
+      "in_reply_to_user_id": "3289695011",
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 1185,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119416163616591978",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@aaroncortes05 it should work with any model! just point your agent to this repo \n\nhttps://t.co/SxilBe4Diu",
+      "url": "https://x.com/poteto/status/2119521857997246890"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T20:02:48.000Z",
+      "edit_history_tweet_ids": [
+        "2119521036660314339"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "end": 247,
+            "start": 224,
+            "url": "https://t.co/4arc9DYbjl"
+          }
+        ]
+      },
+      "id": "2119521036660314339",
+      "public_metrics": {
+        "bookmark_count": 7047,
+        "impression_count": 322884,
+        "like_count": 4965,
+        "quote_count": 33,
+        "reply_count": 172,
+        "retweet_count": 222
+      },
+      "referenced_tweets": [
+        {
+          "id": "2116552016218710389",
+          "type": "quoted"
+        }
+      ],
+      "text": "try this next “use /create-formal-verification-skill to model these state machines, one skill per subsystem. and use /statechart to visualize my most important user flows”\n\nboth skills are in pstack\n\nhttps://t.co/SxilBe4Diu https://t.co/4arc9DYbjl",
+      "url": "https://x.com/poteto/status/2119521036660314339"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T17:38:32.000Z",
+      "edit_history_tweet_ids": [
+        "2119484728567091442"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1518984544421965824",
+            "start": 3,
+            "username": "mattyp"
+          },
+          {
+            "end": 136,
+            "id": "2085838061347217408",
+            "start": 132,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2119484728567091442",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3355,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 311
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119474599708827957",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @mattyp: Improvements to token efficiency &amp; behavior in Grok Bot are underway\n\nMany of you have built important workflows on @bot - we w…",
+      "url": "https://x.com/poteto/status/2119484728567091442"
+    },
+    {
+      "author_id": "2832427459",
+      "created_at": "2026-11-08T17:38:24.000Z",
+      "edit_history_tweet_ids": [
+        "2119484695977267657"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "44196397",
+            "start": 3,
+            "username": "elonmusk"
+          }
+        ]
+      },
+      "id": "2119484695977267657",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2334,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 2819
+      },
+      "referenced_tweets": [
+        {
+          "id": "2119419126045454531",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @elonmusk: Grok Bot fixes for improved token efficiency and smarter behavior are underway",
+      "url": "https://x.com/poteto/status/2119484695977267657"
+    }
+  ],
+  "includes": {
+    "tweets": [
+      {
+        "author_id": "14930686",
+        "created_at": "2026-11-09T03:08:37.000Z",
+        "edit_history_tweet_ids": [
+          "2119628194475037033"
+        ],
+        "id": "2119628194475037033",
+        "public_metrics": {
+          "bookmark_count": 265,
+          "impression_count": 50283,
+          "like_count": 364,
+          "quote_count": 9,
+          "reply_count": 27,
+          "retweet_count": 34
+        },
+        "text": "Deciding how to help non-expert humans engage with formal verification specifications seems like one of the more important non-verifiable UX problems facing the rise of formal verification. 🧵"
+      },
+      {
+        "author_id": "1513875445",
+        "created_at": "2026-11-09T02:50:37.000Z",
+        "edit_history_tweet_ids": [
+          "2119623664941584718"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 251,
+              "id": "2085838061347217408",
+              "start": 247,
+              "username": "bot"
+            }
+          ],
+          "urls": [
+            {
+              "end": 296,
+              "start": 273,
+              "url": "https://t.co/I8pEqSwCBP"
+            }
+          ]
+        },
+        "id": "2119623664941584718",
+        "public_metrics": {
+          "bookmark_count": 110,
+          "impression_count": 133744,
+          "like_count": 2304,
+          "quote_count": 34,
+          "reply_count": 272,
+          "retweet_count": 109
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119617455102333206",
+            "type": "quoted"
+          }
+        ],
+        "text": "We hear all your feedback, especially on usage limits and model routing and will be improving things overnight. Over the coming weeks many improvements to the harness and routines will further enable you to get much more out of each subscription. @bot team is dedicated to https://t.co/I8pEqSwCBP"
+      },
+      {
+        "author_id": "44196397",
+        "created_at": "2026-11-09T02:25:56.000Z",
+        "edit_history_tweet_ids": [
+          "2119617455102333206"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 48,
+              "id": "2085838061347217408",
+              "start": 44,
+              "username": "bot"
+            }
+          ]
+        },
+        "id": "2119617455102333206",
+        "public_metrics": {
+          "bookmark_count": 4216,
+          "impression_count": 8235903,
+          "like_count": 72623,
+          "quote_count": 1410,
+          "reply_count": 10242,
+          "retweet_count": 5216
+        },
+        "text": "Just did a round table review with the Grok @Bot engineering team. \n\nFixes are being implemented overnight and you should notice a dramatic improvement by tomorrow. If not, reply to this post and we will address any remaining issues right away."
+      },
+      {
+        "author_id": "3110009052",
+        "created_at": "2026-11-09T01:44:07.000Z",
+        "edit_history_tweet_ids": [
+          "2119606930889195710"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119606930889195710",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1327,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119606119559782488",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto Thank you for the answer ! I’m enjoying pstack a lot. \n\nLast qn: I often can’t remember all skills relevant to the task, will poteto-mode be enough? It’s a router of sorts?"
+      },
+      {
+        "author_id": "1214279737599594496",
+        "created_at": "2026-11-08T20:49:33.000Z",
+        "edit_history_tweet_ids": [
+          "2119532802861625717"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119532802861625717",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 3796,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto How often do you find that state machines in apps are complex enough to warrant this? Most of the time, an app has many state machines… but each one is kind of small. And this starts to feel a bit like overkill"
+      },
+      {
+        "author_id": "2060451201125376000",
+        "created_at": "2026-11-08T20:41:14.000Z",
+        "edit_history_tweet_ids": [
+          "2119530707026653650"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119530707026653650",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3294,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto You always give out really great tips. I think the biggest problem is if we could get a filter for usage requirements that would be better. So many of these things are phenomenal but they come with the assumption of a certain limit of usage that 99% of us don't have. So they work"
+      },
+      {
+        "author_id": "1233500053882441731",
+        "created_at": "2026-11-08T22:48:32.000Z",
+        "edit_history_tweet_ids": [
+          "2119562743225450646"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119562743225450646",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1383,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto How do you validate that the generated TLA+ model actually matches the implementation, rather than proving properties of an incorrect abstraction?"
+      },
+      {
+        "author_id": "2505293024",
+        "created_at": "2026-11-08T21:42:51.000Z",
+        "edit_history_tweet_ids": [
+          "2119546216346456247"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119546216346456247",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1375,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto Thanks for sharing, really was a good read on making the tibo-game. However, the formal verification is not needed everywhere"
+      },
+      {
+        "author_id": "3419771205",
+        "created_at": "2026-11-08T21:17:25.000Z",
+        "edit_history_tweet_ids": [
+          "2119539812478992496"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119539812478992496",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1647,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto I'm planning to do a refactoring on some server-side areas, managing agent connections and stuff. \nThought about building a statchart and doing formal verification on it continuously as the new seam shapes. Then pass the model to /to-spec \nDo you think it's also good for working"
+      },
+      {
+        "author_id": "3110009052",
+        "created_at": "2026-11-09T01:08:15.000Z",
+        "edit_history_tweet_ids": [
+          "2119597906823168072"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119597906823168072",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3724,
+          "like_count": 4,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto dumb qns but what happens after calling /create-formal-verification-skill? Like \"fix all bugs in the state chart\" or sth?"
+      },
+      {
+        "author_id": "706976922001997832",
+        "created_at": "2026-11-09T01:22:07.000Z",
+        "edit_history_tweet_ids": [
+          "2119601396454740133"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119601396454740133",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2071,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto Do you ever foresee these types of skills / verification steps part of the actual model or harness itself?\n\nLike suppose we could find all of the best skills for every domain and include automatically in the model, everyone would automatically get the top tier results"
+      },
+      {
+        "author_id": "2269676263",
+        "created_at": "2026-11-08T22:11:29.000Z",
+        "edit_history_tweet_ids": [
+          "2119553418868175166"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119553418868175166",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 13157,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto I’ve used this on almost all my projects. It’s awesome for finding bugs 🐛 you didn’t even know existed"
+      },
+      {
+        "author_id": "1535225423658770434",
+        "created_at": "2026-11-08T22:43:40.000Z",
+        "edit_history_tweet_ids": [
+          "2119561518715117975"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119561518715117975",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 22080,
+          "like_count": 104,
+          "quote_count": 0,
+          "reply_count": 12,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119549361323639139",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto 我想我也被非cs出身和长期自学的拼接内容欺骗了，这样的切片内容非常多。fact check之后才知道你早在 Netflix 和 Meta React 团队就有多年工程经验，非 CS 科班不等于不会写代码。非常糟糕的结论，抱歉。"
+      },
+      {
+        "author_id": "58865213",
+        "created_at": "2026-11-08T22:04:06.000Z",
+        "edit_history_tweet_ids": [
+          "2119551563194912991"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 20,
+              "id": "1535225423658770434",
+              "start": 8,
+              "username": "maid_crypto"
+            }
+          ]
+        },
+        "id": "2119551563194912991",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 13941,
+          "like_count": 23,
+          "quote_count": 0,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119549361323639139",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto @maid_crypto lean into it"
+      },
+      {
+        "author_id": "1535225423658770434",
+        "created_at": "2026-11-08T18:48:42.000Z",
+        "edit_history_tweet_ids": [
+          "2119501983401071086",
+          "2119502389178974620"
+        ],
+        "id": "2119502389178974620",
+        "public_metrics": {
+          "bookmark_count": 42,
+          "impression_count": 132042,
+          "like_count": 157,
+          "quote_count": 1,
+          "reply_count": 55,
+          "retweet_count": 7
+        },
+        "text": "这个grokbot 负责人lauren tan到底是不是营销出来的啊\n看她访谈觉得挺实在的\n结果她硕她接触ai之前一行代码都不会✍️\n给我整睡不着了\n真的一行代码不会写的人\n靠ai\n能做到grok工程负责人级别工作吗\n 还是靠的是算力分配无限大，力大砖飞"
+      },
+      {
+        "author_id": "1711580364886429696",
+        "created_at": "2026-11-08T20:10:10.000Z",
+        "edit_history_tweet_ids": [
+          "2119522888617533706"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119522888617533706",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 7362,
+          "like_count": 27,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto Can you do something about the usage limits....they have made it too difficult to do anything with grok bot"
+      },
+      {
+        "author_id": "1518984544421965824",
+        "created_at": "2026-11-08T16:58:17.000Z",
+        "edit_history_tweet_ids": [
+          "2119474599708827957"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 124,
+              "id": "2085838061347217408",
+              "start": 120,
+              "username": "bot"
+            }
+          ],
+          "urls": [
+            {
+              "end": 280,
+              "start": 257,
+              "url": "https://t.co/vTJ2xf8Vvq"
+            }
+          ]
+        },
+        "id": "2119474599708827957",
+        "public_metrics": {
+          "bookmark_count": 541,
+          "impression_count": 769328,
+          "like_count": 5860,
+          "quote_count": 133,
+          "reply_count": 3108,
+          "retweet_count": 311
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119419126045454531",
+            "type": "quoted"
+          }
+        ],
+        "text": "Improvements to token efficiency &amp; behavior in Grok Bot are underway\n\nMany of you have built important workflows on @bot - we want to keep supporting you\n\nPlease reply with feedback on this post. I will read it all\n\nThank you sincerely for your support https://t.co/vTJ2xf8Vvq"
+      },
+      {
+        "author_id": "1510028300",
+        "created_at": "2026-11-08T20:06:37.000Z",
+        "edit_history_tweet_ids": [
+          "2119521996308631558"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119521996308631558",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3518,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto 这个 formal-verification 和普通 statechart 技能的区别在哪，能说下吗"
+      },
+      {
+        "author_id": "2832427459",
+        "created_at": "2026-11-08T20:11:53.000Z",
+        "edit_history_tweet_ids": [
+          "2119523322757325117"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "73760911",
+              "start": 0,
+              "username": "TheRealAdilP"
+            }
+          ]
+        },
+        "id": "2119523322757325117",
+        "in_reply_to_user_id": "73760911",
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 18287,
+          "like_count": 38,
+          "quote_count": 3,
+          "reply_count": 1,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521192969408576",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@TheRealAdilP the formal one uses formal verification languages to model your systems and check it. the regular one teaches your agent how to run and debug your app. \n\nboth work great together!"
+      },
+      {
+        "author_id": "73760911",
+        "created_at": "2026-11-08T20:03:25.000Z",
+        "edit_history_tweet_ids": [
+          "2119521192969408576"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119521192969408576",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 4899,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto What’s the difference between between the formal one and the regular one."
+      },
+      {
+        "author_id": "832218563964444672",
+        "created_at": "2026-11-08T20:03:06.000Z",
+        "edit_history_tweet_ids": [
+          "2119521112673394807"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119521112673394807",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 5252,
+          "like_count": 14,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119521036660314339",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto Nah not with grok bot like this"
+      },
+      {
+        "author_id": "3289695011",
+        "created_at": "2026-11-08T13:06:04.000Z",
+        "edit_history_tweet_ids": [
+          "2119416163616591978"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            },
+            {
+              "end": 18,
+              "id": "2832427459",
+              "start": 11,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2119416163616591978",
+        "in_reply_to_user_id": "2832427459",
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 934,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119313623155888626",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@poteto Hi @poteto!\n\nFirst of all, thanks for sharing! \n\nI’m trying this for my frontend designs since I’m not a designer.. \n\nCould you share a bit of your workflow for  /sharpen  and  /in-your-own-words ? \n\nDo you use a specific model for those, then switch for design or implementation?"
+      },
+      {
+        "author_id": "122246321",
+        "created_at": "2026-10-31T15:24:58.000Z",
+        "edit_history_tweet_ids": [
+          "2116552016218710389"
+        ],
+        "id": "2116552016218710389",
+        "public_metrics": {
+          "bookmark_count": 16075,
+          "impression_count": 2354924,
+          "like_count": 8800,
+          "quote_count": 307,
+          "reply_count": 168,
+          "retweet_count": 419
+        },
+        "text": "good prompt \"find all of the implicit state machines in my app\""
+      },
+      {
+        "author_id": "44196397",
+        "created_at": "2026-11-08T13:17:51.000Z",
+        "edit_history_tweet_ids": [
+          "2119419126045454531"
+        ],
+        "id": "2119419126045454531",
+        "public_metrics": {
+          "bookmark_count": 1289,
+          "impression_count": 7936074,
+          "like_count": 44151,
+          "quote_count": 1366,
+          "reply_count": 4942,
+          "retweet_count": 2819
+        },
+        "text": "Grok Bot fixes for improved token efficiency and smarter behavior are underway"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2014-09-26T01:06:36.000Z",
+        "description": "Grok @Bot at @SpaceXSI",
+        "id": "2832427459",
+        "location": "OC",
+        "name": "lauren",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357584,
+          "following_count": 911,
+          "like_count": 20235,
+          "listed_count": 2780,
+          "media_count": 546,
+          "tweet_count": 8319
+        },
+        "url": "https://t.co/nqeRdY62ee",
+        "username": "poteto",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-05-28T05:22:04.000Z",
+        "description": "I work on PyTorch at Meta. Chatty alt at @difficultyang.",
+        "id": "14930686",
+        "location": "Edison, NJ",
+        "name": "Edward Z. Yang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1580652675850506241/0T0msZ3S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 18252,
+          "following_count": 1815,
+          "like_count": 1321,
+          "listed_count": 263,
+          "media_count": 176,
+          "tweet_count": 9260
+        },
+        "url": "https://t.co/XkLd8khsgs",
+        "username": "ezyang",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2013-06-13T16:32:56.000Z",
+        "description": "@bot at SpaceXAI",
+        "id": "1513875445",
+        "location": "San Francisco",
+        "name": "Marco d'Amore",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1177842576944033793/rxPNAi0y_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2363,
+          "following_count": 486,
+          "like_count": 6849,
+          "listed_count": 32,
+          "media_count": 21,
+          "tweet_count": 278
+        },
+        "url": "",
+        "username": "mdamore9",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-06-02T20:12:29.000Z",
+        "description": "https://t.co/ZdBx5WABYx",
+        "id": "44196397",
+        "name": "Elon Musk",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239340804,
+          "following_count": 1430,
+          "like_count": 261181,
+          "listed_count": 171744,
+          "media_count": 4793,
+          "tweet_count": 113266
+        },
+        "url": "",
+        "username": "elonmusk",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "id": "2085838061347217408",
+        "name": "Grok Bot",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579483,
+          "following_count": 4,
+          "like_count": 3,
+          "listed_count": 2103,
+          "media_count": 60,
+          "tweet_count": 132030
+        },
+        "url": "https://t.co/PWG6KKqmBy",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2015-03-27T13:17:15.000Z",
+        "description": "ۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗۗWolf Down Crypto Data :3. Crypto Data analyst. Be helpful today. Funemployed",
+        "id": "3110009052",
+        "location": "Singapore",
+        "name": "Data Wolf 🐺",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122538104489979904/bkVbia20_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2542,
+          "following_count": 999,
+          "like_count": 4828,
+          "listed_count": 120,
+          "media_count": 812,
+          "tweet_count": 3117
+        },
+        "url": "https://t.co/3rAO2gDIEp",
+        "username": "0xDataWolf",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2020-01-06T20:17:35.000Z",
+        "description": "DSPy didn't work. LangChain was a mess. I share lessons from over a decade of building AI at Google, LinkedIn, and startups.",
+        "id": "1214279737599594496",
+        "location": "Keep Learning →",
+        "name": "Skylar Payne",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038970466027921408/C4s5A4PE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1608,
+          "following_count": 615,
+          "like_count": 5092,
+          "listed_count": 40,
+          "media_count": 224,
+          "tweet_count": 5428
+        },
+        "url": "https://t.co/vStVLZoFGx",
+        "username": "skylar_b_payne",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-05-29T20:01:28.000Z",
+        "description": "Building with AI agents in public. Founder, ASV Labs (Motif, ALSTEAD). Army guy by day. Daily notes for creators and devs shipping with AI.",
+        "id": "2060451201125376000",
+        "location": "United States",
+        "name": "Charles Bonetti | ASV Labs",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112270326071701504/HMPB4oxU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 125,
+          "following_count": 176,
+          "like_count": 445,
+          "listed_count": 1,
+          "media_count": 303,
+          "tweet_count": 2284
+        },
+        "url": "https://t.co/EYULMKpsFZ",
+        "username": "ASaltyVet",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-02-28T21:11:50.000Z",
+        "description": "Proof over opinion in code review. Suspected bug → failing test in Docker → fix. Building arnx. Code, AI, infra.",
+        "id": "1233500053882441731",
+        "name": "grobelr · arnx.dev",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2114848494997377025/_ZB_OTtS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 46,
+          "following_count": 377,
+          "like_count": 529,
+          "listed_count": 0,
+          "media_count": 4,
+          "tweet_count": 239
+        },
+        "url": "https://t.co/Cdx243BKqs",
+        "username": "bckth34d",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2014-05-18T19:16:51.000Z",
+        "description": "👨🏻‍💻 Senior SDE / Tech Lead @amazon Opinions are mine only.  https://t.co/58XXtAK7Wm #architecture #algorithms #scalability",
+        "id": "2505293024",
+        "name": "Yuri Kushch",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/884510337579573249/b4_VYSUX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 421,
+          "following_count": 1163,
+          "like_count": 6983,
+          "listed_count": 33,
+          "media_count": 233,
+          "tweet_count": 4606
+        },
+        "url": "https://t.co/FBZ3ZqH6Wa",
+        "username": "YuriKushch",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2015-08-13T09:46:24.000Z",
+        "description": "frontend engineer & test enthusiast\nworking relentlessly on https://t.co/I0rJUXmyGr, closing the gap between the inner and outer verification loop",
+        "id": "3419771205",
+        "location": "Wien, Österreich",
+        "name": "Ábel Énekes",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115777391884713984/76UaijtF_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124,
+          "following_count": 72,
+          "like_count": 653,
+          "listed_count": 0,
+          "media_count": 49,
+          "tweet_count": 670
+        },
+        "url": "https://t.co/1HnsQEZqeR",
+        "username": "enekes_abel",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-03-07T22:56:48.000Z",
+        "description": "Automating diagnostics and service prep @Tesla. Self-taught. Building agents on the side.",
+        "id": "706976922001997832",
+        "location": "San Antonio, TX",
+        "name": "Fernando Fernandez",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2034472549418237952/vuw9MfF9_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 83,
+          "following_count": 272,
+          "like_count": 4297,
+          "listed_count": 1,
+          "media_count": 59,
+          "tweet_count": 736
+        },
+        "url": "https://t.co/Ttkv40KDn7",
+        "username": "Fdfdz90",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2013-12-31T01:34:46.000Z",
+        "description": "software engineer @google. prev: @aws\nmaking TPUs faster for Gemini\nopinions are my own",
+        "id": "2269676263",
+        "location": "San Francisco, CA",
+        "name": "nick",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1880377637086064640/FT14IBXr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9023,
+          "following_count": 4092,
+          "like_count": 43881,
+          "listed_count": 62,
+          "media_count": 800,
+          "tweet_count": 41460
+        },
+        "url": "https://t.co/3DWxmIengZ",
+        "username": "thecsguy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-06-10T11:40:45.000Z",
+        "description": "打meme用:https://t.co/pzbgNAkc7y\n买美股上：https://t.co/qsDZ5dJSKm",
+        "id": "1535225423658770434",
+        "name": "CryptoMaid加密女仆お嬢様 .stand",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1954884001342341120/0OmJrznn_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 150646,
+          "following_count": 6637,
+          "like_count": 56944,
+          "listed_count": 1242,
+          "media_count": 4406,
+          "tweet_count": 30246
+        },
+        "url": "https://t.co/uaSNjscap3",
+        "username": "maid_crypto",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-07-21T17:52:33.000Z",
+        "description": "Codex & ChatGPT @OpenAI",
+        "id": "58865213",
+        "name": "Andrew Ambrosino",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123872040524357632/t_GcQ2er_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 110365,
+          "following_count": 1783,
+          "like_count": 23640,
+          "listed_count": 862,
+          "media_count": 378,
+          "tweet_count": 5968
+        },
+        "url": "",
+        "username": "ajambrosino",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "id": "1720665183188922368",
+        "name": "Grok",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9471434,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8330,
+          "media_count": 4125117,
+          "tweet_count": 153934563
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2023-10-10T03:12:46.000Z",
+        "description": "\"Solo founder building software with AI. I test AI models and coding tools on real work and post the numbers: what works, what breaks, what it costs.\"",
+        "id": "1711580364886429696",
+        "name": "Himanshu Rawal",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1712116546393563136/HaJ9lk84_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 187,
+          "following_count": 384,
+          "like_count": 84,
+          "listed_count": 0,
+          "media_count": 69,
+          "tweet_count": 1476
+        },
+        "url": "",
+        "username": "HimanshuRawal05",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2013-06-12T09:36:34.000Z",
+        "description": "💻AI从业者🚀知识博主📚持续创业🤖美股投资💲",
+        "id": "1510028300",
+        "name": "星海拾珠",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2080054703443124224/hBBqGT1U_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4476,
+          "following_count": 3913,
+          "like_count": 32419,
+          "listed_count": 6,
+          "media_count": 426,
+          "tweet_count": 27658
+        },
+        "url": "",
+        "username": "rainwaterJay",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-09-12T23:31:33.000Z",
+        "description": "Engineer who ships. CTO of A3Q, ex-AWS. Pro-AI, anti-fake-productivity. Retired UAB hockey bench warmer.",
+        "id": "73760911",
+        "location": "The interwebs",
+        "name": "Adil Patel",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/999367537702850560/OGbtIa0A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 469,
+          "following_count": 358,
+          "like_count": 5283,
+          "listed_count": 2,
+          "media_count": 341,
+          "tweet_count": 12635
+        },
+        "url": "",
+        "username": "TheRealAdilP",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-02-16T13:22:22.000Z",
+        "description": "SpaceX Maxi Grok Maxi\nSharing my thoughts. Human Not SI.\n$SPCX alpha you won't find anywhere else → https://t.co/EmOEd5Em7W • TikTok/IG/YT @spcxGOD",
+        "id": "832218563964444672",
+        "location": "Space",
+        "name": "Panke",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096657055306416128/5fAtJb5j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 20259,
+          "following_count": 2910,
+          "like_count": 22507,
+          "listed_count": 167,
+          "media_count": 6318,
+          "tweet_count": 47126
+        },
+        "url": "https://t.co/EmOEd5Em7W",
+        "username": "spcxGOD",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2015-05-19T07:27:59.000Z",
+        "description": "AI & Machine learning & Robotics",
+        "id": "3289695011",
+        "location": "Valencia, Spain",
+        "name": "Aarón Cortés Serrano",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1636084610743271425/1dfQ8VcO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3,
+          "following_count": 38,
+          "like_count": 84,
+          "listed_count": 2,
+          "media_count": 2,
+          "tweet_count": 43
+        },
+        "url": "",
+        "username": "aaroncortes05",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-04-26T16:05:42.000Z",
+        "description": "@build & @bot at @spacexsi",
+        "id": "1518984544421965824",
+        "location": "san francisco",
+        "name": "matt palmer",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111918243460030464/aVMpxoAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137751,
+          "following_count": 974,
+          "like_count": 28404,
+          "listed_count": 1293,
+          "media_count": 1891,
+          "tweet_count": 11052
+        },
+        "url": "https://t.co/05Ww1L6GGd",
+        "username": "mattyp",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2119668423617851876",
+    "next_token": "b26v89c19zqg8o3juzlzcouyfnq8id8ob73n6khkxribh",
+    "oldest_id": "2119484695977267657",
+    "result_count": 24
+  }
+}

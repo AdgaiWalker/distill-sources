@@ -1,0 +1,5674 @@
+{
+  "data": [
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2105051957258055938",
+      "created_at": "2026-09-29T21:47:51.000Z",
+      "display_text_range": [
+        0,
+        41
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T22:47:51.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2105051957258055938"
+      ],
+      "id": "2105051957258055938",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 84,
+        "impression_count": 71364,
+        "like_count": 1027,
+        "quote_count": 6,
+        "reply_count": 57,
+        "retweet_count": 46
+      },
+      "reply_settings": "everyone",
+      "text": "build trebuchets while others build moats",
+      "url": "https://x.com/poteto/status/2105051957258055938"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2105030393477091479",
+      "created_at": "2026-09-29T20:22:10.000Z",
+      "display_text_range": [
+        0,
+        128
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T21:22:10.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2105030393477091479"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "346640777",
+            "start": 3,
+            "username": "mattpocockuk"
+          },
+          {
+            "end": 51,
+            "id": "2832427459",
+            "start": 44,
+            "username": "poteto"
+          },
+          {
+            "end": 65,
+            "id": "820679805259550720",
+            "start": 55,
+            "username": "dexhorthy"
+          },
+          {
+            "end": 81,
+            "id": "1255500442898964481",
+            "start": 68,
+            "username": "emilkowalski"
+          }
+        ]
+      },
+      "id": "2105030393477091479",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1449,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 394
+      },
+      "referenced_tweets": [
+        {
+          "id": "2105022638368403658",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @mattpocockuk: My top 3 skill makers:\n\n- @poteto \n- @dexhorthy\n- @emilkowalski\n\nAlways learn a ton from reading their skills.",
+      "url": "https://x.com/poteto/status/2105030393477091479"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2105016292403225051",
+      "created_at": "2026-09-29T19:26:08.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T20:26:08.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2105016292403225051"
+      ],
+      "id": "2105016292403225051",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1416,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 227
+      },
+      "referenced_tweets": [
+        {
+          "id": "2105012114200887434",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @cursor_ai: Cursor can now build charts and diagrams right in the chat.\n\nUse /visualize to analyze data and see the answer inline. Avail…",
+      "url": "https://x.com/poteto/status/2105016292403225051"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+            "id": "1557696420500541440",
+            "name": "Automotive, Aircraft & Boat Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781972125179518977",
+            "name": "Auto Manufacturer - Auto"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10044199219",
+            "name": "Tesla"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level interests and hobbies groupings, like Food or Travel",
+            "id": "65",
+            "name": "Interests and Hobbies Vertical"
+          },
+          "entity": {
+            "description": "Car culture",
+            "id": "847528391163092993",
+            "name": "Automotive"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Hybrid and electric vehicles",
+            "id": "847528576551337984",
+            "name": "Hybrid and electric vehicles"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Luxury",
+            "id": "847528646185070592",
+            "name": "Luxury Cars"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "10044199219",
+            "name": "Tesla"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Car culture",
+            "id": "847528391163092993",
+            "name": "Automotive"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1196845866138533888",
+            "name": "Automobile Brands"
+          }
+        }
+      ],
+      "conversation_id": "2105012983214842360",
+      "created_at": "2026-09-29T19:12:59.000Z",
+      "display_text_range": [
+        0,
+        34
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T20:12:59.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2105012983214842360"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "13298072",
+            "start": 3,
+            "username": "Tesla"
+          },
+          {
+            "end": 20,
+            "id": "2085838061347217408",
+            "start": 16,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2105012983214842360",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1579,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 273
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104957612769063417",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @Tesla: Grok @Bot in your Tesla",
+      "url": "https://x.com/poteto/status/2105012983214842360"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1631434932688920576",
+            "name": "OpenAI"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1620189216029163524",
+            "name": "ChatGPT"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "description": "Artificial Intelligence",
+            "id": "898262889378619392",
+            "name": "Artificial intelligence"
+          }
+        }
+      ],
+      "conversation_id": "2104984182950891698",
+      "created_at": "2026-09-29T17:18:32.000Z",
+      "display_text_range": [
+        0,
+        40
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T18:18:32.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104984182950891698"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 29,
+            "id": "2085838061347217408",
+            "start": 25,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2104984182950891698",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 104,
+        "impression_count": 183723,
+        "like_count": 2250,
+        "quote_count": 24,
+        "reply_count": 166,
+        "retweet_count": 58
+      },
+      "reply_settings": "everyone",
+      "text": "you can now talk to grok @bot in chatgpt",
+      "url": "https://x.com/poteto/status/2104984182950891698"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2104972739253874836",
+      "created_at": "2026-09-29T16:33:04.000Z",
+      "display_text_range": [
+        0,
+        19
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T17:33:04.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2104972739253874836"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "2085838061347217408",
+            "start": 11,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2104972739253874836",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 15,
+        "impression_count": 94591,
+        "like_count": 1554,
+        "quote_count": 8,
+        "reply_count": 94,
+        "retweet_count": 33
+      },
+      "reply_settings": "everyone",
+      "text": "happy grok @bot day",
+      "url": "https://x.com/poteto/status/2104972739253874836"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2104654887522807808"
+        ],
+        "media_source_tweet_id": [
+          "2104654998034690329"
+        ]
+      },
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Aerospace",
+            "id": "872801340224806912",
+            "name": "Aerospace"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+            "id": "1557696420500541440",
+            "name": "Automotive, Aircraft & Boat Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "description": "SpaceX",
+            "id": "872801738394279936",
+            "name": "SpaceX"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Space and astronomy",
+            "id": "847899255880564736",
+            "name": "Space"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Space and astronomy",
+            "id": "847899255880564736",
+            "name": "Space"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "SpaceX",
+            "id": "872801738394279936",
+            "name": "SpaceX"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1352681651516567553",
+            "name": "Space agencies & companies"
+          }
+        },
+        {
+          "domain": {
+            "description": "for all fields of study, e.g., futurology, microbiology ",
+            "id": "164",
+            "name": "Fields of study"
+          },
+          "entity": {
+            "description": "Science",
+            "id": "854692455005921281",
+            "name": "Science"
+          }
+        }
+      ],
+      "conversation_id": "2104758967411097759",
+      "created_at": "2026-09-29T02:23:37.000Z",
+      "display_text_range": [
+        0,
+        78
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T03:23:37.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104758967411097759"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "34743251",
+            "start": 3,
+            "username": "SpaceX"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/vG6QWlpwnY",
+            "end": 78,
+            "expanded_url": "https://x.com/SpaceX/status/2104654998034690329/photo/1",
+            "media_key": "3_2104654887522807808",
+            "start": 55,
+            "url": "https://t.co/vG6QWlpwnY"
+          }
+        ]
+      },
+      "id": "2104758967411097759",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1502,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 7475
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104654998034690329",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @SpaceX: Liftoff of Starship's first orbital flight https://t.co/vG6QWlpwnY",
+      "url": "https://x.com/poteto/status/2104758967411097759"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2104744961904394699",
+      "created_at": "2026-09-29T01:27:57.000Z",
+      "display_text_range": [
+        0,
+        157
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T02:27:57.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104744961904394699"
+      ],
+      "id": "2104744961904394699",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 11937,
+        "impression_count": 868947,
+        "like_count": 13595,
+        "quote_count": 138,
+        "reply_count": 344,
+        "retweet_count": 601
+      },
+      "reply_settings": "everyone",
+      "text": "this has become one of my most used prompts recently:\n\n&gt; restate in your own words what you think my goals are and what the problem i'm trying to solve is",
+      "url": "https://x.com/poteto/status/2104744961904394699"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+            "id": "1557696848252391426",
+            "name": "Financial Services Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Named people in the world like Nelson Mandela",
+            "id": "10",
+            "name": "Person"
+          },
+          "entity": {
+            "description": "Elon Musk",
+            "id": "808713037230157824",
+            "name": "Elon Musk"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10042877598",
+            "name": "Slack"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level interests and hobbies groupings, like Food or Travel",
+            "id": "65",
+            "name": "Interests and Hobbies Vertical"
+          },
+          "entity": {
+            "id": "781974596148793345",
+            "name": "Business & finance"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Enterprise software",
+            "id": "848959158082617344",
+            "name": "Enterprise software"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Leadership",
+            "id": "857878777191211008",
+            "name": "Leadership"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Elon Musk",
+            "id": "808713037230157824",
+            "name": "Elon Musk"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Tech Professionals",
+            "id": "1091420346660470784",
+            "name": "Tech personalities"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1166406108623163392",
+            "name": "Business personalities"
+          }
+        }
+      ],
+      "conversation_id": "2104743396065853661",
+      "created_at": "2026-09-29T01:21:44.000Z",
+      "display_text_range": [
+        0,
+        39
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T02:21:44.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104743396065853661"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "44196397",
+            "start": 3,
+            "username": "elonmusk"
+          },
+          {
+            "end": 22,
+            "id": "2085838061347217408",
+            "start": 18,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2104743396065853661",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1029,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 946
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104709783999729911",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @elonmusk: Now @Bot works as a team!",
+      "url": "https://x.com/poteto/status/2104743396065853661"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2104714611199180801"
+        ]
+      },
+      "author_id": "2832427459",
+      "conversation_id": "2104714676978479423",
+      "created_at": "2026-09-28T23:27:37.000Z",
+      "display_text_range": [
+        0,
+        39
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-29T00:27:37.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2104714676978479423"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/1DadOti7MS",
+            "end": 63,
+            "expanded_url": "https://x.com/poteto/status/2104714676978479423/photo/1",
+            "media_key": "3_2104714611199180801",
+            "start": 40,
+            "url": "https://t.co/1DadOti7MS"
+          }
+        ]
+      },
+      "id": "2104714676978479423",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 48,
+        "impression_count": 79331,
+        "like_count": 1177,
+        "quote_count": 14,
+        "reply_count": 90,
+        "retweet_count": 15
+      },
+      "reply_settings": "everyone",
+      "text": "this month i joined the four comma club https://t.co/1DadOti7MS",
+      "url": "https://x.com/poteto/status/2104714676978479423"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10042877598",
+            "name": "Slack"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Enterprise software",
+            "id": "848959158082617344",
+            "name": "Enterprise software"
+          }
+        }
+      ],
+      "conversation_id": "2104703616737292426",
+      "created_at": "2026-09-28T22:43:40.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-28T23:43:40.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104703616737292426"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "15383123",
+            "start": 3,
+            "username": "clairevo"
+          },
+          {
+            "end": 66,
+            "id": "2041685824291659776",
+            "start": 59,
+            "username": "cxodev"
+          },
+          {
+            "end": 118,
+            "id": "13226292",
+            "start": 108,
+            "username": "zachdavis"
+          }
+        ]
+      },
+      "id": "2104703616737292426",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1690,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 5
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104692897807556822",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @clairevo: we've been very happily testing Team Bots at @cxodev - our favorite is Quincy Quickquote that @zachdavis makes that has acces…",
+      "url": "https://x.com/poteto/status/2104703616737292426"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2104664997125345395",
+      "created_at": "2026-09-28T20:10:12.000Z",
+      "display_text_range": [
+        0,
+        81
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-28T21:10:12.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104664997125345395"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "2957723755",
+            "start": 3,
+            "username": "n2parko"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/i/article/2104…",
+            "end": 81,
+            "expanded_url": "https://x.com/i/article/2104419207626825728",
+            "start": 58,
+            "status": 404,
+            "unwound_url": "https://x.com/i/article/2104419207626825728",
+            "url": "https://t.co/M8aaYPKZOz"
+          }
+        ]
+      },
+      "id": "2104664997125345395",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1745,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 69
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104663299485020568",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @n2parko: Today we're launching Team Bots for Grok Bot https://t.co/M8aaYPKZOz",
+      "url": "https://x.com/poteto/status/2104664997125345395"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2104663592834568192"
+        ]
+      },
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1491898017464549376",
+            "name": "Multiplayer games"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10042877598",
+            "name": "Slack"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Enterprise software",
+            "id": "848959158082617344",
+            "name": "Enterprise software"
+          }
+        }
+      ],
+      "conversation_id": "2104664283808428165",
+      "created_at": "2026-09-28T20:07:22.000Z",
+      "display_text_range": [
+        0,
+        277
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-28T21:07:22.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2104664283808428165"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 64,
+            "id": "2085838061347217408",
+            "start": 60,
+            "username": "bot"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/70THUAdSe2",
+            "end": 301,
+            "expanded_url": "https://x.com/poteto/status/2104664283808428165/photo/1",
+            "media_key": "3_2104663592834568192",
+            "start": 278,
+            "url": "https://t.co/70THUAdSe2"
+          },
+          {
+            "display_url": "x.com/bot/status/210…",
+            "end": 325,
+            "expanded_url": "https://twitter.com/bot/status/2104661562715967548",
+            "start": 302,
+            "url": "https://t.co/ewhPanas3G"
+          }
+        ]
+      },
+      "id": "2104664283808428165",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 64,
+              "id": "2085838061347217408",
+              "start": 60,
+              "username": "bot"
+            }
+          ]
+        },
+        "text": "very excited to share one of my favorite new features! grok @bot is now multiplayer. make a team bot which has access to your plugins, skills, credentials, and then add it to slack with one click. it's super easy!\n\nguess what i named my bot 🤪 i love chatting with it and firing off cloud agents\n\nmuch more to come"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 376,
+        "impression_count": 695268,
+        "like_count": 1815,
+        "quote_count": 17,
+        "reply_count": 123,
+        "retweet_count": 132
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104661562715967548",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "very excited to share one of my favorite new features! grok @bot is now multiplayer. make a team bot which has access to your plugins, skills, credentials, and then add it to slack with one click. it's super easy!\n\nguess what i named my bot 🤪 i love chatting with it and firing https://t.co/70THUAdSe2 https://t.co/ewhPanas3G",
+      "url": "https://x.com/poteto/status/2104664283808428165"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2104662976905265356",
+      "created_at": "2026-09-28T20:02:11.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-28T21:02:11.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104662976905265356"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "2085838061347217408",
+            "start": 3,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2104662976905265356",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1262,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 552
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104661562715967548",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @bot: Introducing Team Bots, shared AI teammates that learn as your team works with them.\n\nGive your Team Bot the skills, plugins, and c…",
+      "url": "https://x.com/poteto/status/2104662976905265356"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974596731871232",
+            "name": "Banking - Business & finance"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+            "id": "1557696848252391426",
+            "name": "Financial Services Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level interests and hobbies groupings, like Food or Travel",
+            "id": "65",
+            "name": "Interests and Hobbies Vertical"
+          },
+          "entity": {
+            "id": "781974596148793345",
+            "name": "Business & finance"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level interests and hobbies groupings, like Food or Travel",
+            "id": "65",
+            "name": "Interests and Hobbies Vertical"
+          },
+          "entity": {
+            "id": "781974596148793345",
+            "name": "Business & finance"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Personal finance",
+            "id": "847888632711061504",
+            "name": "Personal finance"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "description": "Retirement planning",
+            "id": "847894794080722944",
+            "name": "Retirement planning"
+          }
+        },
+        {
+          "domain": {
+            "description": "Interests, opinions, and behaviors of individuals, groups, or cultures; like Speciality Cooking or Theme Parks",
+            "id": "67",
+            "name": "Interests and Hobbies"
+          },
+          "entity": {
+            "description": "Saving and Finance",
+            "id": "1037075567227494400",
+            "name": "Saving and finance"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2104646114427457941",
+      "created_at": "2026-09-28T18:55:10.000Z",
+      "display_text_range": [
+        0,
+        274
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-28T19:55:10.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2104646114427457941"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 49,
+            "id": "2085838061347217408",
+            "start": 45,
+            "username": "bot"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/bot/status/210…",
+            "end": 298,
+            "expanded_url": "https://twitter.com/bot/status/2103936247995752705",
+            "start": 275,
+            "url": "https://t.co/YnJRvjH1aR"
+          }
+        ]
+      },
+      "id": "2104646114427457941",
+      "lang": "en",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 49,
+              "id": "2085838061347217408",
+              "start": 45,
+              "username": "bot"
+            }
+          ]
+        },
+        "text": "in case you missed it over the weekend, grok @bot can help with your finances! combined with the other connectors available in grok bot you can build custom dashboards for your business, budgeting tools for you and your family, and even find more ways to save you money\n\ntry looking through all the subs you pay for and forgot about and save and make money today with grok bot!"
+      },
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 293,
+        "impression_count": 710923,
+        "like_count": 1536,
+        "quote_count": 9,
+        "reply_count": 122,
+        "retweet_count": 131
+      },
+      "referenced_tweets": [
+        {
+          "id": "2103936247995752705",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "in case you missed it over the weekend, grok @bot can help with your finances! combined with the other connectors available in grok bot you can build custom dashboards for your business, budgeting tools for you and your family, and even find more ways to save you money\n\ntry https://t.co/YnJRvjH1aR",
+      "url": "https://x.com/poteto/status/2104646114427457941"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Design",
+            "id": "847872720331079681",
+            "name": "Design"
+          }
+        }
+      ],
+      "conversation_id": "2104613614107934883",
+      "created_at": "2026-09-28T16:46:02.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-28T17:46:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104613614107934883"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "84490044",
+            "start": 3,
+            "username": "petergyang"
+          },
+          {
+            "end": 47,
+            "id": "2832427459",
+            "start": 40,
+            "username": "poteto"
+          },
+          {
+            "end": 63,
+            "id": "861418196",
+            "start": 52,
+            "username": "pengzheng_"
+          }
+        ]
+      },
+      "id": "2104613614107934883",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1739,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 40
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104575614263144794",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @petergyang: 6 things I learned from @poteto and @pengzheng_ (eng and design leads for Grok Bot) on how to get the most out of your bots…",
+      "url": "https://x.com/poteto/status/2104613614107934883"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Design",
+            "id": "847872720331079681",
+            "name": "Design"
+          }
+        }
+      ],
+      "conversation_id": "2104293807475040265",
+      "created_at": "2026-09-27T19:35:14.000Z",
+      "display_text_range": [
+        0,
+        139
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-27T20:35:14.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104293807475040265"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "84490044",
+            "start": 3,
+            "username": "petergyang"
+          },
+          {
+            "end": 34,
+            "id": "2832427459",
+            "start": 27,
+            "username": "poteto"
+          },
+          {
+            "end": 58,
+            "id": "2085838061347217408",
+            "start": 54,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2104293807475040265",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1708,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 37
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104288769457394082",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @petergyang: Here's how @poteto (eng lead for Grok @bot) gets her eng lead bot to manage eng bots:\n\n\"I actually mostly talk to my chief…",
+      "url": "https://x.com/poteto/status/2104293807475040265"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+            "id": "1557696986668707842",
+            "name": "Household Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1228032306784305152",
+            "name": "Interior design"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1265660441822281728",
+            "name": "Art"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1278016095144665089",
+            "name": "At home"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1278093262406815744",
+            "name": "Fields of study"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781972125179518976",
+            "name": "Service/Supply - Auto"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10026512430",
+            "name": "Michelin"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Design",
+            "id": "847872720331079681",
+            "name": "Design"
+          }
+        }
+      ],
+      "conversation_id": "2104261168013681149",
+      "created_at": "2026-09-27T17:25:32.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-27T18:25:32.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104261168013681149"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "84490044",
+            "start": 3,
+            "username": "petergyang"
+          },
+          {
+            "end": 94,
+            "id": "2832427459",
+            "start": 87,
+            "username": "poteto"
+          },
+          {
+            "end": 118,
+            "id": "2085838061347217408",
+            "start": 114,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2104261168013681149",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1732,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 9
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104243442658501028",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @petergyang: \"I like to call it a Michelin kitchen [not a software factory].\"\n\nFrom @poteto, eng lead for Grok @bot:\n\n\"When you think ab…",
+      "url": "https://x.com/poteto/status/2104261168013681149"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+            "id": "66",
+            "name": "Interests and Hobbies Category"
+          },
+          "entity": {
+            "description": "Design",
+            "id": "847872720331079681",
+            "name": "Design"
+          }
+        }
+      ],
+      "conversation_id": "2104260894004039831",
+      "created_at": "2026-09-27T17:24:27.000Z",
+      "display_text_range": [
+        0,
+        70
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-27T18:24:27.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2104260894004039831"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 42,
+            "id": "84490044",
+            "start": 31,
+            "username": "petergyang"
+          },
+          {
+            "end": 62,
+            "id": "2085838061347217408",
+            "start": 58,
+            "username": "bot"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "x.com/petergyang/sta…",
+            "end": 94,
+            "expanded_url": "https://twitter.com/petergyang/status/2104213287353356531",
+            "start": 71,
+            "url": "https://t.co/f10N4duWhZ"
+          }
+        ]
+      },
+      "id": "2104260894004039831",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 477,
+        "impression_count": 87863,
+        "like_count": 708,
+        "quote_count": 5,
+        "reply_count": 29,
+        "retweet_count": 32
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104213287353356531",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "had a lot of fun chatting with @petergyang about our grok @bot setups! https://t.co/f10N4duWhZ",
+      "url": "https://x.com/poteto/status/2104260894004039831"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2104260214203764822",
+      "created_at": "2026-09-27T17:21:44.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-27T18:21:44.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2104260214203764822"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "84490044",
+            "start": 3,
+            "username": "petergyang"
+          },
+          {
+            "end": 130,
+            "id": "2832427459",
+            "start": 123,
+            "username": "poteto"
+          }
+        ]
+      },
+      "id": "2104260214203764822",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1630,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 38
+      },
+      "referenced_tweets": [
+        {
+          "id": "2104213287353356531",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @petergyang: \"Everything I touch with my keyboard and mouse, I try to delegate to my bots.\"\n\nHere's my new episode with @poteto and @pen…",
+      "url": "https://x.com/poteto/status/2104260214203764822"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974596731871232",
+            "name": "Banking - Business & finance"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2103948873802957202",
+      "created_at": "2026-09-26T20:44:35.000Z",
+      "display_text_range": [
+        0,
+        139
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-26T21:44:35.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2103948873802957202"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "2085838061347217408",
+            "start": 3,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2103948873802957202",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1282,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 542
+      },
+      "referenced_tweets": [
+        {
+          "id": "2103936247995752705",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @bot: Grok Bot now connects to your finances.\n\nLink your bank, card, and investment accounts with the new Finance integration, then ask…",
+      "url": "https://x.com/poteto/status/2103948873802957202"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2103925113586610517",
+      "created_at": "2026-09-26T19:10:10.000Z",
+      "display_text_range": [
+        0,
+        109
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-26T20:10:10.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2103925113586610517"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "786375418685165568",
+            "start": 3,
+            "username": "theo"
+          },
+          {
+            "end": 21,
+            "id": "133818617",
+            "start": 10,
+            "username": "NielsRogge"
+          }
+        ]
+      },
+      "id": "2103925113586610517",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1532,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 12
+      },
+      "referenced_tweets": [
+        {
+          "id": "2103641401619788069",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @theo: @NielsRogge Cursor runs 10x better than it did at the start of the year wtf are you even saying man",
+      "url": "https://x.com/poteto/status/2103925113586610517"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2103922918317281280"
+        ]
+      },
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Real world events. ",
+            "id": "29",
+            "name": "Events [Entity Service]"
+          },
+          "entity": {
+            "description": "New York Womenswear Fashion Week 10-15 September 2026\nLondon Womenswear Fashion Week 17-21 September 2026\nMilan Womenswear Fashion Week 22-28 September 2026\nParis Womenswear Fashion Week 28-6 October 2026",
+            "id": "2090752060832571392",
+            "name": "Fashion Weeks (Womenswear SS27) "
+          }
+        }
+      ],
+      "conversation_id": "2103923390327509419",
+      "created_at": "2026-09-26T19:03:19.000Z",
+      "display_text_range": [
+        0,
+        52
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-26T20:03:19.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2103923390327509419"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/EH7Zfr96Dp",
+            "end": 76,
+            "expanded_url": "https://x.com/poteto/status/2103923390327509419/video/1",
+            "media_key": "13_2103922918317281280",
+            "start": 53,
+            "url": "https://t.co/EH7Zfr96Dp"
+          }
+        ]
+      },
+      "id": "2103923390327509419",
+      "lang": "pl",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 48,
+        "impression_count": 79861,
+        "like_count": 860,
+        "quote_count": 4,
+        "reply_count": 82,
+        "retweet_count": 16
+      },
+      "reply_settings": "everyone",
+      "text": "mfw you try to summon me with \"poteto poteto poteto\" https://t.co/EH7Zfr96Dp",
+      "url": "https://x.com/poteto/status/2103923390327509419"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2103894438397546787",
+      "created_at": "2026-09-26T17:08:17.000Z",
+      "display_text_range": [
+        0,
+        37
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-26T18:08:17.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2103894438397546787"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/awkwardgoogle/…",
+            "end": 61,
+            "expanded_url": "https://twitter.com/awkwardgoogle/status/2103159239459885555",
+            "start": 38,
+            "url": "https://t.co/wBnkX9ygy1"
+          }
+        ]
+      },
+      "id": "2103894438397546787",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 73,
+        "impression_count": 140445,
+        "like_count": 1103,
+        "quote_count": 2,
+        "reply_count": 47,
+        "retweet_count": 26
+      },
+      "referenced_tweets": [
+        {
+          "id": "2103159239459885555",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "using opus 5.5 max fast to fix a typo https://t.co/wBnkX9ygy1",
+      "url": "https://x.com/poteto/status/2103894438397546787"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2103893675621380428",
+      "created_at": "2026-09-26T17:05:15.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-09-26T18:05:15.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2103893675621380428"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "84490044",
+            "start": 3,
+            "username": "petergyang"
+          },
+          {
+            "end": 25,
+            "id": "2085838061347217408",
+            "start": 21,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2103893675621380428",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1612,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 25
+      },
+      "referenced_tweets": [
+        {
+          "id": "2103881036711281043",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @petergyang: Grok @bot is still my favorite AI tool for actually getting work done in the cloud.\n\nTomorrow, I'm sharing a new episode wi…",
+      "url": "https://x.com/poteto/status/2103893675621380428"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "height": 2304,
+        "media_key": "3_2104654887522807808",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTU8eCGWMAADqQ6.jpg",
+        "width": 4096
+      },
+      {
+        "height": 318,
+        "media_key": "3_2104714611199180801",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTVyyaIaAAEgxd5.png",
+        "width": 695
+      },
+      {
+        "height": 85,
+        "media_key": "3_2104663592834568192",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HTVEYv6aEAAdaXF.png",
+        "width": 129
+      },
+      {
+        "duration_ms": 23941,
+        "height": 1990,
+        "media_key": "13_2103922918317281280",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2103922918317281280/img/LwFuZUFMVHI_WJrd.jpg",
+        "public_metrics": {
+          "view_count": 30077
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2103922918317281280/pl/PfLaQgH0xHXdTt4U.m3u8"
+          },
+          {
+            "bit_rate": 25128000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103922918317281280/vid/avc1/2460x1990/WOKuszWLfMLZyuVh.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103922918317281280/vid/avc1/332x270/rcd1J5t89MlcmFaB.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103922918317281280/vid/avc1/890x720/ucICFbHUFca_QDd6.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103922918317281280/vid/avc1/444x360/z-5nxyezBIeAudWV.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2103922918317281280/vid/avc1/1334x1080/-KaTXkf_tOG1NpYc.mp4"
+          }
+        ],
+        "width": 2460
+      }
+    ],
+    "tweets": [
+      {
+        "author_id": "346640777",
+        "conversation_id": "2105022638368403658",
+        "created_at": "2026-09-29T19:51:21.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T20:51:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105022638368403658"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 33,
+              "id": "2832427459",
+              "start": 26,
+              "username": "poteto"
+            },
+            {
+              "end": 47,
+              "id": "820679805259550720",
+              "start": 37,
+              "username": "dexhorthy"
+            },
+            {
+              "end": 63,
+              "id": "1255500442898964481",
+              "start": 50,
+              "username": "emilkowalski"
+            }
+          ]
+        },
+        "id": "2105022638368403658",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9789,
+          "impression_count": 738916,
+          "like_count": 7528,
+          "quote_count": 35,
+          "reply_count": 114,
+          "retweet_count": 394
+        },
+        "reply_settings": "everyone",
+        "text": "My top 3 skill makers:\n\n- @poteto \n- @dexhorthy\n- @emilkowalski\n\nAlways learn a ton from reading their skills."
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2105011615963766784"
+          ]
+        },
+        "author_id": "1695890961094909952",
+        "conversation_id": "2105012114200887434",
+        "created_at": "2026-09-29T19:09:31.000Z",
+        "display_text_range": [
+          0,
+          154
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T20:09:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2105012114200887434"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oDR6jJvAGK",
+              "end": 178,
+              "expanded_url": "https://x.com/cursor_ai/status/2105012114200887434/video/1",
+              "media_key": "13_2105011615963766784",
+              "start": 155,
+              "url": "https://t.co/oDR6jJvAGK"
+            }
+          ]
+        },
+        "id": "2105012114200887434",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 968,
+          "impression_count": 460285,
+          "like_count": 3827,
+          "quote_count": 89,
+          "reply_count": 200,
+          "retweet_count": 227
+        },
+        "reply_settings": "everyone",
+        "text": "Cursor can now build charts and diagrams right in the chat.\n\nUse /visualize to analyze data and see the answer inline. Available now in the Agents Window. https://t.co/oDR6jJvAGK"
+      },
+      {
+        "author_id": "13298072",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "S&P 500",
+              "id": "864154902926196737",
+              "name": "S&P 500"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518977",
+              "name": "Auto Manufacturer - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Hybrid and electric vehicles",
+              "id": "847528576551337984",
+              "name": "Hybrid and electric vehicles"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Luxury",
+              "id": "847528646185070592",
+              "name": "Luxury Cars"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10044199219",
+              "name": "Tesla"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Car culture",
+              "id": "847528391163092993",
+              "name": "Automotive"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196845866138533888",
+              "name": "Automobile Brands"
+            }
+          }
+        ],
+        "conversation_id": "2104957612769063417",
+        "created_at": "2026-09-29T15:32:57.000Z",
+        "display_text_range": [
+          0,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T16:32:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104957612769063417"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2085838061347217408",
+              "start": 5,
+              "username": "bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/mikepat711/sta…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/mikepat711/status/2104884691769713009",
+              "start": 24,
+              "url": "https://t.co/ZSNGFgPQ2e"
+            }
+          ]
+        },
+        "id": "2104957612769063417",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 158,
+          "impression_count": 961351,
+          "like_count": 4238,
+          "quote_count": 29,
+          "reply_count": 239,
+          "retweet_count": 273
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104884691769713009",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Grok @Bot in your Tesla https://t.co/ZSNGFgPQ2e"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2104654887522807808",
+            "3_2104654933060370432",
+            "3_2104654954061307906",
+            "3_2104654980099571713"
+          ]
+        },
+        "author_id": "34743251",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Aerospace",
+              "id": "872801340224806912",
+              "name": "Aerospace"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to automobile, spacecraft, aircraft and boat manufacturing",
+              "id": "1557696420500541440",
+              "name": "Automotive, Aircraft & Boat Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "description": "SpaceX",
+              "id": "872801738394279936",
+              "name": "SpaceX"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Space and astronomy",
+              "id": "847899255880564736",
+              "name": "Space"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Space and astronomy",
+              "id": "847899255880564736",
+              "name": "Space"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "SpaceX",
+              "id": "872801738394279936",
+              "name": "SpaceX"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1352681651516567553",
+              "name": "Space agencies & companies"
+            }
+          },
+          {
+            "domain": {
+              "description": "for all fields of study, e.g., futurology, microbiology ",
+              "id": "164",
+              "name": "Fields of study"
+            },
+            "entity": {
+              "description": "Science",
+              "id": "854692455005921281",
+              "name": "Science"
+            }
+          }
+        ],
+        "conversation_id": "2104654998034690329",
+        "created_at": "2026-09-28T19:30:28.000Z",
+        "display_text_range": [
+          0,
+          42
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T20:30:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104654998034690329"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vG6QWlpwnY",
+              "end": 66,
+              "expanded_url": "https://x.com/SpaceX/status/2104654998034690329/photo/1",
+              "media_key": "3_2104654887522807808",
+              "start": 43,
+              "url": "https://t.co/vG6QWlpwnY"
+            },
+            {
+              "display_url": "pic.x.com/vG6QWlpwnY",
+              "end": 66,
+              "expanded_url": "https://x.com/SpaceX/status/2104654998034690329/photo/2",
+              "media_key": "3_2104654933060370432",
+              "start": 43,
+              "url": "https://t.co/vG6QWlpwnY"
+            },
+            {
+              "display_url": "pic.x.com/vG6QWlpwnY",
+              "end": 66,
+              "expanded_url": "https://x.com/SpaceX/status/2104654998034690329/photo/3",
+              "media_key": "3_2104654954061307906",
+              "start": 43,
+              "url": "https://t.co/vG6QWlpwnY"
+            },
+            {
+              "display_url": "pic.x.com/vG6QWlpwnY",
+              "end": 66,
+              "expanded_url": "https://x.com/SpaceX/status/2104654998034690329/photo/4",
+              "media_key": "3_2104654980099571713",
+              "start": 43,
+              "url": "https://t.co/vG6QWlpwnY"
+            }
+          ]
+        },
+        "id": "2104654998034690329",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15367,
+          "impression_count": 7640077,
+          "like_count": 55160,
+          "quote_count": 1668,
+          "reply_count": 1314,
+          "retweet_count": 7475
+        },
+        "reply_settings": "everyone",
+        "text": "Liftoff of Starship's first orbital flight https://t.co/vG6QWlpwnY"
+      },
+      {
+        "author_id": "44196397",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to Banks, Credit cards, Insurance, Investments, Stocks ",
+              "id": "1557696848252391426",
+              "name": "Financial Services Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Named people in the world like Nelson Mandela",
+              "id": "10",
+              "name": "Person"
+            },
+            "entity": {
+              "description": "Elon Musk",
+              "id": "808713037230157824",
+              "name": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10042877598",
+              "name": "Slack"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "id": "781974596148793345",
+              "name": "Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Enterprise software",
+              "id": "848959158082617344",
+              "name": "Enterprise software"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Leadership",
+              "id": "857878777191211008",
+              "name": "Leadership"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Elon Musk",
+              "id": "808713037230157824",
+              "name": "Elon Musk"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Tech Professionals",
+              "id": "1091420346660470784",
+              "name": "Tech personalities"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1166406108623163392",
+              "name": "Business personalities"
+            }
+          }
+        ],
+        "conversation_id": "2104709783999729911",
+        "created_at": "2026-09-28T23:08:10.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-29T00:08:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104709783999729911"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "2085838061347217408",
+              "start": 4,
+              "username": "Bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/bot/status/210…",
+              "end": 49,
+              "expanded_url": "https://twitter.com/bot/status/2104661562715967548",
+              "start": 26,
+              "url": "https://t.co/w3tSvqOyvO"
+            }
+          ]
+        },
+        "id": "2104709783999729911",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1172,
+          "impression_count": 4104707,
+          "like_count": 8597,
+          "quote_count": 143,
+          "reply_count": 883,
+          "retweet_count": 946
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104661562715967548",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Now @Bot works as a team! https://t.co/w3tSvqOyvO"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2104692845152247808"
+          ]
+        },
+        "author_id": "15383123",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10042877598",
+              "name": "Slack"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Enterprise software",
+              "id": "848959158082617344",
+              "name": "Enterprise software"
+            }
+          }
+        ],
+        "conversation_id": "2104692897807556822",
+        "created_at": "2026-09-28T22:01:04.000Z",
+        "display_text_range": [
+          0,
+          240
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T23:01:04.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104692897807556822"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 52,
+              "id": "2041685824291659776",
+              "start": 45,
+              "username": "cxodev"
+            },
+            {
+              "end": 104,
+              "id": "13226292",
+              "start": 94,
+              "username": "zachdavis"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/8v4SbEey2G",
+              "end": 264,
+              "expanded_url": "https://x.com/clairevo/status/2104692897807556822/photo/1",
+              "media_key": "3_2104692845152247808",
+              "start": 241,
+              "url": "https://t.co/8v4SbEey2G"
+            },
+            {
+              "display_url": "x.com/bot/status/210…",
+              "end": 288,
+              "expanded_url": "https://twitter.com/bot/status/2104661562715967548",
+              "start": 265,
+              "url": "https://t.co/xhlfYwH6VN"
+            }
+          ]
+        },
+        "id": "2104692897807556822",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 16,
+          "impression_count": 16278,
+          "like_count": 43,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 5
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104661562715967548",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "we've been very happily testing Team Bots at @cxodev - our favorite is Quincy Quickquote that @zachdavis makes that has access to our CRM, contract platform, and historical quotes to put out custom proposals quickly (see what we did there?) https://t.co/8v4SbEey2G https://t.co/xhlfYwH6VN"
+      },
+      {
+        "article": {
+          "cover_media": "3_2104632412722597888",
+          "entities": {
+            "mentions": [
+              {
+                "end": 30,
+                "start": 23,
+                "username": "poteto"
+              },
+              {
+                "end": 66,
+                "start": 59,
+                "username": "leerob"
+              }
+            ],
+            "urls": [
+              {
+                "text": "https://x.com/clairevo/status/2095220170596000139?s=20"
+              },
+              {
+                "text": "https://x.com/mattyp/status/2100315376286658845?s=20"
+              },
+              {
+                "text": "https://x.com/startupstella/status/2090450591688360033?s=20"
+              },
+              {
+                "text": "https://x.com/poteto/status/2102050467505430555?s=20"
+              },
+              {
+                "text": "https://x.com/bot/status/2095621571335655872?s=20"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2104632335111213056",
+            "3_2104439525770743808",
+            "3_2104631689024823296"
+          ],
+          "plain_text": "Today we're introducing Team Bots, and it's likely the biggest change to Grok Bot since launch. I wanted to share a bit about why we built it and how these new digital colleages might change the way your team works. \nSince we launched Grok Bot, I've been surprised by just how useful it has been as an amplifier for individual creativity. Every day we hear from small business owners operating more profitably, entrepreneurs building massive businesses with their bots, or even just reducing the mental load of day-to-day operations to focus on bigger goals. \nBut there's been one problem that Grok Bot hasn't been able to solve well, that Team Bots are designed for. \nGrok Bot is now Multiplayer\nA few weeks back we launched Grok Bot for Enterprise. We've seen Grok Bot accelerate some of the largest companies in the world. \nBut until today, Grok Bot has largely been a single player experience. Grok Bot is your own team, your own bots, learning the way that you work. \nThis is great for the solo operator, but building great products and companies so often is a team sport. \nWe've felt these limits of Grok Bot ourselves. Everyone at SpaceXAI has their own teams of agents...often a bot will provide some important insight or need someone else's expertise to complete its work.\nThat's why we built Team Bots. \n \nTeam Bots are bots your whole team shares, like a digital colleague. You can interact with them just like your teammates. You can Team Bots in slack. They have global and user-scoped memory, so you can teach it things and it will get better for everyone else! \n \nWe've found ourselves turning to internal experts to define these Team Bots. It's a new way to distribute best practices and increase access to previously limited resources in a company. For example: our data science team built Databot, which knows everything about our data lake, best data sets, how the team likes to visualize data, how to frame data questions. Everyone can now talk to Databot, so they spend less time on one-off questions and more on strategic research.  \nTeam Bots are digital colleagues you add to your team, and interact with everywhere you work. They learn things on the job, learn how you and your team work, and can collaborate with humans and bots alike.  \n \nWhat Team Bots are we using? \nHere are the top team bots we've found most useful\nDatabot: our data science team has built Databot, which understands our data set \n10x Engineer: built by @poteto, everyone on the team can now work with a cracked pstack engineer\nMarketing: all launches and marketing go through a digital @leerob review, to keep our messaging and brand voice consistent \nSales Assistant: every SDR and AE has a sales assistant, capable of navigating Salesforce, using prospecting tools, and understanding how to source and qualify leads \nThese are just a few of the team bots we've found useful, excited to see what digital colleagues you'll build! ",
+          "preview_text": "Today we're introducing Team Bots, and it's likely the biggest change to Grok Bot since launch. I wanted to share a bit about why we built it and how these new digital colleages might change the way",
+          "title": "Meet your Team Bots "
+        },
+        "author_id": "2957723755",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2104663299485020568",
+        "created_at": "2026-09-28T20:03:28.000Z",
+        "display_text_range": [
+          0,
+          68
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T21:03:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104663299485020568"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2104…",
+              "end": 68,
+              "expanded_url": "https://x.com/i/article/2104419207626825728",
+              "start": 45,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2104419207626825728",
+              "url": "https://t.co/M8aaYPKZOz"
+            }
+          ]
+        },
+        "id": "2104663299485020568",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 813,
+          "impression_count": 3421142,
+          "like_count": 977,
+          "quote_count": 30,
+          "reply_count": 67,
+          "retweet_count": 69
+        },
+        "reply_settings": "everyone",
+        "text": "Today we're launching Team Bots for Grok Bot https://t.co/M8aaYPKZOz"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2104654684527251457"
+          ]
+        },
+        "author_id": "2085838061347217408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10042877598",
+              "name": "Slack"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Enterprise software",
+              "id": "848959158082617344",
+              "name": "Enterprise software"
+            }
+          }
+        ],
+        "conversation_id": "2104661562715967548",
+        "created_at": "2026-09-28T19:56:33.000Z",
+        "display_text_range": [
+          0,
+          203
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T20:56:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104661562715967548"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/73RrG4xpaU",
+              "end": 227,
+              "expanded_url": "https://x.com/bot/status/2104661562715967548/video/1",
+              "media_key": "13_2104654684527251457",
+              "start": 204,
+              "url": "https://t.co/73RrG4xpaU"
+            }
+          ]
+        },
+        "id": "2104661562715967548",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2217,
+          "impression_count": 42564215,
+          "like_count": 6311,
+          "quote_count": 276,
+          "reply_count": 382,
+          "retweet_count": 552
+        },
+        "reply_settings": "everyone",
+        "text": "Introducing Team Bots, shared AI teammates that learn as your team works with them.\n\nGive your Team Bot the skills, plugins, and credentials it needs for its role, then work with it in Slack or Grok Bot. https://t.co/73RrG4xpaU"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2103935209318273024"
+          ]
+        },
+        "author_id": "2085838061347217408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974596731871232",
+              "name": "Banking - Business & finance"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2103936247995752705",
+        "created_at": "2026-09-26T19:54:25.000Z",
+        "display_text_range": [
+          0,
+          186
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T20:54:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103936247995752705"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/qNTf1OT545",
+              "end": 210,
+              "expanded_url": "https://x.com/bot/status/2103936247995752705/photo/1",
+              "media_key": "3_2103935209318273024",
+              "start": 187,
+              "url": "https://t.co/qNTf1OT545"
+            }
+          ]
+        },
+        "id": "2103936247995752705",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1981,
+          "impression_count": 24747942,
+          "like_count": 6535,
+          "quote_count": 326,
+          "reply_count": 604,
+          "retweet_count": 542
+        },
+        "reply_settings": "everyone",
+        "text": "Grok Bot now connects to your finances.\n\nLink your bank, card, and investment accounts with the new Finance integration, then ask Bot to help manage your spending, investments, and more. https://t.co/qNTf1OT545"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2104575611037777920"
+          ]
+        },
+        "author_id": "84490044",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1524184876139769856",
+              "name": "Figma"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "id": "1206704182717104128",
+              "name": "Model figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1196446727181500416",
+              "name": "Tech industry"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1206704182717104128",
+              "name": "Model figures"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278061468265508864",
+              "name": "Collectibles"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1524184876139769856",
+              "name": "Figma"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Design",
+              "id": "847872720331079681",
+              "name": "Design"
+            }
+          }
+        ],
+        "conversation_id": "2104575614263144794",
+        "created_at": "2026-09-28T14:15:02.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-28T15:15:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104575614263144794"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 31,
+              "id": "2832427459",
+              "start": 24,
+              "username": "poteto"
+            },
+            {
+              "end": 47,
+              "id": "861418196",
+              "start": 36,
+              "username": "pengzheng_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/6XJKj9XLcG",
+              "end": 300,
+              "expanded_url": "https://x.com/petergyang/status/2104575614263144794/photo/1",
+              "media_key": "3_2104575611037777920",
+              "start": 277,
+              "url": "https://t.co/6XJKj9XLcG"
+            },
+            {
+              "display_url": "x.com/84490044/statu…",
+              "end": 324,
+              "expanded_url": "https://twitter.com/84490044/status/2104213287353356531",
+              "start": 301,
+              "url": "https://t.co/2SBhT1tqkB"
+            }
+          ]
+        },
+        "id": "2104575614263144794",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 31,
+                "id": "2832427459",
+                "start": 24,
+                "username": "poteto"
+              },
+              {
+                "end": 47,
+                "id": "861418196",
+                "start": 36,
+                "username": "pengzheng_"
+              },
+              {
+                "end": 1635,
+                "id": "2832427459",
+                "start": 1628,
+                "username": "poteto"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtu.be/xZ5TEaleUdg",
+                "end": 1693,
+                "expanded_url": "https://youtu.be/xZ5TEaleUdg",
+                "start": 1670,
+                "url": "https://t.co/ZRKGxvVAeO"
+              },
+              {
+                "display_url": "creatoreconomy.so/p/grok-bot-tea…",
+                "end": 1752,
+                "expanded_url": "https://creatoreconomy.so/p/grok-bot-team-14-best-bots-peng-zheng-lauren-tan",
+                "start": 1729,
+                "url": "https://t.co/bnFWzJb6dk"
+              }
+            ]
+          },
+          "text": "6 things I learned from @poteto and @pengzheng_ (eng and design leads for Grok Bot) on how to get the most out of your bots:\n\n1. Build the design system and one keyframe, then let your bot scale your designs\n\nPeng's design bot edits Figma directly through Figma MCP and uses a skill that knows his files and design system. He designs one keyframe, then asks the bot to extend it into every screen of the flow.\n\n2. Make an eng lead bot to manage your other eng bots\n\nLauren's eng lead bot never writes code. Instead, it breaks projects into smaller tasks for her engineer bots, which spin up coding agents in the cloud. That's how she runs \"really massive agent swarms.\"\n\n3. Give your bots a way to check their own work\n\nLauren's bots test each change before merging, and the Grok Bot codebase is built so agents can safely change it. \"Sometimes I actually don't even look at the PR until after it's landed.\"\n\n4. Put your PM, design, and eng bots in one group chat\n\nWhen Peng wants to test a product idea, he adds PM, designer, and engineer bots to the same chat for them to debate with him and flesh out the requirements.\n\n5. Complete a task with a bot manually, build a skill to capture best practices, then make it a routine\n\nLauren watches the first run, corrects mistakes, and turns what worked into a skill. Once the skill works in one shot, she sets it up as a routine and stops babysitting the bot.\n\n6. Name your bots after food or something fun\n\nLauren's bots have names like Daifuku, Gyoza, Matcha, Crumb, and Katsu. This is how she stays hungry all the time j/k.\n\nI had to make the image below for her (you're welcome @poteto 🙂)\n\n📌 Watch the full episode now: https://t.co/ZRKGxvVAeO\n\nAlso available as a written post: https://t.co/bnFWzJb6dk"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 721,
+          "impression_count": 60512,
+          "like_count": 494,
+          "quote_count": 5,
+          "reply_count": 30,
+          "retweet_count": 40
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104213287353356531",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "6 things I learned from @poteto and @pengzheng_ (eng and design leads for Grok Bot) on how to get the most out of your bots:\n\n1. Build the design system and one keyframe, then let your bot scale your designs\n\nPeng's design bot edits Figma directly through Figma MCP and uses a https://t.co/6XJKj9XLcG https://t.co/2SBhT1tqkB"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2104288717888499712"
+          ]
+        },
+        "author_id": "84490044",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Design",
+              "id": "847872720331079681",
+              "name": "Design"
+            }
+          }
+        ],
+        "conversation_id": "2104288769457394082",
+        "created_at": "2026-09-27T19:15:13.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T20:15:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104288769457394082"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "2832427459",
+              "start": 11,
+              "username": "poteto"
+            },
+            {
+              "end": 42,
+              "id": "2085838061347217408",
+              "start": 38,
+              "username": "bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Bx6XtW82me",
+              "end": 302,
+              "expanded_url": "https://x.com/petergyang/status/2104288769457394082/video/1",
+              "media_key": "13_2104288717888499712",
+              "start": 279,
+              "url": "https://t.co/Bx6XtW82me"
+            },
+            {
+              "display_url": "x.com/petergyang/sta…",
+              "end": 326,
+              "expanded_url": "https://twitter.com/petergyang/status/2104213287353356531",
+              "start": 303,
+              "url": "https://t.co/2SBhT1tqkB"
+            }
+          ]
+        },
+        "id": "2104288769457394082",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 18,
+                "id": "2832427459",
+                "start": 11,
+                "username": "poteto"
+              },
+              {
+                "end": 42,
+                "id": "2085838061347217408",
+                "start": 38,
+                "username": "bot"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtu.be/xZ5TEaleUdg",
+                "end": 672,
+                "expanded_url": "https://youtu.be/xZ5TEaleUdg",
+                "start": 649,
+                "url": "https://t.co/ZRKGxvVAeO"
+              }
+            ]
+          },
+          "text": "Here's how @poteto (eng lead for Grok @bot) gets her eng lead bot to manage eng bots:\n\n\"I actually mostly talk to my chief of staff, and then my chief of staff talks to the eng lead. I set these engineer bots up with Dr. Eggbot [a bot to create other bots].\n\nOne of the things I told Dr. Eggbot to do is to make sure that the eng lead's job is really to break down tasks into smaller pieces and delegate and supervise other bots rather than do work on its own.\n\nYou can see in the description, it even has the bot IDs in there. But it tells it to never do work on its own and always delegate to those four eng bots.\"\n\n📌 Watch the full episode here: https://t.co/ZRKGxvVAeO"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 836,
+          "impression_count": 78519,
+          "like_count": 523,
+          "quote_count": 2,
+          "reply_count": 27,
+          "retweet_count": 37
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104213287353356531",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Here's how @poteto (eng lead for Grok @bot) gets her eng lead bot to manage eng bots:\n\n\"I actually mostly talk to my chief of staff, and then my chief of staff talks to the eng lead. I set these engineer bots up with Dr. Eggbot [a bot to create other bots].\n\nOne of the things I https://t.co/Bx6XtW82me https://t.co/2SBhT1tqkB"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2104243420093202432"
+          ]
+        },
+        "author_id": "84490044",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent and related to foods & beverages such as snacks, soft drinks, beers.",
+              "id": "1557696888568045569",
+              "name": "Food & Beverage Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to household durables and non-durables, home remodeling, interior design, furniture",
+              "id": "1557696986668707842",
+              "name": "Household Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Food",
+              "id": "825047692124442624",
+              "name": "Food"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "description": "Meals",
+              "id": "1034860760093024257",
+              "name": "Meals"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1228032306784305152",
+              "name": "Interior design"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1265660441822281728",
+              "name": "Art"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278016095144665089",
+              "name": "At home"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1278093262406815744",
+              "name": "Fields of study"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781972125179518976",
+              "name": "Service/Supply - Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10026512430",
+              "name": "Michelin"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Design",
+              "id": "847872720331079681",
+              "name": "Design"
+            }
+          }
+        ],
+        "conversation_id": "2104243442658501028",
+        "created_at": "2026-09-27T16:15:06.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T17:15:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2104243442658501028"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 78,
+              "id": "2832427459",
+              "start": 71,
+              "username": "poteto"
+            },
+            {
+              "end": 102,
+              "id": "2085838061347217408",
+              "start": 98,
+              "username": "bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/ycYrHzZK9n",
+              "end": 300,
+              "expanded_url": "https://x.com/petergyang/status/2104243442658501028/video/1",
+              "media_key": "13_2104243420093202432",
+              "start": 277,
+              "url": "https://t.co/ycYrHzZK9n"
+            },
+            {
+              "display_url": "x.com/petergyang/sta…",
+              "end": 324,
+              "expanded_url": "https://twitter.com/petergyang/status/2104213287353356531",
+              "start": 301,
+              "url": "https://t.co/2SBhT1tqkB"
+            }
+          ]
+        },
+        "id": "2104243442658501028",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 78,
+                "id": "2832427459",
+                "start": 71,
+                "username": "poteto"
+              },
+              {
+                "end": 102,
+                "id": "2085838061347217408",
+                "start": 98,
+                "username": "bot"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtu.be/xZ5TEaleUdg",
+                "end": 598,
+                "expanded_url": "https://youtu.be/xZ5TEaleUdg",
+                "start": 575,
+                "url": "https://t.co/ZRKGxvVAeO"
+              }
+            ]
+          },
+          "text": "\"I like to call it a Michelin kitchen [not a software factory].\"\n\nFrom @poteto, eng lead for Grok @bot:\n\n\"When you think about a Michelin-starred kitchen, you think about the quality and the craft that goes into making the meal.\n\nI think a lot of people, when you say factory, they have this connotation like it's mass manufactured, it's slop, it's low quality.\n\nAnd for a Michelin kitchen, there's still scale involved. A restaurant might have 50 seats or 100 seats, so you need to be able to produce quality at scale.\"\n\n📌 Watch my full episode with the Grok Bot team here: https://t.co/ZRKGxvVAeO"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 128,
+          "impression_count": 29093,
+          "like_count": 153,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 9
+        },
+        "referenced_tweets": [
+          {
+            "id": "2104213287353356531",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "\"I like to call it a Michelin kitchen [not a software factory].\"\n\nFrom @poteto, eng lead for Grok @bot:\n\n\"When you think about a Michelin-starred kitchen, you think about the quality and the craft that goes into making the meal.\n\nI think a lot of people, when you say factory, https://t.co/ycYrHzZK9n https://t.co/2SBhT1tqkB"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2104213221733462016"
+          ]
+        },
+        "author_id": "84490044",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Design",
+              "id": "847872720331079681",
+              "name": "Design"
+            }
+          }
+        ],
+        "conversation_id": "2104213287353356531",
+        "created_at": "2026-09-27T14:15:16.000Z",
+        "display_text_range": [
+          0,
+          274
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-27T15:15:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2104213287353356531"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 114,
+              "id": "2832427459",
+              "start": 107,
+              "username": "poteto"
+            },
+            {
+              "end": 130,
+              "id": "861418196",
+              "start": 119,
+              "username": "pengzheng_"
+            },
+            {
+              "end": 170,
+              "id": "2085838061347217408",
+              "start": 166,
+              "username": "bot"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/Ejzkh2NeTV",
+              "end": 298,
+              "expanded_url": "https://x.com/petergyang/status/2104213287353356531/video/1",
+              "media_key": "13_2104213221733462016",
+              "start": 275,
+              "url": "https://t.co/Ejzkh2NeTV"
+            }
+          ]
+        },
+        "id": "2104213287353356531",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 114,
+                "id": "2832427459",
+                "start": 107,
+                "username": "poteto"
+              },
+              {
+                "end": 130,
+                "id": "861418196",
+                "start": 119,
+                "username": "pengzheng_"
+              },
+              {
+                "end": 170,
+                "id": "2085838061347217408",
+                "start": 166,
+                "username": "bot"
+              },
+              {
+                "end": 931,
+                "id": "1648018855430594560",
+                "start": 919,
+                "username": "meetgranola"
+              },
+              {
+                "end": 1006,
+                "id": "1185819273593274368",
+                "start": 991,
+                "username": "RiversidedotFM"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtu.be/xZ5TEaleUdg",
+                "end": 892,
+                "expanded_url": "https://youtu.be/xZ5TEaleUdg",
+                "start": 869,
+                "url": "https://t.co/ZRKGxvVAeO"
+              },
+              {
+                "display_url": "granola.ai/peter",
+                "end": 989,
+                "expanded_url": "https://granola.ai/peter",
+                "start": 966,
+                "url": "https://t.co/Veifcmclid"
+              },
+              {
+                "display_url": "creators.riverside.com/PeterYang",
+                "end": 1075,
+                "expanded_url": "https://creators.riverside.com/PeterYang",
+                "start": 1052,
+                "url": "https://t.co/uWnS6aiMPE"
+              }
+            ]
+          },
+          "text": "\"Everything I touch with my keyboard and mouse, I try to delegate to my bots.\"\n\nHere's my new episode with @poteto and @pengzheng_, the eng and design leads for Grok @bot, where they showed me the 14 bots they use for work and life, including:\n\n→ A design bot that turns one keyframe into a full user flow\n→ An eng lead bot that manages a team of eng bots\n→ How to trust your bots with more of your work\n\nSome quotes from both:\n\n\"I like to call it the Michelin kitchen…when you say software factory, it has this connotation of mass manufactured slop.\"\n\n\"Sometimes I actually don't even look at the PR until after it's landed and then I'm like, 'Oh, okay. Yeah, that looks good.'\"\n\n\"I think it ultimately comes back to trust. First, watch your bot work and correct it. Turn what worked into a skill. Once it nails the task in one shot, make it a routine.\"\n\n📌 Watch now: https://t.co/ZRKGxvVAeO\n\nThanks to our sponsors:\n\n@meetgranola: AI meeting notes that don’t suck https://t.co/Veifcmclid\n\n@RiversidedotFM: All-in-one AI studio for podcasts and video https://t.co/uWnS6aiMPE"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 668,
+          "impression_count": 307901,
+          "like_count": 439,
+          "quote_count": 11,
+          "reply_count": 30,
+          "retweet_count": 38
+        },
+        "reply_settings": "everyone",
+        "text": "\"Everything I touch with my keyboard and mouse, I try to delegate to my bots.\"\n\nHere's my new episode with @poteto and @pengzheng_, the eng and design leads for Grok @bot, where they showed me the 14 bots they use for work and life, including:\n\n→ A design bot that turns one https://t.co/Ejzkh2NeTV"
+      },
+      {
+        "author_id": "786375418685165568",
+        "conversation_id": "2103585379911929955",
+        "created_at": "2026-09-26T00:22:48.000Z",
+        "display_text_range": [
+          12,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T01:22:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103641401619788069"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "133818617",
+              "start": 0,
+              "username": "NielsRogge"
+            }
+          ]
+        },
+        "id": "2103641401619788069",
+        "in_reply_to_user_id": "133818617",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 57,
+          "impression_count": 100741,
+          "like_count": 1137,
+          "quote_count": 4,
+          "reply_count": 38,
+          "retweet_count": 12
+        },
+        "referenced_tweets": [
+          {
+            "id": "2103585379911929955",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@NielsRogge Cursor runs 10x better than it did at the start of the year wtf are you even saying man"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2103159168798482432"
+          ]
+        },
+        "author_id": "476199422",
+        "conversation_id": "2103159239459885555",
+        "created_at": "2026-09-24T16:26:52.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-24T17:26:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2103159239459885555"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ykDAEE4W2V",
+              "end": 63,
+              "expanded_url": "https://x.com/awkwardgoogle/status/2103159239459885555/video/1",
+              "media_key": "13_2103159168798482432",
+              "start": 40,
+              "url": "https://t.co/ykDAEE4W2V"
+            }
+          ]
+        },
+        "id": "2103159239459885555",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 14358,
+          "impression_count": 31317175,
+          "like_count": 142506,
+          "quote_count": 1018,
+          "reply_count": 896,
+          "retweet_count": 6790
+        },
+        "reply_settings": "everyone",
+        "text": "Long-range hornet nest removal by a kid https://t.co/ykDAEE4W2V"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2103881033376817152"
+          ]
+        },
+        "author_id": "84490044",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A grouping of interests and hobbies entities, like Novelty Food or Destinations",
+              "id": "66",
+              "name": "Interests and Hobbies Category"
+            },
+            "entity": {
+              "description": "Design",
+              "id": "847872720331079681",
+              "name": "Design"
+            }
+          }
+        ],
+        "conversation_id": "2103881036711281043",
+        "created_at": "2026-09-26T16:15:02.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-09-26T17:15:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2103881036711281043"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 9,
+              "id": "2085838061347217408",
+              "start": 5,
+              "username": "bot"
+            },
+            {
+              "end": 133,
+              "id": "2832427459",
+              "start": 126,
+              "username": "poteto"
+            },
+            {
+              "end": 149,
+              "id": "861418196",
+              "start": 138,
+              "username": "pengzheng_"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/49upO3uUND",
+              "end": 301,
+              "expanded_url": "https://x.com/petergyang/status/2103881036711281043/photo/1",
+              "media_key": "3_2103881033376817152",
+              "start": 278,
+              "url": "https://t.co/49upO3uUND"
+            }
+          ]
+        },
+        "id": "2103881036711281043",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 9,
+                "id": "2085838061347217408",
+                "start": 5,
+                "username": "bot"
+              },
+              {
+                "end": 133,
+                "id": "2832427459",
+                "start": 126,
+                "username": "poteto"
+              },
+              {
+                "end": 149,
+                "id": "861418196",
+                "start": 138,
+                "username": "pengzheng_"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "youtube.com/@PeterYangYT?s…",
+                "end": 504,
+                "expanded_url": "https://www.youtube.com/@PeterYangYT?sub_confirmation=1",
+                "start": 481,
+                "url": "https://t.co/NSTj7ijxE0"
+              }
+            ]
+          },
+          "text": "Grok @bot is still my favorite AI tool for actually getting work done in the cloud.\n\nTomorrow, I'm sharing a new episode with @poteto and @pengzheng_, the engineering and design leads for Grok Bot, about:\n\n→ The 14 bots they use for work and life\n→ Peng's design bot that turns one keyframe into a full user flow\n→ Lauren's eng lead bot that manages a team of eng bots\n\nWho better to learn Grok Bot from than the people who built it?\n\n📌 Subscribe to get the full episode tomorrow: https://t.co/NSTj7ijxE0"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 280,
+          "impression_count": 33943,
+          "like_count": 469,
+          "quote_count": 2,
+          "reply_count": 30,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "Grok @bot is still my favorite AI tool for actually getting work done in the cloud.\n\nTomorrow, I'm sharing a new episode with @poteto and @pengzheng_, the engineering and design leads for Grok Bot, about:\n\n→ The 14 bots they use for work and life\n→ Peng's design bot that turns https://t.co/49upO3uUND"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2014-09-26T01:06:36.000Z",
+        "description": "Grok @Bot at @SpaceXSI",
+        "id": "2832427459",
+        "location": "OC",
+        "name": "lauren",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357605,
+          "following_count": 911,
+          "like_count": 20235,
+          "listed_count": 2780,
+          "media_count": 546,
+          "tweet_count": 8319
+        },
+        "url": "https://t.co/nqeRdY62ee",
+        "username": "poteto",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2011-08-01T16:08:26.000Z",
+        "description": "I teach devs for a living. Author of Total TypeScript and AI Hero. Ex-@vercel. Used to be a voice coach.",
+        "id": "346640777",
+        "location": "Oxford, England",
+        "name": "Matt Pocock (will be back 1st Jan)",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1666460461884211204/SmBm505D_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 404262,
+          "following_count": 821,
+          "like_count": 65653,
+          "listed_count": 3615,
+          "media_count": 2789,
+          "tweet_count": 37773
+        },
+        "url": "https://t.co/5Gdat5lFfb",
+        "username": "mattpocockuk",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-01-15T17:11:27.000Z",
+        "description": "MTS @factory, YC alum @humanlayer_dev, @aitinkerers sf lead, prev @replicatedhq @SproutSocial @nasa ai that works pod @ https://t.co/69BhaNtopF",
+        "id": "820679805259550720",
+        "location": "San Francisco, CA",
+        "name": "dex",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1936650128518938624/tCFV_MZO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57509,
+          "following_count": 2103,
+          "like_count": 14628,
+          "listed_count": 923,
+          "media_count": 1044,
+          "tweet_count": 8965
+        },
+        "url": "",
+        "username": "dexhorthy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2020-04-29T14:13:35.000Z",
+        "description": "Teaching at https://t.co/8oTR8kCPmr. Previously @linear, @vercel",
+        "id": "1255500442898964481",
+        "name": "Emil Kowalski",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1469017066795679751/CjEOyirb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 124681,
+          "following_count": 175,
+          "like_count": 5844,
+          "listed_count": 1253,
+          "media_count": 263,
+          "tweet_count": 1251
+        },
+        "url": "https://t.co/sFR78xS9QA",
+        "username": "emilkowalski",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-02-10T01:12:32.000Z",
+        "description": "Electric vehicles, giant batteries & solar, SI & robotics",
+        "id": "13298072",
+        "name": "Tesla",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24886150,
+          "following_count": 55,
+          "like_count": 8399,
+          "listed_count": 28989,
+          "media_count": 2083,
+          "tweet_count": 10753
+        },
+        "url": "https://t.co/EJC6qVEJnC",
+        "username": "Tesla",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "id": "2085838061347217408",
+        "name": "Grok Bot",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579515,
+          "following_count": 4,
+          "like_count": 3,
+          "listed_count": 2103,
+          "media_count": 60,
+          "tweet_count": 132054
+        },
+        "url": "https://t.co/PWG6KKqmBy",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2009-04-23T21:53:30.000Z",
+        "description": "SpaceX designs, manufactures and launches the world’s most advanced rockets and spacecraft",
+        "id": "34743251",
+        "location": "Earth",
+        "name": "SpaceX",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 41865298,
+          "following_count": 128,
+          "like_count": 530,
+          "listed_count": 46219,
+          "media_count": 4833,
+          "tweet_count": 12044
+        },
+        "url": "https://t.co/VOJ6qEctND",
+        "username": "SpaceX",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2009-06-02T20:12:29.000Z",
+        "description": "https://t.co/ZdBx5WABYx",
+        "id": "44196397",
+        "name": "Elon Musk",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 239340973,
+          "following_count": 1430,
+          "like_count": 261181,
+          "listed_count": 171747,
+          "media_count": 4793,
+          "tweet_count": 113266
+        },
+        "url": "",
+        "username": "elonmusk",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-07-10T20:51:56.000Z",
+        "description": "building @cxodev @chatprd • 🎧 host https://t.co/9WUoI4MxRm  👩‍👦‍👦 mama 💻 3x CPTO 🧠 pm + eng + ai 😍 @elawless 📱chiefproductofficer on tiktok",
+        "id": "15383123",
+        "location": "San Francisco, CA",
+        "name": "claire vo 🖤",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1565475442470965248/LBMzyamM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72827,
+          "following_count": 2953,
+          "like_count": 25872,
+          "listed_count": 1438,
+          "media_count": 2070,
+          "tweet_count": 14275
+        },
+        "url": "https://t.co/NwqH8vFSTH",
+        "username": "clairevo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-04-08T01:13:28.000Z",
+        "description": "AI transformation for AI-pilled leaders\nhttps://t.co/liD4KEKu8z by @clairevo and @zachdavis",
+        "id": "2041685824291659776",
+        "location": "San Francisco, CA",
+        "name": "CXO.dev",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090473355489271808/WU_SQNv1_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 992,
+          "following_count": 2,
+          "like_count": 22,
+          "listed_count": 10,
+          "media_count": 8,
+          "tweet_count": 25
+        },
+        "url": "",
+        "username": "cxodev",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-02-07T23:30:27.000Z",
+        "description": "Eng Leader · Co-founder @cxodev",
+        "id": "13226292",
+        "location": "Oakland, CA",
+        "name": "zachdavis",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091576973260881920/67z5-eOV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1441,
+          "following_count": 104,
+          "like_count": 94,
+          "listed_count": 21,
+          "media_count": 16,
+          "tweet_count": 288
+        },
+        "url": "",
+        "username": "zachdavis",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2015-01-03T21:41:49.000Z",
+        "description": "trying to measure the things that can’t be measured \n\nproduct @spacexsi\nco-founder @cdr_fyi\nwriting https://t.co/TuXAvApdug",
+        "id": "2957723755",
+        "location": "Berkeley",
+        "name": "n2parko",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1985965138101555200/J5pJBCvf_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 7079,
+          "following_count": 1011,
+          "like_count": 9399,
+          "listed_count": 112,
+          "media_count": 212,
+          "tweet_count": 2210
+        },
+        "url": "https://t.co/OoaM3nQM3e",
+        "username": "n2parko",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-10-23T02:50:52.000Z",
+        "description": "Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6",
+        "id": "84490044",
+        "location": "Get my best tutorials →",
+        "name": "Peter Yang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1454103621516206083/_klMwpkk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 299216,
+          "following_count": 2308,
+          "like_count": 32770,
+          "listed_count": 3452,
+          "media_count": 4825,
+          "tweet_count": 30781
+        },
+        "url": "https://t.co/Ggqaa3F11Z",
+        "username": "petergyang",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-10-04T13:42:09.000Z",
+        "description": "design @bot @spacexsi. prev @cursor_ai @Zoom @ideo",
+        "id": "861418196",
+        "location": "San Francisco, CA",
+        "name": "Peng Zheng",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1950000586084233216/-bvk_-H3_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 15797,
+          "following_count": 713,
+          "like_count": 2420,
+          "listed_count": 258,
+          "media_count": 72,
+          "tweet_count": 468
+        },
+        "url": "https://t.co/nCNA5RQpFS",
+        "username": "pengzheng_",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-10-13T01:18:04.000Z",
+        "description": "Full time CEO @t3dotcodes & @t3dotchat. Part time YouTuber, investor, and developer",
+        "id": "786375418685165568",
+        "location": "San Francisco, CA",
+        "name": "Theo - t3.gg",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106484435382333440/vXOVE8EX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 447083,
+          "following_count": 4402,
+          "like_count": 401924,
+          "listed_count": 3482,
+          "media_count": 9771,
+          "tweet_count": 72225
+        },
+        "url": "https://t.co/RIvNYtJp61",
+        "username": "theo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-04-16T18:18:57.000Z",
+        "description": "ML Engineer @huggingface. Building @paperswithcodee. @KU_Leuven grad. General interest in machine & deep learning. Making AI more accessible for everyone!",
+        "id": "133818617",
+        "location": "Belgium",
+        "name": "Niels Rogge",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1828883496066060288/n0OUAXhz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26263,
+          "following_count": 756,
+          "like_count": 2415,
+          "listed_count": 467,
+          "media_count": 1160,
+          "tweet_count": 4292
+        },
+        "url": "https://t.co/5ZROAxgOnO",
+        "username": "NielsRogge",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2105051957258055938",
+    "next_token": "b26v89c19zqg8o3juzix23pb7chr8789sen2psryqae0t",
+    "oldest_id": "2103893675621380428",
+    "result_count": 25
+  }
+}

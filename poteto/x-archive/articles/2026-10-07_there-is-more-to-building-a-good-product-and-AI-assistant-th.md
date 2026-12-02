@@ -1,4 +1,4 @@
-# there is more to building a good product and AI assistant than just the model! our agent harness team does great work, a
+# there is more to building a good product and AI assistant than just the model! our agent harness team does great work, and so does our product eng/design team
 
 - 类型：长帖
 - 链接：https://x.com/poteto/status/2107607575151952062

@@ -1,0 +1,4098 @@
+{
+  "data": [
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123916028392685970",
+      "created_at": "2026-11-20T23:30:12.000Z",
+      "display_text_range": [
+        10,
+        14
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-21T00:30:12.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123921886023426325"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "15383123",
+            "start": 0,
+            "username": "clairevo"
+          }
+        ]
+      },
+      "id": "2123921886023426325",
+      "in_reply_to_user_id": "15383123",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 2,
+        "impression_count": 4470,
+        "like_count": 29,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123916028392685970",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@clairevo nice",
+      "url": "https://x.com/poteto/status/2123921886023426325"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123896364643860985",
+      "created_at": "2026-11-20T22:48:00.000Z",
+      "display_text_range": [
+        12,
+        22
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T23:48:00.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123911264061751491"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "870082520586399744",
+            "start": 0,
+            "username": "sjgoedecke"
+          }
+        ]
+      },
+      "id": "2123911264061751491",
+      "in_reply_to_user_id": "870082520586399744",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 12,
+        "impression_count": 8562,
+        "like_count": 74,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123896364643860985",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@sjgoedecke great post",
+      "url": "https://x.com/poteto/status/2123911264061751491"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1770590775400624129",
+            "name": "Neuralink"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+            "id": "856568905648578560",
+            "name": "Grand Theft Auto"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2123907614551810372",
+      "created_at": "2026-11-20T22:33:30.000Z",
+      "display_text_range": [
+        0,
+        63
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T23:33:30.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2123907614551810372"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/i/status/21238…",
+            "end": 87,
+            "expanded_url": "https://twitter.com/i/status/2123890949029818800",
+            "start": 64,
+            "url": "https://t.co/L43rG0Xs7m"
+          }
+        ]
+      },
+      "id": "2123907614551810372",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 316,
+        "impression_count": 195518,
+        "like_count": 4437,
+        "quote_count": 47,
+        "reply_count": 212,
+        "retweet_count": 170
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123890949029818800",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "imagine orchestrating all of your grok bots with just your mind https://t.co/L43rG0Xs7m",
+      "url": "https://x.com/poteto/status/2123907614551810372"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1770590775400624129",
+            "name": "Neuralink"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2123890949029818800",
+      "created_at": "2026-11-20T22:12:26.000Z",
+      "display_text_range": [
+        11,
+        19
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T23:12:26.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123902314608263411"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "895332160130891776",
+            "start": 0,
+            "username": "neuralink"
+          }
+        ]
+      },
+      "id": "2123902314608263411",
+      "in_reply_to_user_id": "895332160130891776",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 5,
+        "impression_count": 37067,
+        "like_count": 554,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 5
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123890949029818800",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@neuralink so cool!",
+      "url": "https://x.com/poteto/status/2123902314608263411"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123898792487576021",
+      "created_at": "2026-11-20T21:58:26.000Z",
+      "display_text_range": [
+        0,
+        119
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T22:58:26.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2123898792487576021"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Cursor plugin specification and official plugins. Contribute to cursor/plugins development by creating an account on GitHub.",
+            "display_url": "github.com/cursor/plugins…",
+            "end": 119,
+            "expanded_url": "https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md",
+            "images": [
+              {
+                "height": 400,
+                "url": "https://pbs.twimg.com/news_img/2126474154946035713/TzicM9x3?format=png&name=orig",
+                "width": 400
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2126474154946035713/TzicM9x3?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 96,
+            "status": 200,
+            "title": "plugins/pstack/skills/no-comments/SKILL.md at main · cursor/plugins",
+            "unwound_url": "https://github.com/cursor/plugins/blob/main/pstack/skills/no-comments/SKILL.md",
+            "url": "https://t.co/jWyuhe2xUs"
+          },
+          {
+            "display_url": "x.com/i/status/21237…",
+            "end": 143,
+            "expanded_url": "https://twitter.com/i/status/2123798388227403983",
+            "start": 120,
+            "url": "https://t.co/M512If78TC"
+          }
+        ]
+      },
+      "id": "2123898792487576021",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3533,
+        "impression_count": 284072,
+        "like_count": 3266,
+        "quote_count": 20,
+        "reply_count": 118,
+        "retweet_count": 133
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123798388227403983",
+          "type": "quoted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "give /no-comments from pstack a try! or better yet, ask your agent to turn it into a lint rule\n\nhttps://t.co/jWyuhe2xUs https://t.co/M512If78TC",
+      "url": "https://x.com/poteto/status/2123898792487576021"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1838998617064878080",
+            "name": "developers"
+          }
+        }
+      ],
+      "conversation_id": "2123876396405751859",
+      "created_at": "2026-11-20T21:38:09.000Z",
+      "display_text_range": [
+        6,
+        73
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T22:38:09.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123893687319208147"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 5,
+            "id": "15732699",
+            "start": 0,
+            "username": "zeeg"
+          }
+        ]
+      },
+      "id": "2123893687319208147",
+      "in_reply_to_user_id": "15732699",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 700,
+        "impression_count": 653309,
+        "like_count": 12123,
+        "quote_count": 152,
+        "reply_count": 158,
+        "retweet_count": 721
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123893091237343468",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@zeeg show me software with 0 bugs and ill show you software with 0 users",
+      "url": "https://x.com/poteto/status/2123893687319208147"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123876396405751859",
+      "created_at": "2026-11-20T21:03:30.000Z",
+      "display_text_range": [
+        6,
+        39
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T22:03:30.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123884966300058055"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 5,
+            "id": "15732699",
+            "start": 0,
+            "username": "zeeg"
+          }
+        ]
+      },
+      "id": "2123884966300058055",
+      "in_reply_to_user_id": "15732699",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 18,
+        "impression_count": 102334,
+        "like_count": 1493,
+        "quote_count": 1,
+        "reply_count": 11,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123876396405751859",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@zeeg 100 PRs fixing 100 bugs obviously",
+      "url": "https://x.com/poteto/status/2123884966300058055"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "for individual and types of technology, e.g., food technology, 3D printing",
+            "id": "165",
+            "name": "Technology"
+          },
+          "entity": {
+            "id": "1148689566112477184",
+            "name": "Wi-Fi"
+          }
+        }
+      ],
+      "conversation_id": "2123851577891176702",
+      "created_at": "2026-11-20T18:50:50.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T19:50:50.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123851577891176702"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1518984544421965824",
+            "start": 3,
+            "username": "mattyp"
+          },
+          {
+            "end": 72,
+            "id": "2085838061347217408",
+            "start": 68,
+            "username": "bot"
+          },
+          {
+            "end": 112,
+            "id": "1106616565573844992",
+            "start": 102,
+            "username": "Tailscale"
+          }
+        ]
+      },
+      "id": "2123851577891176702",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3767,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 201
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123849095865585754",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @mattyp: Grok Bot can do cool stuff on your home network:\n\n- Use @bot to optimize your wi-fi\n- Use @Tailscale in Grok Bot to access your…",
+      "url": "https://x.com/poteto/status/2123851577891176702"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1480944071518482433",
+            "name": "Intuit"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "id": "1480944071518482433",
+            "name": "Intuit"
+          }
+        },
+        {
+          "domain": {
+            "description": "Top level entities that describe a Brands industry",
+            "id": "45",
+            "name": "Brand Vertical"
+          },
+          "entity": {
+            "id": "781974597226799105",
+            "name": "B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+            "id": "30",
+            "name": "Entities [Entity Service]"
+          },
+          "entity": {
+            "id": "781974597172203520",
+            "name": "Services - B2B"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "10028476334",
+            "name": "QuickBooks"
+          }
+        }
+      ],
+      "conversation_id": "2123840558800289816",
+      "created_at": "2026-11-20T18:07:02.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T19:07:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123840558800289816"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 7,
+            "id": "2085838061347217408",
+            "start": 3,
+            "username": "bot"
+          }
+        ]
+      },
+      "id": "2123840558800289816",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3409,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 207
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123840024747946383",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @bot: Grok Bot now connects to Intuit QuickBooks.\n\nAsk about your cash flow, profit, or who still owes you, and have Grok Bot draft invo…",
+      "url": "https://x.com/poteto/status/2123840558800289816"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2123824683862855898",
+      "created_at": "2026-11-20T17:03:58.000Z",
+      "display_text_range": [
+        0,
+        275
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T18:03:58.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": true
+      },
+      "edit_history_tweet_ids": [
+        "2123824683862855898"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "if you want to go fast, go deep first. pstack helps you write less, but higher quality code. rigorous agent workflows you can parallelize with confidence.",
+            "display_url": "x.ai/bot/plugin/971…",
+            "end": 275,
+            "expanded_url": "https://x.ai/bot/plugin/9717366",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2123356480329924608/N13FaKg4?format=png&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2123356480329924608/N13FaKg4?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 252,
+            "status": 200,
+            "title": "pstack for Grok Bot",
+            "unwound_url": "https://x.ai/bot/plugin/9717366",
+            "url": "https://t.co/lOpojdZtT2"
+          }
+        ]
+      },
+      "id": "2123824683862855898",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1427,
+        "impression_count": 474963,
+        "like_count": 3970,
+        "quote_count": 40,
+        "reply_count": 249,
+        "retweet_count": 238
+      },
+      "reply_settings": "everyone",
+      "text": "small updates in pstack v0.15.46\n\n• lots of pruning, skills are now much shorter\n• gemini 4 neon is added as a panel reviewer \n\nit's autoupdated for grok bot / cursor users! if you want to change any of the model routing, just run /setup-pstack again\n\nhttps://t.co/lOpojdZtT2",
+      "url": "https://x.com/poteto/status/2123824683862855898"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2123735092866523136"
+        ],
+        "media_source_tweet_id": [
+          "2123781659468456241"
+        ]
+      },
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        }
+      ],
+      "conversation_id": "2123810330602303659",
+      "created_at": "2026-11-20T16:06:55.000Z",
+      "display_text_range": [
+        0,
+        93
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T17:06:55.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123810330602303659"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 17,
+            "id": "1376308155626360837",
+            "start": 3,
+            "username": "aiDotEngineer"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/XMgKG0ZBz1",
+            "end": 93,
+            "expanded_url": "https://x.com/aiDotEngineer/status/2123781659468456241/video/1",
+            "media_key": "13_2123735092866523136",
+            "start": 70,
+            "url": "https://t.co/XMgKG0ZBz1"
+          }
+        ]
+      },
+      "id": "2123810330602303659",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4241,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123781659468456241",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @aiDotEngineer: 11,000 PRs in one month, with a ~0.5% revert rate. https://t.co/XMgKG0ZBz1",
+      "url": "https://x.com/poteto/status/2123810330602303659"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123540301759307883",
+      "created_at": "2026-11-20T03:05:05.000Z",
+      "display_text_range": [
+        14,
+        15
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T04:05:05.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123613573293498547"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1042038539800731650",
+            "start": 0,
+            "username": "BigTechAlert"
+          }
+        ]
+      },
+      "id": "2123613573293498547",
+      "in_reply_to_user_id": "1042038539800731650",
+      "lang": "qme",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 11137,
+        "like_count": 298,
+        "quote_count": 0,
+        "reply_count": 6,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123540301759307883",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@BigTechAlert 👀",
+      "url": "https://x.com/poteto/status/2123613573293498547"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123611724393623858",
+      "created_at": "2026-11-20T03:00:25.000Z",
+      "display_text_range": [
+        37,
+        38
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T04:00:25.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123612398989062284"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "772835332605652992",
+            "start": 0,
+            "username": "i_love_mundays"
+          },
+          {
+            "end": 21,
+            "id": "786375418685165568",
+            "start": 16,
+            "username": "theo"
+          },
+          {
+            "end": 36,
+            "id": "2080531471933009920",
+            "start": 22,
+            "username": "Willsquirrels"
+          }
+        ]
+      },
+      "id": "2123612398989062284",
+      "in_reply_to_user_id": "772835332605652992",
+      "lang": "qme",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 13908,
+        "like_count": 146,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123611724393623858",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@i_love_mundays @theo @Willsquirrels 💀",
+      "url": "https://x.com/poteto/status/2123612398989062284"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2123264880757121024"
+        ],
+        "media_source_tweet_id": [
+          "2123264933844656472"
+        ]
+      },
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+            "id": "1557696940178935808",
+            "name": "Gaming Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A video game like Overwatch",
+            "id": "71",
+            "name": "Video Game"
+          },
+          "entity": {
+            "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+            "id": "856568905648578560",
+            "name": "Grand Theft Auto"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Gaming",
+            "id": "847527650667094017",
+            "name": "Gaming"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2123607429346984217",
+      "created_at": "2026-11-20T02:40:40.000Z",
+      "display_text_range": [
+        0,
+        97
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-20T03:40:40.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123607429346984217"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "2096819916175212548",
+            "start": 3,
+            "username": "alexmichael"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/1UOsa0UcJA",
+            "end": 97,
+            "expanded_url": "https://x.com/alexmichael/status/2123264933844656472/video/1",
+            "media_key": "13_2123264880757121024",
+            "start": 74,
+            "url": "https://t.co/1UOsa0UcJA"
+          }
+        ]
+      },
+      "id": "2123607429346984217",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4377,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 44
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123264933844656472",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @alexmichael: Me playing GTA 6 while Grok Bot runs the rest of my life https://t.co/1UOsa0UcJA",
+      "url": "https://x.com/poteto/status/2123607429346984217"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123453748785684806",
+      "created_at": "2026-11-19T16:40:57.000Z",
+      "display_text_range": [
+        25,
+        56
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T17:40:57.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123456507622641876"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1376308155626360837",
+            "start": 0,
+            "username": "aiDotEngineer"
+          },
+          {
+            "end": 24,
+            "id": "1661523610111193088",
+            "start": 15,
+            "username": "spacexai"
+          }
+        ]
+      },
+      "id": "2123456507622641876",
+      "in_reply_to_user_id": "1376308155626360837",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 11,
+        "impression_count": 11330,
+        "like_count": 515,
+        "quote_count": 0,
+        "reply_count": 13,
+        "retweet_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123453748785684806",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@aiDotEngineer @spacexai 🤍 thanks everyone for watching!",
+      "url": "https://x.com/poteto/status/2123456507622641876"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123456390761001430",
+      "created_at": "2026-11-19T16:40:30.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T17:40:30.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123456390761001430"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 17,
+            "id": "1376308155626360837",
+            "start": 3,
+            "username": "aiDotEngineer"
+          },
+          {
+            "end": 75,
+            "id": "2832427459",
+            "start": 68,
+            "username": "poteto"
+          },
+          {
+            "end": 88,
+            "id": "1661523610111193088",
+            "start": 79,
+            "username": "spacexai"
+          }
+        ]
+      },
+      "id": "2123456390761001430",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4250,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 52
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123453748785684806",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @aiDotEngineer: 1 million views. Our fastest talk to get there.\n\n@poteto of @spacexai on the engineering behind 11,000 production PRs in…",
+      "url": "https://x.com/poteto/status/2123456390761001430"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2122436787725623775",
+      "created_at": "2026-11-19T15:07:24.000Z",
+      "display_text_range": [
+        12,
+        35
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T16:07:24.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123432963450773754"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "326332967",
+            "start": 0,
+            "username": "owickstrom"
+          }
+        ]
+      },
+      "id": "2123432963450773754",
+      "in_reply_to_user_id": "326332967",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1275,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2122436787725623775",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@owickstrom thanks for building it!",
+      "url": "https://x.com/poteto/status/2123432963450773754"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123389608549343504",
+      "created_at": "2026-11-19T14:59:06.000Z",
+      "display_text_range": [
+        12,
+        21
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T15:59:06.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123430873706152194"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "326332967",
+            "start": 0,
+            "username": "owickstrom"
+          }
+        ]
+      },
+      "id": "2123430873706152194",
+      "in_reply_to_user_id": "326332967",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 4047,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123389608549343504",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@owickstrom very nice",
+      "url": "https://x.com/poteto/status/2123430873706152194"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123430803963322559",
+      "created_at": "2026-11-19T14:58:49.000Z",
+      "display_text_range": [
+        0,
+        140
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T15:58:49.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123430803963322559"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "326332967",
+            "start": 3,
+            "username": "owickstrom"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Breaking changes: The new binary trace format used for all drivers breaks forward and backwards compatibility between 0.8.x and prior versions, with regard to traces. JSONL output can be produced ...",
+            "display_url": "github.com/antithesishq/b…",
+            "end": 39,
+            "expanded_url": "https://github.com/antithesishq/bombadil/releases/tag/v0.8.0",
+            "images": [
+              {
+                "height": 600,
+                "url": "https://pbs.twimg.com/news_img/2123389611439263744/hfiX5SpB?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2123389611439263744/hfiX5SpB?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 16,
+            "status": 200,
+            "title": "Release v0.8.0 · antithesishq/bombadil",
+            "unwound_url": "https://github.com/antithesishq/bombadil/releases/tag/v0.8.0",
+            "url": "https://t.co/A6sRRQPPbh"
+          }
+        ]
+      },
+      "id": "2123430803963322559",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4380,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 25
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123389608549343504",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @owickstrom: https://t.co/A6sRRQPPbh\n\nIt's out people! Bombadil 0.8.0.\n\nUp to 4x faster browser fuzzing and 2x faster for TUIs. Binary c…",
+      "url": "https://x.com/poteto/status/2123430803963322559"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123268927132500459",
+      "created_at": "2026-11-19T05:45:09.000Z",
+      "display_text_range": [
+        12,
+        23
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T06:45:09.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123291467783549359"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1189403228766556160",
+            "start": 0,
+            "username": "kitlangton"
+          }
+        ]
+      },
+      "id": "2123291467783549359",
+      "in_reply_to_user_id": "1189403228766556160",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 3,
+        "impression_count": 12380,
+        "like_count": 180,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 4
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123268927132500459",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@kitlangton bloody hell",
+      "url": "https://x.com/poteto/status/2123291467783549359"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123102642704675241",
+      "created_at": "2026-11-19T05:35:02.000Z",
+      "display_text_range": [
+        17,
+        69
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T06:35:02.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123288922448965851"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "505835394",
+            "start": 0,
+            "username": "ericzakariasson"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Designs tight, single-job Grok Bots. Bring a job you want off your plate and it interviews you for the goal and process, then builds a bot that runs it...",
+            "display_url": "x.ai/bot/rJW52lmFLt…",
+            "end": 69,
+            "expanded_url": "https://x.ai/bot/rJW52lmFLtCvy2tSHcIag",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2126632553037570049/OwAqJALK?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2126632553037570049/OwAqJALK?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 46,
+            "status": 200,
+            "title": "dr eggbot v2 by Lauren",
+            "unwound_url": "https://x.ai/bot/rJW52lmFLtCvy2tSHcIag",
+            "url": "https://t.co/zoR81NDv1u"
+          }
+        ]
+      },
+      "id": "2123288922448965851",
+      "in_reply_to_user_id": "505835394",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 79,
+        "impression_count": 15606,
+        "like_count": 247,
+        "quote_count": 1,
+        "reply_count": 23,
+        "retweet_count": 12
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123102642704675241",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@ericzakariasson just submitted dr eggbot 🙏 \n\nhttps://t.co/zoR81NDv1u",
+      "url": "https://x.com/poteto/status/2123288922448965851"
+    },
+    {
+      "author_id": "2832427459",
+      "context_annotations": [
+        {
+          "domain": {
+            "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+            "id": "46",
+            "name": "Business Taxonomy"
+          },
+          "entity": {
+            "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+            "id": "1557697333571112960",
+            "name": "Technology Business"
+          }
+        },
+        {
+          "domain": {
+            "description": "Brands and Companies",
+            "id": "47",
+            "name": "Brand"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+            "id": "48",
+            "name": "Product"
+          },
+          "entity": {
+            "id": "1721576765879980032",
+            "name": "Grok Ai"
+          }
+        },
+        {
+          "domain": {
+            "description": "A taxonomy of user interests. ",
+            "id": "131",
+            "name": "Unified Twitter Taxonomy"
+          },
+          "entity": {
+            "description": "Technology and computing",
+            "id": "848920371311001600",
+            "name": "Technology"
+          }
+        }
+      ],
+      "conversation_id": "2123288606760468830",
+      "created_at": "2026-11-19T05:33:47.000Z",
+      "display_text_range": [
+        0,
+        144
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T06:33:47.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123288606760468830"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 19,
+            "id": "505835394",
+            "start": 3,
+            "username": "ericzakariasson"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Community bots and apps for Grok Bot. Find a bot for every job, and apps that give it new tools and skills.",
+            "display_url": "grok-bot.directory",
+            "end": 44,
+            "expanded_url": "https://grok-bot.directory",
+            "images": [
+              {
+                "height": 630,
+                "url": "https://pbs.twimg.com/news_img/2123102652385165312/DdHgnFmS?format=png&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2123102652385165312/DdHgnFmS?format=png&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 21,
+            "title": "Grok Bot Directory",
+            "unwound_url": "https://grok-bot.directory",
+            "url": "https://t.co/K2jVNGbB5d"
+          }
+        ]
+      },
+      "id": "2123288606760468830",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4169,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 227
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123102642704675241",
+          "type": "retweeted"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "RT @ericzakariasson: https://t.co/K2jVNGbB5d is live!\n\nthe community directory for grok bot: browse and install bots &amp; apps people have bui…",
+      "url": "https://x.com/poteto/status/2123288606760468830"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123275080457416717",
+      "created_at": "2026-11-19T04:44:38.000Z",
+      "display_text_range": [
+        12,
+        18
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T05:44:38.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123276239679205558"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "175592485",
+            "start": 0,
+            "username": "bradzacher"
+          }
+        ]
+      },
+      "id": "2123276239679205558",
+      "in_reply_to_user_id": "175592485",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 4,
+        "impression_count": 5329,
+        "like_count": 63,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123275080457416717",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@bradzacher huge!!",
+      "url": "https://x.com/poteto/status/2123276239679205558"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123162993550823688",
+      "created_at": "2026-11-19T01:29:28.000Z",
+      "display_text_range": [
+        11,
+        48
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T02:29:28.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123227123636719859"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "820679805259550720",
+            "start": 0,
+            "username": "dexhorthy"
+          }
+        ]
+      },
+      "id": "2123227123636719859",
+      "in_reply_to_user_id": "820679805259550720",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 3302,
+        "like_count": 15,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123219790559076497",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@dexhorthy it’s okay tell us how you really feel",
+      "url": "https://x.com/poteto/status/2123227123636719859"
+    },
+    {
+      "author_id": "2832427459",
+      "conversation_id": "2123196873964216711",
+      "created_at": "2026-11-19T00:51:14.000Z",
+      "display_text_range": [
+        49,
+        61
+      ],
+      "edit_controls": {
+        "editable_until": "2026-11-19T01:51:14.000Z",
+        "edits_remaining": 5,
+        "is_edit_eligible": false
+      },
+      "edit_history_tweet_ids": [
+        "2123217503564472683"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "19032289",
+            "start": 0,
+            "username": "nateliason"
+          },
+          {
+            "end": 25,
+            "id": "67737008",
+            "start": 12,
+            "username": "PSkinnerTech"
+          },
+          {
+            "end": 35,
+            "id": "1661523610111193088",
+            "start": 26,
+            "username": "spacexai"
+          },
+          {
+            "end": 48,
+            "id": "866142922458247168",
+            "start": 36,
+            "username": "Alphaschool"
+          }
+        ]
+      },
+      "id": "2123217503564472683",
+      "in_reply_to_user_id": "19032289",
+      "lang": "en",
+      "possibly_sensitive": false,
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 2561,
+        "like_count": 28,
+        "quote_count": 0,
+        "reply_count": 2,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2123196873964216711",
+          "type": "replied_to"
+        }
+      ],
+      "reply_settings": "everyone",
+      "text": "@nateliason @PSkinnerTech @spacexai @Alphaschool was a blast!",
+      "url": "https://x.com/poteto/status/2123217503564472683"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 1051198,
+        "height": 1080,
+        "media_key": "13_2123735092866523136",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123735092866523136/img/ovwxhHMH-rfKy--z.jpg",
+        "public_metrics": {
+          "view_count": 4641
+        },
+        "type": "video",
+        "variants": [
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123735092866523136/pl/_PlXeBT_3AGlPLi7.m3u8?v=514"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123735092866523136/vid/avc1/1280x720/2uiNt2efN9jQP3HJ.mp4"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123735092866523136/vid/avc1/480x270/I3y2yvMlAGaUtVCk.mp4"
+          },
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123735092866523136/vid/avc1/1920x1080/3B-glkCIXoDGXzf1.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123735092866523136/vid/avc1/640x360/fObYm-nvNrRNX5__.mp4"
+          }
+        ],
+        "width": 1920
+      },
+      {
+        "duration_ms": 19000,
+        "height": 1080,
+        "media_key": "13_2123264880757121024",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123264880757121024/img/MXJZT8735qQufXYq.jpg",
+        "public_metrics": {
+          "view_count": 15459
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 10368000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123264880757121024/vid/avc1/1920x1080/pdT6LJVvkNkXFsf7.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123264880757121024/vid/avc1/640x360/xag_zQRztZoTGuNR.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123264880757121024/vid/avc1/1280x720/znsmivkfLxvrgLqC.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2123264880757121024/pl/0Zu4kWsAWud4gVK8.m3u8?v=cfc"
+          },
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2123264880757121024/vid/avc1/480x270/iw7IzTL-EaRN-aFq.mp4"
+          }
+        ],
+        "width": 1920
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2123915978925035520"
+          ]
+        },
+        "author_id": "15383123",
+        "conversation_id": "2123916028392685970",
+        "created_at": "2026-11-20T23:06:56.000Z",
+        "display_text_range": [
+          0,
+          171
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T00:06:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123916028392685970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/PTPJLcoGzz",
+              "end": 195,
+              "expanded_url": "https://x.com/clairevo/status/2123916028392685970/photo/1",
+              "media_key": "3_2123915978925035520",
+              "start": 172,
+              "url": "https://t.co/PTPJLcoGzz"
+            },
+            {
+              "display_url": "x.com/clairevo/statu…",
+              "end": 219,
+              "expanded_url": "https://twitter.com/clairevo/status/2123826521320398984",
+              "start": 196,
+              "url": "https://t.co/RPWtoGobCi"
+            }
+          ]
+        },
+        "id": "2123916028392685970",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 58,
+          "impression_count": 12718,
+          "like_count": 52,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123826521320398984",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "I peer pressured myself into making merge mommy validate the changes in a PR and auto-merge on checks green and low risk. \n\n4 hours of work and I think my life is changed. https://t.co/PTPJLcoGzz https://t.co/RPWtoGobCi"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2123896357974863872",
+            "3_2123896361787473920"
+          ]
+        },
+        "author_id": "870082520586399744",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2123896364643860985",
+        "created_at": "2026-11-20T21:48:48.000Z",
+        "display_text_range": [
+          0,
+          186
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T22:48:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123896364643860985"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/oPZhkEerQS",
+              "end": 210,
+              "expanded_url": "https://x.com/sjgoedecke/status/2123896364643860985/photo/1",
+              "media_key": "3_2123896357974863872",
+              "start": 187,
+              "url": "https://t.co/oPZhkEerQS"
+            },
+            {
+              "display_url": "pic.x.com/oPZhkEerQS",
+              "end": 210,
+              "expanded_url": "https://x.com/sjgoedecke/status/2123896364643860985/photo/2",
+              "media_key": "3_2123896361787473920",
+              "start": 187,
+              "url": "https://t.co/oPZhkEerQS"
+            }
+          ]
+        },
+        "id": "2123896364643860985",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 329,
+          "impression_count": 98191,
+          "like_count": 490,
+          "quote_count": 8,
+          "reply_count": 20,
+          "retweet_count": 34
+        },
+        "reply_settings": "everyone",
+        "text": "In many software engineering environments, there’s nothing wrong with being in a state of partial understanding. In fact, in large systems a partial understanding is the best you can do. https://t.co/oPZhkEerQS"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2123890210454777856"
+          ]
+        },
+        "author_id": "895332160130891776",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1770590775400624129",
+              "name": "Neuralink"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2123890949029818800",
+        "created_at": "2026-11-20T21:27:16.000Z",
+        "display_text_range": [
+          0,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T22:27:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123890949029818800"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ViFjXK9OSV",
+              "end": 55,
+              "expanded_url": "https://x.com/neuralink/status/2123890949029818800/video/1",
+              "media_key": "13_2123890210454777856",
+              "start": 32,
+              "url": "https://t.co/ViFjXK9OSV"
+            }
+          ]
+        },
+        "id": "2123890949029818800",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6816,
+          "impression_count": 9266514,
+          "like_count": 44350,
+          "quote_count": 1688,
+          "reply_count": 1099,
+          "retweet_count": 5050
+        },
+        "reply_settings": "everyone",
+        "text": "Playing GTA VI with a Neuralink https://t.co/ViFjXK9OSV"
+      },
+      {
+        "author_id": "346640777",
+        "conversation_id": "2123798388227403983",
+        "created_at": "2026-11-20T15:19:28.000Z",
+        "display_text_range": [
+          0,
+          278
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T16:19:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123798388227403983"
+        ],
+        "id": "2123798388227403983",
+        "lang": "en",
+        "note_tweet": {
+          "text": "Prompt of the day (a long one):\n\nTake a look at every code comment in <my codebase | this section of the code>.\n\nCategorise each comment as:\n\n- Tautology: simply repeats what is already visible from the code\n- Excuse: many comments allow the agent to get away with a hacky implementation, which then gets propagated through the code\n- Stale: references code or implementation information that is no longer relevant\n- Decision Record: documents an important, non-obvious decision about the code\n\nFor each comment, take this action:\n\n- Tautology/Stale: delete the comment\n- Excuse: delete the comment and file an issue to fix the hacky implementation\n- Decision Record: move it into an ADR\n\nOnce this is done:\n\n- Create a lint rule banning comments for <my codebase | this section of the code>\n- Take a ratchet approach, assuming not all comments will be deleted this PR\n- Create a /delete-comment skill in this repository so we can repeat this process later\n- Estimate for me how many lines of code we'll shed by deleting all comments\n\n---\n\nI'm sold - comments considered harmful"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9154,
+          "impression_count": 514967,
+          "like_count": 4971,
+          "quote_count": 53,
+          "reply_count": 187,
+          "retweet_count": 228
+        },
+        "reply_settings": "everyone",
+        "text": "Prompt of the day (a long one):\n\nTake a look at every code comment in &lt;my codebase | this section of the code&gt;.\n\nCategorise each comment as:\n\n- Tautology: simply repeats what is already visible from the code\n- Excuse: many comments allow the agent to get away with a hacky"
+      },
+      {
+        "author_id": "15732699",
+        "conversation_id": "2123876396405751859",
+        "created_at": "2026-11-20T21:35:47.000Z",
+        "display_text_range": [
+          8,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T22:35:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123893091237343468"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2832427459",
+              "start": 0,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2123893091237343468",
+        "in_reply_to_user_id": "2832427459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 79461,
+          "like_count": 151,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123884966300058055",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@poteto where'd the bugs come from tho"
+      },
+      {
+        "author_id": "15732699",
+        "conversation_id": "2123876396405751859",
+        "created_at": "2026-11-20T20:29:27.000Z",
+        "display_text_range": [
+          0,
+          133
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T21:29:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123876396405751859"
+        ],
+        "id": "2123876396405751859",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 38,
+          "impression_count": 136986,
+          "like_count": 445,
+          "quote_count": 7,
+          "reply_count": 49,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "You can open 100 PRs to fix that bug, or you can open 1.\n\nI'll let you decide which is more productive, and which is the bigger flex."
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2123849055415803904"
+          ]
+        },
+        "author_id": "1518984544421965824",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "for individual and types of technology, e.g., food technology, 3D printing",
+              "id": "165",
+              "name": "Technology"
+            },
+            "entity": {
+              "id": "1148689566112477184",
+              "name": "Wi-Fi"
+            }
+          }
+        ],
+        "conversation_id": "2123849095865585754",
+        "created_at": "2026-11-20T18:40:58.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:40:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123849095865585754"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 60,
+              "id": "2085838061347217408",
+              "start": 56,
+              "username": "bot"
+            },
+            {
+              "end": 100,
+              "id": "1106616565573844992",
+              "start": 90,
+              "username": "Tailscale"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/OGil8siz9l",
+              "end": 164,
+              "expanded_url": "https://x.com/mattyp/status/2123849095865585754/video/1",
+              "media_key": "13_2123849055415803904",
+              "start": 141,
+              "url": "https://t.co/OGil8siz9l"
+            },
+            {
+              "display_url": "x.com/15189845444219…",
+              "end": 188,
+              "expanded_url": "https://twitter.com/1518984544421965824/status/2121439659179848108",
+              "start": 165,
+              "url": "https://t.co/dzPvW2yY87"
+            }
+          ]
+        },
+        "id": "2123849095865585754",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1894,
+          "impression_count": 495377,
+          "like_count": 2564,
+          "quote_count": 22,
+          "reply_count": 236,
+          "retweet_count": 201
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121439659179848108",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Grok Bot can do cool stuff on your home network:\n\n- Use @bot to optimize your wi-fi\n- Use @Tailscale in Grok Bot to access your media server https://t.co/OGil8siz9l https://t.co/dzPvW2yY87"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2123839854849269760"
+          ]
+        },
+        "author_id": "2085838061347217408",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1480944071518482433",
+              "name": "Intuit"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1480944071518482433",
+              "name": "Intuit"
+            }
+          },
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10028476334",
+              "name": "QuickBooks"
+            }
+          }
+        ],
+        "conversation_id": "2123840024747946383",
+        "created_at": "2026-11-20T18:04:55.000Z",
+        "display_text_range": [
+          0,
+          188
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T19:04:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123840024747946383"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r95UUnf5bk",
+              "end": 212,
+              "expanded_url": "https://x.com/bot/status/2123840024747946383/photo/1",
+              "media_key": "3_2123839854849269760",
+              "start": 189,
+              "url": "https://t.co/r95UUnf5bk"
+            }
+          ]
+        },
+        "id": "2123840024747946383",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 919,
+          "impression_count": 290554,
+          "like_count": 3584,
+          "quote_count": 127,
+          "reply_count": 395,
+          "retweet_count": 207
+        },
+        "reply_settings": "everyone",
+        "text": "Grok Bot now connects to Intuit QuickBooks.\n\nAsk about your cash flow, profit, or who still owes you, and have Grok Bot draft invoices, estimates, and payment reminders for you to approve. https://t.co/r95UUnf5bk"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2123735092866523136"
+          ]
+        },
+        "author_id": "1376308155626360837",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123781659468456241",
+        "created_at": "2026-11-20T14:13:00.000Z",
+        "display_text_range": [
+          0,
+          50
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T15:13:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123781659468456241"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XMgKG0ZBz1",
+              "end": 74,
+              "expanded_url": "https://x.com/aiDotEngineer/status/2123781659468456241/video/1",
+              "media_key": "13_2123735092866523136",
+              "start": 51,
+              "url": "https://t.co/XMgKG0ZBz1"
+            },
+            {
+              "display_url": "x.com/mattpocockuk/s…",
+              "end": 98,
+              "expanded_url": "https://twitter.com/mattpocockuk/status/2122316570852487441",
+              "start": 75,
+              "url": "https://t.co/HQc5B742VK"
+            }
+          ]
+        },
+        "id": "2123781659468456241",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 65,
+          "impression_count": 16123,
+          "like_count": 124,
+          "quote_count": 1,
+          "reply_count": 6,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122316570852487441",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "11,000 PRs in one month, with a ~0.5% revert rate. https://t.co/XMgKG0ZBz1 https://t.co/HQc5B742VK"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2123540299745988608"
+          ]
+        },
+        "author_id": "1042038539800731650",
+        "conversation_id": "2123540301759307883",
+        "created_at": "2026-11-19T22:13:56.000Z",
+        "display_text_range": [
+          0,
+          170
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T23:13:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123540301759307883"
+        ],
+        "entities": {
+          "cashtags": [
+            {
+              "end": 44,
+              "start": 39,
+              "tag": "META"
+            }
+          ],
+          "mentions": [
+            {
+              "end": 9,
+              "id": "5943622",
+              "start": 2,
+              "username": "pmarca"
+            },
+            {
+              "end": 37,
+              "id": "2832427459",
+              "start": 30,
+              "username": "poteto"
+            },
+            {
+              "end": 89,
+              "id": "2832427459",
+              "start": 82,
+              "username": "poteto"
+            },
+            {
+              "end": 101,
+              "id": "2533341854",
+              "start": 91,
+              "username": "chrispark"
+            },
+            {
+              "end": 113,
+              "id": "4458791",
+              "start": 103,
+              "username": "stevechen"
+            },
+            {
+              "end": 126,
+              "id": "1577705091737432070",
+              "start": 115,
+              "username": "yunta_tsai"
+            },
+            {
+              "end": 140,
+              "id": "15093118",
+              "start": 128,
+              "username": "petersellis"
+            },
+            {
+              "end": 156,
+              "id": "615818451",
+              "start": 142,
+              "username": "alexandr_wang"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/kk97e2Le27",
+              "end": 194,
+              "expanded_url": "https://x.com/BigTechAlert/status/2123540301759307883/photo/1",
+              "media_key": "3_2123540299745988608",
+              "start": 171,
+              "url": "https://t.co/kk97e2Le27"
+            }
+          ]
+        },
+        "id": "2123540301759307883",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 6,
+          "impression_count": 18176,
+          "like_count": 178,
+          "quote_count": 0,
+          "reply_count": 11,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "🆕 @pmarca has begun following @poteto\n\n$META\n\n(🤖💡: any thoughts?)\n\nAlso following @poteto: @chrispark, @stevechen, @yunta_tsai, @petersellis, @alexandr_wang &amp; 19 more https://t.co/kk97e2Le27"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2123611522811203584"
+          ]
+        },
+        "author_id": "772835332605652992",
+        "conversation_id": "2123611724393623858",
+        "created_at": "2026-11-20T02:57:44.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T03:57:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123611724393623858"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 22,
+              "id": "2832427459",
+              "start": 15,
+              "username": "poteto"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/sw1yftwwDI",
+              "end": 81,
+              "expanded_url": "https://x.com/i_love_mundays/status/2123611724393623858/photo/1",
+              "media_key": "3_2123611522811203584",
+              "start": 58,
+              "url": "https://t.co/sw1yftwwDI"
+            }
+          ]
+        },
+        "id": "2123611724393623858",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 24435,
+          "like_count": 145,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "PLEASE LET THE @poteto KILLFEED WIN THIS ONE, I'M BEGGING https://t.co/sw1yftwwDI"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2123264880757121024"
+          ]
+        },
+        "author_id": "2096819916175212548",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A video game like Overwatch",
+              "id": "71",
+              "name": "Video Game"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Gaming",
+              "id": "847527650667094017",
+              "name": "Gaming"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "This entity includes all conversation about the franchise, as well as any individual installments in the series, if applicable.\t\t\t",
+              "id": "856568905648578560",
+              "name": "Grand Theft Auto"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1070028159964262400",
+              "name": "Video games"
+            }
+          }
+        ],
+        "conversation_id": "2123264933844656472",
+        "created_at": "2026-11-19T03:59:43.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T04:59:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123264933844656472"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1UOsa0UcJA",
+              "end": 80,
+              "expanded_url": "https://x.com/alexmichael/status/2123264933844656472/video/1",
+              "media_key": "13_2123264880757121024",
+              "start": 57,
+              "url": "https://t.co/1UOsa0UcJA"
+            }
+          ]
+        },
+        "id": "2123264933844656472",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 27,
+          "impression_count": 35036,
+          "like_count": 478,
+          "quote_count": 7,
+          "reply_count": 18,
+          "retweet_count": 44
+        },
+        "reply_settings": "everyone",
+        "text": "Me playing GTA 6 while Grok Bot runs the rest of my life https://t.co/1UOsa0UcJA"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2123448720406519808"
+          ]
+        },
+        "author_id": "1376308155626360837",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2123453748785684806",
+        "created_at": "2026-11-19T16:30:00.000Z",
+        "display_text_range": [
+          0,
+          196
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T17:30:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123453748785684806"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 56,
+              "id": "2832427459",
+              "start": 49,
+              "username": "poteto"
+            },
+            {
+              "end": 69,
+              "id": "1661523610111193088",
+              "start": 60,
+              "username": "spacexai"
+            }
+          ],
+          "urls": [
+            {
+              "description": "11,000 pull requests in one month, with a revert rate around 0.5%. ...",
+              "display_url": "youtube.com/watch?v=O_zcc6…",
+              "end": 196,
+              "expanded_url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+              "images": [
+                {
+                  "height": 720,
+                  "url": "https://pbs.twimg.com/news_img/2126741473307602945/zqeTQow_?format=jpg&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2126741473307602945/zqeTQow_?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 173,
+              "status": 200,
+              "title": "All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI",
+              "unwound_url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+              "url": "https://t.co/iYjSpi3Xwg"
+            },
+            {
+              "display_url": "pic.x.com/QzPeMOpJpN",
+              "end": 220,
+              "expanded_url": "https://x.com/aiDotEngineer/status/2123453748785684806/photo/1",
+              "media_key": "3_2123448720406519808",
+              "start": 197,
+              "url": "https://t.co/QzPeMOpJpN"
+            }
+          ]
+        },
+        "id": "2123453748785684806",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 254,
+          "impression_count": 74493,
+          "like_count": 876,
+          "quote_count": 9,
+          "reply_count": 29,
+          "retweet_count": 52
+        },
+        "reply_settings": "everyone",
+        "text": "1 million views. Our fastest talk to get there.\n\n@poteto of @spacexai on the engineering behind 11,000 production PRs in one month.\n\nAll Code Is Slop (Except Mine).\n\nWatch: https://t.co/iYjSpi3Xwg https://t.co/QzPeMOpJpN"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2122436664081387520"
+          ]
+        },
+        "author_id": "326332967",
+        "conversation_id": "2122436787725623775",
+        "created_at": "2026-11-16T21:08:57.000Z",
+        "display_text_range": [
+          0,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T22:08:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122436787725623775"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 27,
+              "id": "2832427459",
+              "start": 20,
+              "username": "poteto"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/yTZY4dc2XM",
+              "end": 53,
+              "expanded_url": "https://x.com/owickstrom/status/2122436787725623775/photo/1",
+              "media_key": "3_2122436664081387520",
+              "start": 30,
+              "url": "https://t.co/yTZY4dc2XM"
+            }
+          ]
+        },
+        "id": "2122436787725623775",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2267,
+          "like_count": 49,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "Thanks for sharing, @poteto ! https://t.co/yTZY4dc2XM"
+      },
+      {
+        "author_id": "326332967",
+        "conversation_id": "2123389608549343504",
+        "created_at": "2026-11-19T12:15:08.000Z",
+        "display_text_range": [
+          0,
+          187
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T13:15:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123389608549343504"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Breaking changes: The new binary trace format used for all drivers breaks forward and backwards compatibility between 0.8.x and prior versions, with regard to traces. JSONL output can be produced ...",
+              "display_url": "github.com/antithesishq/b…",
+              "end": 23,
+              "expanded_url": "https://github.com/antithesishq/bombadil/releases/tag/v0.8.0",
+              "images": [
+                {
+                  "height": 600,
+                  "url": "https://pbs.twimg.com/news_img/2123389611439263744/hfiX5SpB?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123389611439263744/hfiX5SpB?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "status": 200,
+              "title": "Release v0.8.0 · antithesishq/bombadil",
+              "unwound_url": "https://github.com/antithesishq/bombadil/releases/tag/v0.8.0",
+              "url": "https://t.co/A6sRRQPPbh"
+            }
+          ]
+        },
+        "id": "2123389608549343504",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/antithesishq/b…",
+                "end": 23,
+                "expanded_url": "https://github.com/antithesishq/bombadil/releases/tag/v0.8.0",
+                "start": 0,
+                "url": "https://t.co/eNjpxANewk"
+              }
+            ]
+          },
+          "text": "https://t.co/eNjpxANewk\n\nIt's out people! Bombadil 0.8.0.\n\nUp to 4x faster browser fuzzing and 2x faster for TUIs. Binary compressed traces saving loads of disk usage and IO.\n\nGo grab it!"
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 399,
+          "impression_count": 46383,
+          "like_count": 323,
+          "quote_count": 6,
+          "reply_count": 8,
+          "retweet_count": 25
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/A6sRRQPPbh\n\nIt's out people! Bombadil 0.8.0.\n\nUp to 4x faster browser fuzzing and 2x faster for TUIs. Binary compressed traces saving loads of disk usage and IO.\n\nGo grab it!"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2123268518187835392"
+          ]
+        },
+        "author_id": "1189403228766556160",
+        "conversation_id": "2123268927132500459",
+        "created_at": "2026-11-19T04:15:35.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:15:35.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123268927132500459"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/8EBIKusL2G",
+              "end": 44,
+              "expanded_url": "https://x.com/kitlangton/status/2123268927132500459/photo/1",
+              "media_key": "3_2123268518187835392",
+              "start": 21,
+              "url": "https://t.co/8EBIKusL2G"
+            }
+          ]
+        },
+        "id": "2123268927132500459",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 29695,
+          "like_count": 543,
+          "quote_count": 4,
+          "reply_count": 35,
+          "retweet_count": 4
+        },
+        "reply_settings": "everyone",
+        "text": "making some progress https://t.co/8EBIKusL2G"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2123102605375393792"
+          ]
+        },
+        "author_id": "505835394",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to softwares, apps, communication equipments, hardwares",
+              "id": "1557697333571112960",
+              "name": "Technology Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "Products created by Brands.  Examples: Ford Explorer, Apple iPhone.",
+              "id": "48",
+              "name": "Product"
+            },
+            "entity": {
+              "id": "1721576765879980032",
+              "name": "Grok Ai"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "description": "Technology and computing",
+              "id": "848920371311001600",
+              "name": "Technology"
+            }
+          }
+        ],
+        "conversation_id": "2123102642704675241",
+        "created_at": "2026-11-18T17:14:50.000Z",
+        "display_text_range": [
+          0,
+          183
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-18T18:14:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123102642704675241"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Community bots and apps for Grok Bot. Find a bot for every job, and apps that give it new tools and skills.",
+              "display_url": "grok-bot.directory",
+              "end": 23,
+              "expanded_url": "https://grok-bot.directory",
+              "images": [
+                {
+                  "height": 630,
+                  "url": "https://pbs.twimg.com/news_img/2123102652385165312/DdHgnFmS?format=png&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2123102652385165312/DdHgnFmS?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 0,
+              "title": "Grok Bot Directory",
+              "unwound_url": "https://grok-bot.directory",
+              "url": "https://t.co/K2jVNGbB5d"
+            },
+            {
+              "display_url": "pic.x.com/g5uCliQUXa",
+              "end": 207,
+              "expanded_url": "https://x.com/ericzakariasson/status/2123102642704675241/video/1",
+              "media_key": "13_2123102605375393792",
+              "start": 184,
+              "url": "https://t.co/g5uCliQUXa"
+            }
+          ]
+        },
+        "id": "2123102642704675241",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2935,
+          "impression_count": 1451700,
+          "like_count": 2785,
+          "quote_count": 93,
+          "reply_count": 233,
+          "retweet_count": 227
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/K2jVNGbB5d is live!\n\nthe community directory for grok bot: browse and install bots &amp; apps people have built, or publish your own\n\nlet me know which your favorites are https://t.co/g5uCliQUXa"
+      },
+      {
+        "author_id": "175592485",
+        "conversation_id": "2123275080457416717",
+        "created_at": "2026-11-19T04:40:02.000Z",
+        "display_text_range": [
+          0,
+          276
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T05:40:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123275080457416717"
+        ],
+        "id": "2123275080457416717",
+        "lang": "en",
+        "note_tweet": {
+          "text": "End of my 2nd month at Cursor and things have ramped up 10x. 2700 PRs landed. +4.47M/-3.87M LOC.\n\nThis last month was mainly:\n- More standardisation work:\n---- oxfmt is now the only FE formatter we use\n---- oxlint is now at ~99% coverage with the remaining 1% using ESLint for custom type-aware rules.\n---- standardising on vitest (mostly migrating a handful of usages of node:test)\n- Codebase modernisation\n---- Migrating a bunch of JS code across to TS\n---- Migrating a bunch of code from CJS to ESM\n---- Various core library major bumps\n- Migrating more and more of the FE codebase from Turbo to Bazel\n\nThis month I also created my own `/brad-mode` skill (layered on top of `/poteto-mode`) which adds some features to help me manage projects and reduce risk."
+        },
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 72,
+          "impression_count": 17647,
+          "like_count": 198,
+          "quote_count": 3,
+          "reply_count": 19,
+          "retweet_count": 11
+        },
+        "reply_settings": "everyone",
+        "text": "End of my 2nd month at Cursor and things have ramped up 10x. 2700 PRs landed. +4.47M/-3.87M LOC.\n\nThis last month was mainly:\n- More standardisation work:\n---- oxfmt is now the only FE formatter we use\n---- oxlint is now at ~99% coverage with the remaining 1% using ESLint for"
+      },
+      {
+        "author_id": "820679805259550720",
+        "conversation_id": "2123162993550823688",
+        "created_at": "2026-11-19T01:00:20.000Z",
+        "display_text_range": [
+          0,
+          87
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T02:00:20.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123219790559076497"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 55,
+              "id": "2832427459",
+              "start": 48,
+              "username": "poteto"
+            }
+          ]
+        },
+        "id": "2123219790559076497",
+        "in_reply_to_user_id": "820679805259550720",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 4095,
+          "like_count": 15,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123162993550823688",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "worth shouting out that Mario did also say that @poteto is exempt from this sentiment 🙂"
+      },
+      {
+        "author_id": "19032289",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1838998617064878080",
+              "name": "developers"
+            }
+          }
+        ],
+        "conversation_id": "2123196873964216711",
+        "created_at": "2026-11-18T23:29:16.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T00:29:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123196873964216711"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 39,
+              "id": "2832427459",
+              "start": 32,
+              "username": "poteto"
+            },
+            {
+              "end": 57,
+              "id": "67737008",
+              "start": 44,
+              "username": "PSkinnerTech"
+            },
+            {
+              "end": 74,
+              "id": "1661523610111193088",
+              "start": 65,
+              "username": "spacexai"
+            },
+            {
+              "end": 89,
+              "id": "866142922458247168",
+              "start": 77,
+              "username": "Alphaschool"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/AugustCastilIo…",
+              "end": 158,
+              "expanded_url": "https://twitter.com/AugustCastilIo/status/2123174593774932422",
+              "start": 135,
+              "url": "https://t.co/XBOZjZmxtv"
+            }
+          ]
+        },
+        "id": "2123196873964216711",
+        "lang": "en",
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 5228,
+          "like_count": 50,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123174593774932422",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "Honored to share the stage with @poteto and @PSkinnerTech at the @spacexai + @Alphaschool event today on Building Agents You Can Trust https://t.co/XBOZjZmxtv"
+      }
+    ],
+    "users": [
+      {
+        "created_at": "2014-09-26T01:06:36.000Z",
+        "description": "Grok @Bot at @SpaceXSI",
+        "id": "2832427459",
+        "location": "OC",
+        "name": "lauren",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 357582,
+          "following_count": 911,
+          "like_count": 20235,
+          "listed_count": 2780,
+          "media_count": 546,
+          "tweet_count": 8319
+        },
+        "url": "https://t.co/nqeRdY62ee",
+        "username": "poteto",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2008-07-10T20:51:56.000Z",
+        "description": "building @cxodev @chatprd • 🎧 host https://t.co/9WUoI4MxRm  👩‍👦‍👦 mama 💻 3x CPTO 🧠 pm + eng + ai 😍 @elawless 📱chiefproductofficer on tiktok",
+        "id": "15383123",
+        "location": "San Francisco, CA",
+        "name": "claire vo 🖤",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1565475442470965248/LBMzyamM_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 72827,
+          "following_count": 2953,
+          "like_count": 25872,
+          "listed_count": 1438,
+          "media_count": 2070,
+          "tweet_count": 14275
+        },
+        "url": "https://t.co/NwqH8vFSTH",
+        "username": "clairevo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-06-01T01:00:13.000Z",
+        "description": "",
+        "id": "870082520586399744",
+        "location": "Melbourne, Victoria",
+        "name": "Sean Goedecke",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1866003359989436416/nCp1Mb0v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5098,
+          "following_count": 133,
+          "like_count": 470,
+          "listed_count": 25,
+          "media_count": 80,
+          "tweet_count": 244
+        },
+        "url": "https://t.co/QPOjNmfVnP",
+        "username": "sjgoedecke",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "created_at": "2017-08-09T17:13:16.000Z",
+        "description": "Creating a general-purpose, high-bandwidth interface to the brain",
+        "id": "895332160130891776",
+        "location": "California, USA",
+        "name": "Neuralink",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1661856130535165953/zMoW6Sr1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1846928,
+          "following_count": 1,
+          "like_count": 15,
+          "listed_count": 4807,
+          "media_count": 107,
+          "tweet_count": 233
+        },
+        "url": "https://t.co/6b194MZWNg",
+        "username": "neuralink",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2008-08-05T05:17:08.000Z",
+        "description": "fractional executive, full time founder @sentry\n\nhttps://t.co/quHCKoIxj2\n\nlike whisky? @peated_app",
+        "id": "15732699",
+        "location": "San Francisco",
+        "name": "David Cramer",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1911613315765133312/HVkULegC_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 37539,
+          "following_count": 776,
+          "like_count": 20273,
+          "listed_count": 552,
+          "media_count": 3928,
+          "tweet_count": 42338
+        },
+        "url": "https://t.co/eE4j1DAgf4",
+        "username": "zeeg",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2022-04-26T16:05:42.000Z",
+        "description": "@build & @bot at @spacexsi",
+        "id": "1518984544421965824",
+        "location": "san francisco",
+        "name": "matt palmer",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111918243460030464/aVMpxoAo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 137751,
+          "following_count": 974,
+          "like_count": 28404,
+          "listed_count": 1293,
+          "media_count": 1891,
+          "tweet_count": 11052
+        },
+        "url": "https://t.co/05Ww1L6GGd",
+        "username": "mattyp",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-08-07T21:21:52.000Z",
+        "description": "AI teammates that you can give real work to.",
+        "id": "2085838061347217408",
+        "name": "Grok Bot",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 579482,
+          "following_count": 4,
+          "like_count": 3,
+          "listed_count": 2103,
+          "media_count": 60,
+          "tweet_count": 132025
+        },
+        "url": "https://t.co/PWG6KKqmBy",
+        "username": "bot",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2019-03-15T18:02:03.000Z",
+        "description": "Simple, secure networks for teams of any scale. Built on WireGuard.",
+        "id": "1106616565573844992",
+        "location": "100.100.100.100",
+        "name": "Tailscale",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1203065194135449600/Rdoemci7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 48512,
+          "following_count": 169,
+          "like_count": 728,
+          "listed_count": 366,
+          "media_count": 463,
+          "tweet_count": 1497
+        },
+        "url": "https://t.co/6JNW8pqnxC",
+        "username": "Tailscale",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2021-03-28T23:00:28.000Z",
+        "description": "We run the highest signal technical conferences in the industry and publish it all for free online for over 2 million AI Engineers a month",
+        "id": "1376308155626360837",
+        "location": "youtube.com/@aidotengineer",
+        "name": "AI.Engineer",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2088074761607987200/25voc1vQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 74817,
+          "following_count": 127,
+          "like_count": 3409,
+          "listed_count": 1015,
+          "media_count": 1040,
+          "tweet_count": 3942
+        },
+        "url": "https://t.co/HS3sWQxGoC",
+        "username": "aiDotEngineer",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2018-09-18T13:12:02.000Z",
+        "description": "Follow what the CEOs and other executives from tech companies do on X. DMs open for feedback and requests. Powered by @Kalshi",
+        "id": "1042038539800731650",
+        "location": "Snitch City",
+        "name": "Big Tech Alert",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1042038715764355072/OrNa6QBv_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 212761,
+          "following_count": 14,
+          "like_count": 632,
+          "listed_count": 972,
+          "media_count": 10232,
+          "tweet_count": 67405
+        },
+        "url": "",
+        "username": "BigTechAlert",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-09-05T16:34:36.000Z",
+        "description": "doing things for @theo | Founder of Weekend Ventures | Content Strategy & Production | Tampa",
+        "id": "772835332605652992",
+        "location": "paul@weekendventures.co",
+        "name": "Mundays",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1572730283882856458/1tG3_v9F_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1481,
+          "following_count": 1234,
+          "like_count": 90225,
+          "listed_count": 7,
+          "media_count": 2070,
+          "tweet_count": 13219
+        },
+        "url": "https://t.co/K7znRoLjvB",
+        "username": "i_love_mundays",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2016-10-13T01:18:04.000Z",
+        "description": "Full time CEO @t3dotcodes & @t3dotchat. Part time YouTuber, investor, and developer",
+        "id": "786375418685165568",
+        "location": "San Francisco, CA",
+        "name": "Theo - t3.gg",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2106484435382333440/vXOVE8EX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 447075,
+          "following_count": 4402,
+          "like_count": 401921,
+          "listed_count": 3481,
+          "media_count": 9771,
+          "tweet_count": 72225
+        },
+        "url": "https://t.co/RIvNYtJp61",
+        "username": "theo",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-07-24T05:52:58.000Z",
+        "description": "Creative Director at Theo + 10xn",
+        "id": "2080531471933009920",
+        "name": "Will Squirrels",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2092068729060499456/zNRojNgD_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1713,
+          "following_count": 110,
+          "like_count": 338,
+          "listed_count": 4,
+          "media_count": 7,
+          "tweet_count": 25
+        },
+        "url": "",
+        "username": "Willsquirrels",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2026-09-07T04:37:13.000Z",
+        "description": "I post interesting things from the internet\nworking on @slopranks\n\ntry grok bot free\nhttps://t.co/2NUs9TMIKv",
+        "id": "2096819916175212548",
+        "location": "Chicago, IL",
+        "name": "Alex",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102545078887530496/DFaZHwA4_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4738,
+          "following_count": 104,
+          "like_count": 10292,
+          "listed_count": 44,
+          "media_count": 1359,
+          "tweet_count": 5589
+        },
+        "url": "https://t.co/UIkom92EA6",
+        "username": "alexmichael",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2023-05-25T00:06:30.000Z",
+        "description": "",
+        "id": "1661523610111193088",
+        "name": "SpaceX Super Intelligence",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2096085,
+          "following_count": 7,
+          "like_count": 315,
+          "listed_count": 9071,
+          "media_count": 162,
+          "tweet_count": 416
+        },
+        "url": "https://t.co/kxpGVDk3qq",
+        "username": "SpaceXSI",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "created_at": "2011-06-29T19:05:01.000Z",
+        "description": "Software engineer in rural exile, leading Bombadil at @antithesishq. Generative testing, web, graphics, and systems programming.",
+        "id": "326332967",
+        "location": "Sweden",
+        "name": "Oskar Wickström",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052040311874981893/gjDjUgwo_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6265,
+          "following_count": 803,
+          "like_count": 16530,
+          "listed_count": 123,
+          "media_count": 866,
+          "tweet_count": 13393
+        },
+        "url": "https://t.co/mHIeHZBUFn",
+        "username": "owickstrom",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2019-10-30T04:46:46.000Z",
+        "description": "Over 9,000x Developer ⋅ 𝚘𝚙𝚎𝚗𝚌𝚘𝚍𝚎 ⋅ https://t.co/YIWUfa4RSA",
+        "id": "1189403228766556160",
+        "location": "SF",
+        "name": "Kit Langton",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2101948952249794560/-lVMeh7H_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 31479,
+          "following_count": 647,
+          "like_count": 57316,
+          "listed_count": 297,
+          "media_count": 968,
+          "tweet_count": 5562
+        },
+        "url": "https://t.co/6wrNWkZu2m",
+        "username": "kitlangton",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2012-02-27T13:09:35.000Z",
+        "description": "tinkering @spacexsi, prev @cursor_ai",
+        "id": "505835394",
+        "location": "San Francisco, CA",
+        "name": "eric zakariasson",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1841151626456801283/HnXqy3TQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102224,
+          "following_count": 619,
+          "like_count": 14054,
+          "listed_count": 1256,
+          "media_count": 747,
+          "tweet_count": 7558
+        },
+        "url": "https://t.co/R4Ws6v3aZE",
+        "username": "ericzakariasson",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2010-08-07T01:34:13.000Z",
+        "description": "Computer scientist Cider drinker Dungeon Master\n@TSESLint Maintainer\nSoftware Engineer @SpaceXSI (prev @Canva, @Meta)",
+        "id": "175592485",
+        "location": "Adelaide, Australia",
+        "name": "Brad Zacher",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107320668987809792/D9AMR38I_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1155,
+          "following_count": 388,
+          "like_count": 2598,
+          "listed_count": 21,
+          "media_count": 271,
+          "tweet_count": 2729
+        },
+        "url": "https://t.co/AP2Os7901R",
+        "username": "bradzacher",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-01-15T17:11:27.000Z",
+        "description": "MTS @factory, YC alum @humanlayer_dev, @aitinkerers sf lead, prev @replicatedhq @SproutSocial @nasa ai that works pod @ https://t.co/69BhaNtopF",
+        "id": "820679805259550720",
+        "location": "San Francisco, CA",
+        "name": "dex",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1936650128518938624/tCFV_MZO_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 57507,
+          "following_count": 2103,
+          "like_count": 14628,
+          "listed_count": 923,
+          "media_count": 1044,
+          "tweet_count": 8965
+        },
+        "url": "",
+        "username": "dexhorthy",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-01-15T18:28:47.000Z",
+        "description": "Creating teen millionaires at https://t.co/XPG1zCXXrc (part of @alphaschool). Applications close Jan 15, 2027",
+        "id": "19032289",
+        "location": "New York, NY",
+        "name": "Nat Eliason",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1909974237617467392/NFY9iiN3_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 108881,
+          "following_count": 2132,
+          "like_count": 93171,
+          "listed_count": 2335,
+          "media_count": 2808,
+          "tweet_count": 36422
+        },
+        "url": "https://t.co/IWGmJgPZGh",
+        "username": "nateliason",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2009-08-21T22:23:14.000Z",
+        "description": "“The only limit is the speed at which we learn.”-@sama | @ns C1 | @gauntletai C2 Grad | Prev Ranger Medic | building for @alphaschool",
+        "id": "67737008",
+        "location": "Austin, Texas",
+        "name": "Patrick Skinner - edu/acc",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1927827447963103232/DTLvszQz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 6838,
+          "following_count": 1916,
+          "like_count": 42603,
+          "listed_count": 96,
+          "media_count": 1740,
+          "tweet_count": 12801
+        },
+        "url": "https://t.co/sjZrxS0TTf",
+        "username": "PSkinnerTech",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "created_at": "2017-05-21T04:05:39.000Z",
+        "description": "Our students love school, learn 2X fast, and learn life skills.\nCampuses in: AZ, CA, CO, CT, FL, IL, MA, NC, NY, OK, TN, TX, UT, VA, WA  & Puerto Rico",
+        "id": "866142922458247168",
+        "name": "Alpha School",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1118977536954896388/DE1BZVQ0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 28138,
+          "following_count": 184,
+          "like_count": 1696,
+          "listed_count": 199,
+          "media_count": 532,
+          "tweet_count": 1458
+        },
+        "url": "https://t.co/EDvZibnMIK",
+        "username": "Alphaschool",
+        "verified": true,
+        "verified_type": "business"
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2123921886023426325",
+    "next_token": "b26v89c19zqg8o3juzowliwyafo12knd9bmhlxtm7vssd",
+    "oldest_id": "2123217503564472683",
+    "result_count": 25
+  }
+}
