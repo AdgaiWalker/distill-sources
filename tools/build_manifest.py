@@ -219,9 +219,11 @@ def scan_notes(person: dict, src: dict) -> list[dict]:
             continue
         text = read_text_head(p, 3000)
         date = extract_date_from_text_or_name(p, text)
+        # 子目录文件（如 videos/<post_id>/transcript.md）用相对路径做 id，避免 stem 撞车
+        id_stem = p.relative_to(base).with_suffix("").as_posix()
         rows.append(
             make_record(
-                id=f"{person['slug']}:notes:{p.stem}",
+                id=f"{person['slug']}:notes:{id_stem}",
                 person=person["slug"],
                 platform="notes",
                 kind="said",

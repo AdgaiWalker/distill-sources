@@ -90,3 +90,17 @@
 {"ts": "2026-12-02 21:37:36", "run": "a12ebdf0", "event": "step_ok", "step": "coverage", "code": 1, "tail": [" - 逸尘（gengdaj）：2 段超过 30 天的断档"]}
 {"ts": "2026-12-02 21:37:36", "run": "a12ebdf0", "event": "coverage_alarm", "count": 8}
 {"ts": "2026-12-02 21:37:36", "run": "a12ebdf0", "event": "refresh_end", "ok": true, "failed": null}
+{"ts": "2026-12-02 23:17:26", "run": "b6dc7c21", "event": "refresh_start", "mode": "fetched"}
+{"ts": "2026-12-02 23:17:26", "run": "b6dc7c21", "event": "step_start", "step": "record_fetch"}
+{"ts": "2026-12-02 23:17:26", "run": "b6dc7c21", "event": "step_ok", "step": "record_fetch", "code": 0, "tail": ["wrote index/last-fetch.txt: 2026-12-02 23:17 北京时间"]}
+{"ts": "2026-12-02 23:17:26", "run": "b6dc7c21", "event": "step_start", "step": "holdout_filter"}
+{"ts": "2026-12-02 23:17:26", "run": "b6dc7c21", "event": "step_ok", "step": "holdout_filter", "code": 0, "tail": ["{\"x_posts\": 0, \"all_md_blocks\": 0, \"index_rows\": 0, \"articles\": 0, \"feishu_files\": 0}"]}
+{"ts": "2026-12-02 23:17:26", "run": "b6dc7c21", "event": "step_start", "step": "tag_x"}
+{"ts": "2026-12-02 23:17:27", "run": "b6dc7c21", "event": "step_ok", "step": "tag_x", "code": 0, "tail": ["wrote /workspace/distill-sources/index/x-posts.csv (4124 rows)"]}
+{"ts": "2026-12-02 23:17:27", "run": "b6dc7c21", "event": "step_start", "step": "build_manifest"}
+{"ts": "2026-12-02 23:17:30", "run": "b6dc7c21", "event": "step_ok", "step": "build_manifest", "code": 0, "tail": ["wrote manifest.jsonl  2026-12-02 23:17 北京时间"]}
+{"ts": "2026-12-02 23:17:30", "run": "b6dc7c21", "event": "manifest_count", "entries": 5478}
+{"ts": "2026-12-02 23:17:30", "run": "b6dc7c21", "event": "step_start", "step": "coverage"}
+{"ts": "2026-12-02 23:17:30", "run": "b6dc7c21", "event": "step_ok", "step": "coverage", "code": 1, "tail": [" - 逸尘（gengdaj）：2 段超过 30 天的断档"]}
+{"ts": "2026-12-02 23:17:30", "run": "b6dc7c21", "event": "coverage_alarm", "count": 8}
+{"ts": "2026-12-02 23:17:30", "run": "b6dc7c21", "event": "refresh_end", "ok": true, "failed": null}

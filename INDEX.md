@@ -55,6 +55,7 @@
 |---|---|---|---|
 | `poteto/x-archive/` | X 归档（Grok Bot 相关帖在 `all.md`，取到但无关的在 `other.md`）。2026-08-11 起按范围收录，见 `poteto/evidence.md` | [@poteto](https://x.com/poteto) | public |
 | `poteto/talks/` | 已核实是她本人出场的公开演讲：官方介绍页与官方机器逐字稿 | [All Code Is Slop (Except Mine)](https://ai.engineer/code/2026/talks/lauren-tan) | public |
+| `poteto/videos/` | 她本人视频帖的逐字稿或无口播/无人声记录（mp4 不进仓） | 见 `poteto/evidence.md` 视频逐字稿清单 | public |
 
 ## 自媒体
 

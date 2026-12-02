@@ -83,6 +83,11 @@ people:
         visibility: public
         scanner: files
         glob: "*.md"
+      - path: poteto/videos
+        source_type: notes
+        visibility: public
+        scanner: files
+        glob: "*/transcript.md"
   - slug: bbkirstry
     name: 小晚不在
     primary_purpose: 自媒体
