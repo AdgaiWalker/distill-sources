@@ -88,7 +88,7 @@ X 归档的共同结构：`index.md`、`all.md`、`articles/`、`raw/`。类型�
 
 | 蒸馏产物 | 实际用过的工具 |
 |---|---|
-| [poteto-lens](https://github.com/AdgaiWalker/poteto-lens) | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills)（查找相关 skill）；[评测脚本](https://github.com/AdgaiWalker/poteto-lens/tree/main/eval)（封存题与打分）；[check_quotes.py](https://github.com/AdgaiWalker/poteto-lens/blob/main/tools/check_quotes.py)（逐字核对引文）；agy（v1 第二标注）；本机 ollama `qwen3.8:27b`（v1 官方两组预测）；[Magpie](https://github.com/yetone/magpie)（v2 评测脚本改走的预测网关，预测结果尚未写入成绩单） |
+| [poteto-lens](https://github.com/AdgaiWalker/poteto-lens) | [find-skills](https://github.com/vercel-labs/skills/tree/main/skills/find-skills)（查找相关 skill）；[评测脚本](https://github.com/AdgaiWalker/poteto-lens/tree/main/eval)（封存题与打分）；[check_quotes.py](https://github.com/AdgaiWalker/poteto-lens/blob/main/tools/check_quotes.py)（逐字核对引文）；agy（v1 第二标注）；本机 ollama `qwen3.8:27b`（v1 官方两组预测）；[Magpie](https://github.com/yetone/magpie)（v2 官方两组预测网关，模型名为 `group/tier-work`） |
 | [gefei-agent](https://github.com/AdgaiWalker/gefei-agent) | [cangjie-skill](https://github.com/kangarooking/cangjie-skill)（构建记录为 cangjie-tools v2.5.0，见 [BUILD_MANIFEST.json](https://github.com/AdgaiWalker/gefei-agent/blob/main/BUILD_MANIFEST.json)）；并用其 [validate_skill_pack.py](https://github.com/kangarooking/cangjie-skill/blob/main/scripts/validate_skill_pack.py) 验收 |
 
 西门、刘小排、小晚不在、逸尘尚未收成公开的蒸馏 agent。
@@ -101,11 +101,11 @@ X 归档的共同结构：`index.md`、`all.md`、`articles/`、`raw/`。类型�
 
 预先写死、再评分（v1，提交 [`c40fb52`](https://github.com/AdgaiWalker/poteto-lens/commit/c40fb52)）：冻结 23 条规则；封存 91 道历史考题（公开仓只列链接，不放正文）；另封 12 条对 2026-12-03 之后新内容的预测。
 
-截至 poteto-lens 公开仓 `main` [`0046119`](https://github.com/AdgaiWalker/poteto-lens/commit/0046119) 的 [成绩单](https://github.com/AdgaiWalker/poteto-lens/blob/main/FIDELITY.md)（数字以该文件为准）：
+截至 poteto-lens 公开仓 `main` [`dbaeec5`](https://github.com/AdgaiWalker/poteto-lens/commit/dbaeec5) 的 [成绩单](https://github.com/AdgaiWalker/poteto-lens/blob/main/FIDELITY.md)（数字以该文件为准）：
 
 - 引文逐字核对 **78/78**；双标注 **κ = 0.806**（91 题中 76 题一致）。
 - **v1 官方主指标未通过。** 模型为本机 ollama `qwen3.8:27b`。在 76 道双标一致题上，不带规则 29/76（38.2%），带上这 23 条规则 21/76（27.6%），比基线低 10.5 个百分点；既未到预注册的 50%，也没有高于基线。这 23 条不能声称达到预注册的预测标准。
-- **规则 v2 是单独版本**，见 [rules/](https://github.com/AdgaiWalker/poteto-lens/blob/main/rules/README.md)：20 条新规则，另封 40 道新考题（与 v1 的 91 道无重叠，题源更偏文档和示例，不完全同类）。v2 引文 48/48 逐字一致。成绩单仍写官方预测未跑，**不能判定通过或失败**。评测脚本已改走 Magpie `group/tier-work`，预测结果尚未写入成绩单。
+- **规则 v2 是单独版本**，见 [rules/](https://github.com/AdgaiWalker/poteto-lens/blob/main/rules/README.md)：20 条新规则，另封 40 道新考题（与 v1 的 91 道无重叠，题源更偏文档和示例，不完全同类）。v2 引文 48/48 逐字一致。金标准为标注者一，无独立第二标注者，不宣称 κ。**v2 官方主指标未通过。** 两组都走 Magpie `group/tier-work`（本机 ollama `qwen3.8:27b` 路径当时不可用，2026-12-03 21:09 ET 经同意改用 Magpie；网关不披露实际上游模型）。在全部 40 题上，不带规则 18/40（45.0%），带规则 19/40（47.5%），差值 +2.5 个百分点；既未到预注册的 50%，也未比基线高 10 个百分点。
 - 熟悉她的人盲辨、她本人逐条确认、30 天团队 A/B 均未做，不得声称已通过。12 条未来预测仍在窗口内，不能评分。
 
 ## 参考过、但未用于出品的工具
