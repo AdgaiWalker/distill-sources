@@ -2,6 +2,7 @@
 
 ## 2026-12-03
 
+- 重写 README：首屏改为一句话说明与「是/不是」、检索与刷新用法、与仓库一致的目录、人物状态表（仅原料 / 已蒸馏 agent）、蒸馏产物与实际用过的工具对照，以及参考过但未用于出品的工具；poteto-lens 成绩仍按该仓 main `0046119` 的 FIDELITY 照写（v2 官方预测未判定）。
 - README 在「这是什么」之后的正文中增加公开蒸馏例子 [poteto-lens](https://github.com/AdgaiWalker/poteto-lens)（成绩按该仓当时 main `0046119` 的 FIDELITY 照写，v2 官方预测未判定），并补充相关蒸馏工具与仓库链接。首屏检索区未改。
 
 
