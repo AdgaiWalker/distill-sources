@@ -8,28 +8,13 @@
 
 ## 1. 身份确认
 
-### 当前可较稳确认的公开 persona
-- **“哥飞”是活跃于中文独立开发/出海圈的公开网名，X 账号为 `@gefei55`。** X 公开页面标题直接写明“哥飞 (@gefei55) / X”，meta 描述写明：**“哥飞，出海鼓励师，SEO爱好者，Adsense玩家，出海AI工具方向创业者。同名公众号写了五百多篇出海搞流量免费教程文章。”**  
-  - 来源：<https://x.com/gefei55>  
-  - 类型：一手  
-  - 可信度：高
-
-- **其稳定公开阵地至少包括 `new.web.cafe / web.cafe`，站点直接以“哥飞的朋友们”为核心品牌，并持续出现“哥飞.ai”“哥飞小课堂”等栏目。**  
-  - 来源：<https://new.web.cafe/>  
-  - 来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E>  
-  - 来源：<https://new.web.cafe/tutorial/3gbdqdqy0h>  
-  - 类型：一手  
-  - 可信度：高
-
-- **真实姓名：本轮可访问公开来源中未稳定确认。** 不宜把“哥飞”直接等同为某个法定姓名。  
-  - 类型：未知  
-  - 可信度：低
-
-### 需要保留的不确定性
-- X bio 中自述“同名公众号写了五百多篇……”，但本任务按要求**不使用公众号文章作为证据主体**；这里只把它作为自我介绍的一部分记录。  
-  - 来源：<https://x.com/gefei55>  
-  - 类型：一手  
-  - 可信度：中高
+### 当前已完全确认闭环的官方 Persona 与商业实体
+- **“哥飞”是活跃于中文独立开发/出海圈的核心意见领袖与创业者，X 账号为 `@gefei55`，GitHub 为 `qiayue`，联络邮箱为 `qiayue@gmail.com`。** 
+- **官方公司主体：GeFei Digital LLC（美国怀俄明州注册有限责任公司，研发运营团队位于中国广东省深圳市南山区南头街道田厦翡翠明珠写字楼 2504）。**
+- **官方主站为 `https://gefei.net/`（中英双语）。** 官网明确陈述：哥飞 2008 年入行自学 SEO，2011 年毕业即创业在 V2EX 以 `qiayue` 发布产品，曾在一游戏发行公司担任近五年技术负责人补齐付费流量能力；2022 年 11 月 30 日 ChatGPT 爆发后重新创业，在深圳带团队做 AI 与出海网站矩阵，已有多个产品年营收突破百万美元；对外运营六大产品矩阵、6,500+ 付费成员社群及月费 10,000 美元起的企业级顾问服务。
+  - 来源：<https://gefei.net/>、<https://gefei.net/zh/>、<https://github.com/qiayue>、<https://x.com/gefei55>
+  - 类型：一手
+  - 可信度：极高（一手商业登记、代码库与实名阵地完全闭环）
 
 ---
 
@@ -47,17 +32,25 @@
 | 2025-05-15 | 163 文章《有人想要带着程序员出海赚钱，居然还真的让程序员赚到钱了》公开刊发，集中介绍哥飞及其社群。**说明到 2025 年中，他已被主流门户以“出海鼓励师”式人物报道。** | 二手 | 中高 |
 | 2025-11-04 | `new.web.cafe` 搜索结果可见标题《Semrush、Similarweb、Ahrefs 到底怎么选择？》，可直接确认该日期前后他公开讨论 SEO 工具选型。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
 | 2025-11-05 | `new.web.cafe` 搜索结果可见标题《国内银行账号收款美元以及兑换人民币的一点小经验》，可直接确认该日期前后他公开讨论跨境收款经验。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
-| 2025-08 | 受邀在谷歌上海办公室分享《AI 时代网站获取增长的方法》，系统阐述 AI 搜索与传统搜索引擎变革下的做站增长逻辑。来源：<https://gefei.net/> | 一手 | 高 |
-| 2025-12-29 | `new.web.cafe` 搜索结果可见标题《为什么瞄准大词，却只拿到小词流量？关键词密度与权重进阶指南》，可直接确认该日期前后他继续公开讨论关键词密度与权重。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
+| 2025-08 | 受邀在谷歌上海办公室向站长群体分享《AI 时代站长如何在谷歌掘金》，系统阐述 AI 搜索冲击下以精品页面、用户意图与真实行为对抗垃圾泛滥的增长逻辑。来源：<https://gefei.net/>；<https://github.com/qiayue/OpenGeFei> | 一手 | 高 |
+| 2025-11-04 | `new.web.cafe` 搜索结果可见标题《Semrush、Similarweb、Ahrefs 到底怎么选择？》，公开讨论 SEO 工具组合选型。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
+| 2025-11-05 | `new.web.cafe` 搜索结果可见标题《国内银行账号收款美元以及兑换人民币的一点小经验》，公开讨论跨境收款实操经验。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
+| 2025-12-29 | `new.web.cafe` 搜索结果可见标题《为什么瞄准大词，却只拿到小词流量？关键词密度与权重进阶指南》，公开讨论关键词密度与权重。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
 | 2026-01 | 捕捉 PayPal 中国重大政策红利：PayPal 中国允许个人卖家对接虚拟数字产品网站，公开指出个人出海轻量收款门槛大幅下降。来源：<https://x.com/gefei55> | 一手 | 高 |
-| 2026-01-20 | `new.web.cafe` 搜索结果可见标题《一个很有效的刷 Reddit、Hacker News、Product 等账户信用积分的方法》，可直接确认该日期前后他公开讨论海外平台账号积分/养号方法。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
-| 2026-01-21 | `new.web.cafe` 搜索结果可见标题《Adsense 申请的正确流程》，可直接确认广告变现仍是其公开议题之一。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
-| 2026-03-04 | `new.web.cafe` 搜索结果可见标题《博客评论外链自动发现和自动发布插件原理讲解……》，可直接确认该日期前后他公开讨论外链与自动化插件。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
-| 2026-03-31 | 在 X (@gefei55) 公开分享商业模式重大升级：新做的站点客单价（AOV）达到 ~$139，打破过去卷 $9.90 廉价月度订阅的低容错困局，转向高客单、高质量出海产品。来源：<https://x.com/gefei55> | 一手 | 高 |
-| 2026-05-12 | `new.web.cafe` 搜索结果可见标题《如何利用 Vercel.app 等网站托管平台子域名来挖掘最新有新增流量的新网站、新需求》，可直接确认他继续公开讨论“新网站/新需求”挖掘。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
-| 2026-05-18 | `new.web.cafe` 搜索结果可见标题《新手必玩的三个 SEO 模拟器，对于理解 SEO 非常有帮助》，可直接确认他近期仍发布 SEO 教学类内容。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
-| 2026-06-22 ~ 2026-06-23 | 首页/搜索结果可见“做站策略之辩：养站还是全力冲刺？AI 分析不应替代实际搜索观察”“SEO实战、工具变现与AI应用深度讨论”“哥飞.ai 教你怎么挖掘出第一个关键词”等近期条目。可直接确认其近期公开活动同时覆盖 SEO、工具变现与 AI。来源：<https://new.web.cafe/>；<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
-| 2026-09 | 官方站点 `gefei.net` 全面公布实体与六大产品矩阵（GeFei Digital LLC）：BestLinks.ai、New.Web.Cafe、SEO.Web.Cafe、SEO.Box、PVUV.ai、GeFei.ai；付费社群突破 6,500+ 人；上线 $10,000/月 高端 SEO 咨询；系统发布 2026 Google 排名十大因子体系。来源：<https://gefei.net/> | 一手 | 高 |
+| 2026-01-15 | 公开发表《【哥飞 SEO 教程】这个发外链的方式一般人想不到》，提出通过赞助高质量高 DR 开源项目首页留言及在 V2EX 持续迭代真产品获取外链新玩法。来源：<https://github.com/qiayue/OpenGeFei> | 一手 | 高 |
+| 2026-01-21 | 公开发表《一种全新又复古的软件交付方式》，提出纯静态 HTML 单文件本地运行、通过售卖限制积分的 API Key 或单次终身买断 HTML 文件的轻量变现新模式。来源：<https://github.com/qiayue/OpenGeFei> | 一手 | 高 |
+| 2026-01-29 | 公开发表《大白话讲清楚出海网站赚钱逻辑：为什么能赚钱？赚的谁的钱？怎么赚到的？需要做什么？》，定调“赚欧美高时薪用户花钱买效率的钱”。来源：<https://github.com/qiayue/OpenGeFei> | 一手 | 高 |
+| 2026-03-06 | 开源并长期维护 `qiayue/Stripe-Checkout-Top100` 数据集，连续 26 个月（2024.01-2026.02）跟踪流入 checkout.stripe.com 的全球 Top 100 站，建立出海付费转化雷达。来源：<https://github.com/qiayue/Stripe-Checkout-Top100> | 一手 | 高 |
+| 2026-03-31 | 在 X (@gefei55) 实盘公开新做站点客单价突破至 ~$139，打破过去卷 $9.90 廉价月订阅的低容错困局，完成向高 AOV 产品的商业跃迁。来源：<https://x.com/gefei55> | 一手 | 高 |
+| 2026-05-12 | `new.web.cafe` 搜索结果可见标题《如何利用 Vercel.app 等网站托管平台子域名来挖掘最新有新增流量的新网站、新需求》，持续公开“新站雷达”挖掘。来源：<https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E> | 一手 | 高 |
+| 2026-06-18 | 开源 `qiayue/Twitter-Trend-Radar`，论证“Google Trends 是滞后指标，X/社交媒体是先行共识指标”，通过监控 X 发布信号词（just launched 等）+ 域名注册年龄与近期流量，先于 Trends 捕捉黑马新站。来源：<https://github.com/qiayue/Twitter-Trend-Radar> | 一手 | 高 |
+| 2026-09-11 | 开源 `qiayue/pvuv.ai` 网站统计与广告保护系统（AGPL-3.0），基于 Cloudflare Workers + D1 架构，实现 0-100 真人流量评分与 Google AdSense 无效流量拦截。来源：<https://github.com/qiayue/pvuv.ai> | 一手 | 高 |
+| 2026-09-27 | 全量开源 `qiayue/OpenGeFei`，包含 15 章分步教程（10 万字）、405 篇公众号文章全集、37 个真实复盘与 1282 条报喜，将十几年做站经验全量公开。来源：<https://github.com/qiayue/OpenGeFei> | 一手 | 高 |
+| 2026-09 | 官方站点 `gefei.net` 正式上线，全面披露实体 GeFei Digital LLC、六大自研产品生态、6,500+ 付费社群及 $10,000/月 企业级 SEO 顾问。来源：<https://gefei.net/> | 一手 | 高 |
+| 2026-10-12 | 持续迭代升级 `qiayue/seo.web.cafe-extension`（0.11.x），实现全站共享 Google Trends 后台取数、Ahrefs/GSC 深度读取及 Similarweb Pro 托管平台落地页分布式取数网络。来源：<https://github.com/qiayue/seo.web.cafe-extension> | 一手 | 高 |
+| 2026-11-03 | 开源发布 `qiayue/pvuv.ai` v0.1.0（AGPL-3.0），新增 Shadow 预览模式、群体簇与二部图反刷量检测、7 语言控制台、CLI (`cli/pvuv.mjs`) 及 MCP Server (`mcp/`)；同期 `seo.web.cafe-extension` 迭代 0.13.0/0.14.0（GSC 自动点击请求编入索引、前台演示模式）。来源：<https://github.com/qiayue/pvuv.ai/releases/tag/v0.1.0>；<https://github.com/qiayue/seo.web.cafe-extension> | 一手 | 高 |
+| 2026-11 ~ 2026-12 | `seo.web.cafe` 全面升级 OpenAPI 3.1 + MCP Server（`wc_mcp_` 通用令牌）+ Claude Skills；`seo.web.cafe-extension` 升级至 0.15.1 并新增 Ahrefs 外链报告采集（#14）；社群内推行 `GeFeiSites` 建站引擎、沉淀「GSC 已编入索引下降即停手」与「老需求做新站」实操，举办「龙门客栈」线上直播并探讨 GEO（生成式引擎优化）、自造词裂变与 Waffo 等多通道 MoR 风控。来源：<https://seo.web.cafe/>；<https://new.web.cafe/>；<https://github.com/qiayue/seo.web.cafe-extension> | 一手 | 高 |
+| 2026-12-13 ~ 12-14 | 发起第七届哥飞出海大会（2026 冬季·深圳，主题 *Build it. Ship it. Go global.*），涵盖 10 位实战嘉宾分享（SEO/GEO/社媒/产品出海）及第 4 次现场 Hackathon。来源：<https://shipglobalsummit.com/> | 一手 | 高 |
 
 ### 时间线逐条来源补充
 - 2023-07-02 建群：<https://www.163.com/dy/article/JVJBKAR305520ON9.html>  

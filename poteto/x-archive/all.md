@@ -6586,3 +6586,33 @@ grok @bot gets more efficient! ask your bot to convert your routines to event ba
 - 是否有全文：是（post.text）
 
 @ericzakariasson @bot god damn, what's next, 1.7.0?
+## 2026-12-04 13:35 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2128724861879230593
+- 是否有全文：是（post.text）
+
+RT @swyx: 🆕 Deep Dive on Grok Bot 1.0
+
+@poteto tells her bot to go talk to a coworker’s bot in Slack, figure out the change, and come back…
+
+## 2026-12-05 03:09 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2128929591792398663
+- 是否有全文：是（post.text）
+
+RT @bot: A few quality-of-life updates to Grok Bot.
+
+Grok Bot can now make calls from your own phone number. https://t.co/tycJRFvVE7
+
+## 2026-12-05 05:46 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2128969182796550152
+- 是否有全文：是（post.text）
+
+RT @bot: Grok Bot on iOS can now connect to Apple Health. 
+
+Use it to track workouts, sync data from other apps, and ask questions about yo…
+
+## 2026-12-05 05:51 北京时间 · 引用帖 · 赞 806
+- 链接：https://x.com/poteto/status/2128970564102709632
+- 是否有全文：是（post.text）
+
+track your health with grok @bot! https://t.co/6oVgDmevNt
+

@@ -78,7 +78,7 @@ Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室�
 | Ko-fi | [ko-fi.com](https://ko-fi.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Blogger | [blogger.com](https://www.blogger.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | WordPress.com | [开通](https://wordpress.com/start) | [x] | [ ] | [ ] | [ ] | [ ] |
-| Bear Blog | [bearblog.dev](https://bearblog.dev/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Bear Blog | [bearblog.dev](https://bearblog.dev/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | HTML5 Game Devs Forum | [html5gamedevs.com](https://www.html5gamedevs.com/) | [x] | - | - | - | - |
 
 ---

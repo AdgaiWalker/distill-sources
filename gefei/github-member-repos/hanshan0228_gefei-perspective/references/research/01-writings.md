@@ -35,33 +35,38 @@
   - 来源：<http://www.qiuyumi.com/>  
   - 可信度：**高**（站点存在），**中**（它在其全部项目版图中的权重）
 
-### 可能存在但当前不宜强下结论的身份元素
-- **`gefei.xlog.app` 很可能曾是其博客/内容出口之一，但当前公开抓取得到的是 Cloudflare 1016 / 530 错误。** 因此只能说“搜索索引里出现过关联”，不能把它作为本次身份确认的主证。  
-  - 来源：<http://duckduckgo.com/?q=%E5%93%A5%E9%A3%9E+xlog+SEO+AI>  
-  - 来源：访问报错镜像：<http://gefei.xlog.app/>（通过 Jina 抓取时返回 Cloudflare 1016）  
-  - 可信度：**低**（二手索引 + 当前不可访问）
+### 已完全闭环确认的官方身份与商业实体
+- **`gefei.net` 是哥飞及其公司 GeFei Digital LLC 的官方主站（中英双语，上线并全面公开业务架构）。** 官网明确写明：GeFei Digital LLC 是哥飞注册在美国怀俄明州的有限责任公司，团队位于深圳南山田厦翡翠明珠写字楼 2504；对外运营 BestLinks.ai、New.Web.Cafe、SEO.Web.Cafe、SEO.Box、PVUV.ai、GeFei.ai，并提供每月 1 万美元起的 SEO 顾问服务。
+  - 来源：<https://gefei.net/>、<https://gefei.net/zh/>
+  - 可信度：**极高**（一手商业登记与官方站点）
 
-- **`gefei.net` 可能是其个人站/博客入口，但本轮未直接验到可访问正文，因此只能记为候选身份节点。**  
-  - 来源：<https://gefei.net>  
-  - 可信度：**低到中**（被公开搜索/外部研究指向，但未完成正文验证）
-
-### 暂未确认项
-- **真实姓名：未在本轮可访问公开来源中稳定确认，不应臆断。**  
-  - 可信度：**低 / 未证实**
-- **`@gefei55`、GitHub `qiayue`、`qiuyumi.com`、`gefei.net` 是否全部由同一自然人直接控制：当前仍缺一条第一手自述把四者完全串起来。**  
-  - 可信度：**中低 / 未闭环**
+- **`@gefei55`（X/Twitter）、`qiayue`（GitHub / V2EX / 秋玉米）与 `gefei.net` 完全由哥飞同一人控制并形成商业闭环。** 官方网站页脚与联系方式直接链接到 `x.com/gefei55`，邮箱统一为 `qiayue@gmail.com`，GitHub `qiayue` 下公开开源了 `pvuv.ai`、`OpenGeFei`、`seo.web.cafe-extension`、`Twitter-Trend-Radar`、`Stripe-Checkout-Top100` 等官方生态代码。
+  - 来源：<https://gefei.net/>、<https://github.com/qiayue>、<https://x.com/gefei55>
+  - 可信度：**极高**（多处一手信息互相咬合完全闭环）
 
 ## 2. 来源盘点
 
 ### 一手来源（优先）
-1. **Web.Cafe 首页 / 聚合页**：可见哥飞近期教程、经验、帖子、每日群聊总结。  
-   - <https://web.cafe/>  
+1. **官方站点 `gefei.net`（中英双语）**：披露商业实体 GeFei Digital LLC、六大产品、时间线、收费标准、联系方式与办公地址。
+   - <https://gefei.net/>、<https://gefei.net/zh/>
+   - 可信度：**极高**
+2. **开源知识库 `qiayue/OpenGeFei`**：包含 15 章分步实战教程（10 万字）、405 篇公众号文章全集、37 篇群友故事复盘与 1282 条报喜记录。
+   - <https://github.com/qiayue/OpenGeFei>
+   - 可信度：**极高**
+3. **开源项目群（GitHub @qiayue）**：
+   - `qiayue/pvuv.ai`（开源边缘计算网站统计与 AdSense 保护，2026-11-03 正式发布 v0.1.0，含 CLI 与 MCP Server）
+   - `qiayue/Twitter-Trend-Radar`（X 社交雷达先行截流黑马站）
+   - `qiayue/Stripe-Checkout-Top100`（26 个月连续追踪 Stripe Top 100 站点）
+   - `qiayue/seo.web.cafe-extension`（0.15.x Chrome 插件与分布式取数系统，支持 GSC 自动请求索引、演示模式、多账号与 Ahrefs 外链报告采集）
+   - 可信度：**极高**
+4. **BestLinks.ai 官方主站**：披露 Guest Post 全托管服务与美通社 PR Newswire 流程、定价规则与三张真实 Ahrefs 增长曲线。
+   - <https://bestlinks.ai/>、<https://bestlinks.ai/zh/>
+   - 可信度：**极高**
+5. **Web.Cafe / new.web.cafe 首页 / 聚合页 / 搜索页**：可见近期教程、经验、帖子、每日群聊总结。  
+   - <https://web.cafe/>、<https://new.web.cafe/>  
    - 可信度：**高**
-2. **new.web.cafe 站内搜索“哥飞”**：可见内容清单、日期、标签、栏目。  
-   - <https://new.web.cafe/search?q=%E5%93%A5%E9%A3%9E>  
-   - 可信度：**高**
-3. **哥飞小课堂归档页**：集中暴露一批核心标题，足以看出其稳定议题结构。  
-   - <https://new.web.cafe/tutorial/3gbdqdqy0h>  
+6. **X / Twitter (@gefei55)**：实盘分享、客单价跃迁（AOV ~$139）、2026 Google 排名十大因子与最新洞见。
+   - <https://x.com/gefei55>
    - 可信度：**高**
 
 ### 二手但有用的公开来源
@@ -271,17 +276,9 @@
   - 来源：<http://duckduckgo.com/?q=%E5%93%A5%E9%A3%9E+xlog+SEO+AI>  
   - 可信度：**中高**
 
-### 缺口 1：真实姓名、公司/法人身份、本名项目清单未稳定确认
-- 当前可访问源足够确认“公开 persona”，但不足以安全确认法定身份。  
+### 缺口 1：法律实名未公开（实体与矩阵已闭环）
+- 当前已通过 `gefei.net` 确认商业实体 **GeFei Digital LLC** 与 `@gefei55` / `qiayue` / `qiuyumi.com` / `gefei.net` 的官方闭环，但自然人法定本名未在公开渠道披露，继续遵循边界坦诚原则不予臆断。
   - 可信度：**高**
-
-### 缺口 2：`@gefei55`、GitHub `qiayue`、`qiuyumi.com`、`gefei.net` 之间仍缺一条第一手闭环
-- 公开资料已能把这些节点放进同一主题簇，但本轮未拿到一条由本人直接写下的“这是我的 X / GitHub / 网站矩阵”式自述。  
-  - 来源：<https://x.com/gefei55>  
-  - 来源：<https://github.com/qiayue>  
-  - 来源：<http://www.qiuyumi.com/>  
-  - 来源：<https://gefei.net>  
-  - 可信度：**中高**
 
 ### 缺口 3：不少最关键内容目前只能看到索引标题，拿不到全文
 - 例如 Web.Cafe 首页与搜索页可见大量标题，但不是每一篇都有可稳定抓取正文。  

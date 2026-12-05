@@ -60,7 +60,7 @@
 | Wellfound | `wellfound.com` | 1998-12-17 | 200 | EN / US-Global | 本次补查域名创建时间为 1998-12-17。未能确认面向这五个站的免费产品提交通道。 |
 | Write.as | `write.as` | 2015-01-01 | 200 | EN / US-Global | 定价页 200。官方 Free 档标注 Closed for now，当前新用户只能走 Pro/Team 付费方案，故本批不作为免费渠道。 |
 
-## 排除-审核过严（10）
+## 排除-审核过严（12）
 
 | 名称 | 域名 | 域名创建 | HTTP | 语区 | 核实说明 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -74,6 +74,8 @@
 | PTT 批踢踢 | `ptt.cc` | 2002-01-18 | 200 | ZH-TW / 台湾 | Verisign RDAP 注册于 2002-01-18，HTTP 200。各板规不一，多数讨论板严禁商业推销，新号发链容易被水桶或退文，风险类似 Reddit，不建议作为外链渠道。 |
 | LIHKG 連登 | `lihkg.com` | 2016-11-15 | 200 | ZH-HK / 香港 | RDAP 注册于 2016-11-15，HTTP 200。香港主流论坛对广告和硬广非常反感，发链易被攻击或删除，性质接近 Reddit，不建议作为外链渠道。 |
 | DCInside | `dcinside.com` | 2000-04-17 | 200 | KO / 韩国 | 首页 200，2000 年老站。部分图库允许非会员发帖，但广告和外链极易被删；正式账号、画廊管理通常需韩国本人认证。不适合作为稳定留链渠道。 |
+| FC2 Blog | `fc2.com` | 1999-05-20 | 200 | JA / 日本 | strict-ban。FC2ブログ利用規約禁止「検索最適化のみを目的としたブログ登録および記事の投稿」；帮助把 SEO 专用博客和仅以导流为目的的博客列为可冻结原因。Day 11 按条款跳过，未注册。来源：https://help.fc2.com/blog/tos/ja 、https://help.fc2.com/blog/manual/group112/1405?nc=1 。 |
+| TIGSource Forums | `tigsource.com` | 2005-01-08 | 403 (Cloudflare) | EN / US-Global | strict-ban。Day 11 在浏览器中阅读版规后跳过，未注册。Forum Rules https://forums.tigsource.com/index.php?topic=35038.0 禁止 AI 生成帖和由机器人控制的账号，并写明若首帖或第二帖是游戏链接将被删除。Permabans https://forums.tigsource.com/index.php?topic=35037.0 把 "Creating an account solely for the purpose of spamming." 列为永久封禁。 |
 
 ## 排除-垃圾站/死站（17）
 

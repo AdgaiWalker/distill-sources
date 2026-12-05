@@ -664,7 +664,7 @@
       '</div></section>' +
       '<section class="home-benefit home-inner" data-reveal aria-label="这一站能帮你做什么">' +
       '<p>挑一条公开渠道，按步骤试一周。</p>' +
-      '<small>榜单整理公开信息，方便你开工；不构成收益承诺。</small>' +
+      '<small>榜单整理公开信息，方便你开工；不构成收益承诺。 <a class="home-public-link" href="overview.html">查看公开教程与清单 ↗</a></small>' +
       '</section>' +
       '<section class="home-band band-a home-path-band" id="home-path" data-tour="path" data-reveal>' +
       '<div class="home-inner home-path-layout">' +
@@ -691,6 +691,7 @@
       (global.QuestStats && typeof QuestStats.todayCard === 'function' ? QuestStats.todayCard(state) : '') +
       '<div class="kw-card-slot home-kw-slot"></div>' +
       '<div class="dig15-card-slot home-dig15-slot"></div>' +
+      '<div class="gap-card-slot home-gap-slot"></div>' +
       '</div></section>' +
       '<section class="home-band band-b" id="home-split" data-reveal><div class="home-inner">' +
       '<details class="home-more">' +
@@ -710,6 +711,10 @@
     var dig15 = root.querySelector('.home-dig15-slot');
     if (dig15 && global.QuestDig15Card && typeof QuestDig15Card.mount === 'function') {
       QuestDig15Card.mount(dig15);
+    }
+    var gap = root.querySelector('.home-gap-slot');
+    if (gap && global.QuestGapCard && typeof QuestGapCard.mount === 'function') {
+      QuestGapCard.mount(gap);
     }
     if (global.QuestShell && QuestShell.mountReveal) QuestShell.mountReveal(root);
   }

@@ -10610,3 +10610,111 @@ Join us in early 2027 for a special, one-time-only online event where @yagiznizi
 - 是否有全文：是（post.text）
 
 @seldo @GoogleDeepMind @kaggle congrats!!
+## 2026-12-04 06:05 北京时间 · 回复 · 赞 61
+- 链接：https://x.com/poteto/status/2128611730171298301
+- 是否有全文：是（post.text）
+
+@bnj can it design me a personal site that's fun and actually unique
+
+## 2026-12-04 08:13 北京时间 · 回复 · 赞 190
+- 链接：https://x.com/poteto/status/2128643906560778388
+- 是否有全文：是（post.text）
+
+@joelwatsonfish i am not a mathematician, but what about the Curry-Howard correspondence?
+
+## 2026-12-04 09:46 北京时间 · 回复 · 赞 75
+- 链接：https://x.com/poteto/status/2128667178224197757
+- 是否有全文：是（post.text）
+
+@matt_feroz @mattyp cc @larsencc
+
+## 2026-12-04 13:40 北京时间 · 引用帖 · 赞 1961
+- 链接：https://x.com/poteto/status/2128726142148628828
+- 是否有全文：是（post.text）
+
+this was a ton of fun! https://t.co/8T6WFgy8PQ
+
+## 2026-12-04 15:18 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2128750754047611190
+- 是否有全文：是（post.text）
+
+RT @davis7: This post and a couple of Lauren's other ones inspired a video...
+
+Wanted to go through a couple actual agent sessions I've had…
+
+## 2026-12-04 15:18 北京时间 · 回复 · 赞 55
+- 链接：https://x.com/poteto/status/2128750810272256112
+- 是否有全文：是（post.text）
+
+@noah_z_zhang sick!!
+
+## 2026-12-04 15:35 北京时间 · 回复 · 赞 40
+- 链接：https://x.com/poteto/status/2128755154707226845
+- 是否有全文：是（post.text）
+
+@ptrschmdtnlsn interesting
+
+## 2026-12-05 00:32 北京时间 · 回复 · 赞 48
+- 链接：https://x.com/poteto/status/2128890110775369955
+- 是否有全文：是（post.text）
+
+@xuanwo 🔥🔥🔥
+
+## 2026-12-05 00:33 北京时间 · 回复 · 赞 245
+- 链接：https://x.com/poteto/status/2128890527332630664
+- 是否有全文：是（post.text）
+
+@thdxr https://t.co/SKoihcoi4l
+
+## 2026-12-05 01:14 北京时间 · 回复 · 赞 3357
+- 链接：https://x.com/poteto/status/2128900778551349327
+- 是否有全文：是（post.text）
+
+@adamhearn ran this on your code and it said nothing more to do here
+
+## 2026-12-05 01:53 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2128910475153080726
+- 是否有全文：是（post.text）
+
+RT @ericzakariasson: today we're launching Grok for Builders!
+
+it's a program for builders, developers and open source maintainers that wan…
+
+## 2026-12-05 03:03 北京时间 · 回复 · 赞 174
+- 链接：https://x.com/poteto/status/2128928178349682835
+- 是否有全文：是（post.text）
+
+@a16z nice
+
+## 2026-12-05 03:10 北京时间 · 引用帖 · 赞 1568
+- 链接：https://x.com/poteto/status/2128929963403247774
+- 是否有全文：是（post.text）
+
+keep the feedback coming! https://t.co/66jMBN2E6j
+
+## 2026-12-05 03:13 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2128930783310094557
+- 是否有全文：是（post.text）
+
+RT @elonmusk: 𝕏 keeps reaching new all-time highs of usage!
+
+## 2026-12-05 05:40 北京时间 · 回复 · 赞 165
+- 链接：https://x.com/poteto/status/2128967693336301721
+- 是否有全文：是（post.text）
+
+@scotchmcclure ack, will DM
+
+## 2026-12-05 08:21 北京时间 · 转帖 · 赞 0
+- 链接：https://x.com/poteto/status/2129008215371464875
+- 是否有全文：是（post.text）
+
+RT @build: The NSA told organizations to migrate to post-quantum cryptography immediately.
+
+We built a custom Project to help you migrate.…
+
+## 2026-12-05 09:33 北京时间 · 回复 · 赞 50
+- 链接：https://x.com/poteto/status/2129026322819055903
+- 是否有全文：是（post.text）
+
+@sundarpichai @antigravity congrats!
+
