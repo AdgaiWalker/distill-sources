@@ -23,6 +23,8 @@ PuzzleBento 每次投稿的详细记录见 [submission-log.md](submission-log.md
 
 Puzzle Hub、Foundplay、IgnLab GameHub、I Love Web Games、SlowDen、All Daily Puzzles 已因 2024+ 新域名从本表撤出。Foundplay／GameHub 若以后升回，仍建议按单款游戏交 2–3 个最完整的页面，不要只交首页。
 
+Kongregate、Armor Games 已在第 14 天核过上传条款：须平台托管，且禁止或无法自助放置官网外链，不适合作为外链日历渠道，故未列入本表勾选。
+
 ---
 
 ## 通用免费目录与发布站（老域名，仍保留）
@@ -51,8 +53,8 @@ G2 更适合能讲成软件／团队工具的站点；PuzzleBento 是游戏合�
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
 | Show HN | [指南](https://news.ycombinator.com/showhn.html) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Indie Hackers | [产品区](https://www.indiehackers.com/products) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| DEV Community | [写文章](https://dev.to/new) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Hashnode | [引导](https://hashnode.com/onboard) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| DEV Community | [写文章](https://dev.to/new) | [x] | [ ] | [ ] | [ ] | [ ] |
+| Hashnode | [引导](https://hashnode.com/onboard) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Medium | [medium.com](https://medium.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | Pinterest | [pinterest.com](https://www.pinterest.com/) | [ ] | [ ] | - | - | - |
 | LinkedIn | [linkedin.com](https://www.linkedin.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
@@ -62,6 +64,10 @@ G2 更适合能讲成软件／团队工具的站点；PuzzleBento 是游戏合�
 | Crunchbase 公司页 | [创建说明](https://support.crunchbase.com/hc/en-us/articles/115011823988-How-do-I-create-a-Crunchbase-profile) | [ ] | [ ] | [ ] | [ ] | [ ] |
 
 Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室座位图）。Crunchbase 同一运营主体只需创建一个公司页，五个域名列在该页即可，不必重复建档。
+
+DEV Community 第 4 天 bot 邮箱注册被拒（"Email is not included in allowed domains."），2026-12-08 改用 chicaizaelmo1999@gmail.com 补发：[When a Slitherlink 3 sits in a corner, two edges are already decided](https://dev.to/puzzlebento/when-a-slitherlink-3-sits-in-a-corner-two-edges-are-already-decided-1dd5)。落地页 https://puzzlebento.com/games/slitherlink/ ，锚文本 "closed loop on the dots"。公开页 rel 为 noopener noreferrer，未见 nofollow；未登录 HTML 未见 noindex。
+
+Hashnode 第 5 天 bot 邮箱魔法链接发送失败，2026-12-08 改用 chicaizaelmo1999@gmail.com 补发：[A Hashi 4 with two neighbors is already a double-double](https://puzzlebento.hashnode.dev/a-hashi-4-with-two-neighbors-is-already-a-double-double)。落地页 https://puzzlebento.com/games/hashi/ ，锚文本 "connect the islands"。公开页 rel 为 noopener noreferrer nofollow ugc。资料页 https://hashnode.com/@puzzlebento 。
 
 ---
 
@@ -81,6 +87,8 @@ Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室�
 | Bear Blog | [bearblog.dev](https://bearblog.dev/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | HTML5 Game Devs Forum | [html5gamedevs.com](https://www.html5gamedevs.com/) | [x] | - | - | - | - |
 
+YouTube、Blogger 按 2026-12-08 的约定跳过：必须使用 Google 登录、没有邮箱注册。About.me、Cosense (Scrapbox) 同样处理，勾选维持未完成。
+
 ---
 
 ## 日语区高优（推荐-免费可用）
@@ -93,11 +101,13 @@ Pinterest 最适合有明确视觉场景的站（解谜截图、婚礼／教室�
 | PLiCy | [plicy.net](https://plicy.net/) | [x] | - | - | - | - |
 | Qiita | [qiita.com](https://qiita.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | Zenn | [zenn.dev](https://zenn.dev/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| note | [note.com](https://note.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| note | [note.com](https://note.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | はてなブログ | [hatenablog.com](https://hatenablog.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| ProtoPedia | [protopedia.net](https://protopedia.net/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| ProtoPedia | [protopedia.net](https://protopedia.net/) | [x] | [ ] | [ ] | [ ] | [ ] |
 
 Ameba／FC2／Livedoor／Seesaa／にほんブログ村等也是推荐免费博客，需要时见语区清单，本表不全部展开。
+
+note 第 10 天 bot 邮箱注册被拒，2026-12-08 改用 chicaizaelmo1999@gmail.com 补发：[立ったブロックと寝たブロックで、マスの使い方が変わる](https://note.com/puzzlebento/n/n60a3b04ef9cd)。落地页 https://puzzlebento.com/ja/games/rolling-block/ ，锚文本「ローリングブロック」。公开页 rel 为 noopener nofollow。
 
 ---
 
@@ -107,11 +117,19 @@ Ameba／FC2／Livedoor／Seesaa／にほんブログ村等也是推荐免费博�
 
 | 渠道 | 入口 | puzzlebento.com | chartseat.com | onlinepollmaker.com | invoiceneat.com | tiktomato.com |
 | --- | --- | :---: | :---: | :---: | :---: | :---: |
-| iT邦幫忙 | [ithelp.ithome.com.tw](https://ithelp.ithome.com.tw/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| iT邦幫忙 | [ithelp.ithome.com.tw](https://ithelp.ithome.com.tw/) | [x] | [ ] | [ ] | [ ] | [ ] |
 | 方格子 VOCUS | [vocus.cc](https://vocus.cc/) | [ ] | [ ] | [ ] | [ ] | [ ] |
 | 痞客邦 PIXNET | [pixnet.net](https://www.pixnet.net/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| Matters | [matters.town](https://matters.town/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| 噗浪 Plurk | [plurk.com](https://www.plurk.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| Matters | [matters.town](https://matters.town/) | [x] | [ ] | [ ] | [ ] | [ ] |
+| 噗浪 Plurk | [plurk.com](https://www.plurk.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
+
+痞客邦 PIXNET 第 14 天注册受阻：密码必须含 !@$*，保险库生成的其他符号会被注册页丢掉，未能提交。勾选维持未完成。
+
+方格子 VOCUS 第 15 天跳过：有 Email 注册，但帮助中心要求完成手机验证（目前仅开放台湾手机号码）才能发佈內容、留言；海外替代方案要输入姓名、护照号码、收件地址并上传护照影本。违反不用手机、不用实名的约定，未注册、未发文。勾选维持未完成。
+
+噗浪 Plurk 第 15 天已上线：[公开噗](https://www.plurk.com/p/3jhlrq59hr)，落地页 https://puzzlebento.com/zh/games/word-lattice/ ，锚文本「字母交換格」，rel 为 nofollow。资料页 https://www.plurk.com/puzzlebento 的 About 外链在注册未满 3 天时站方不显示，目前公开页看不到。
+
+Matters 第 15 天已上线：[N-Back 的比較對象不是上一格，而是往前數 N 步的那一格](https://matters.town/a/1zt3j3p1bydv)，落地页 https://puzzlebento.com/zh/games/n-back/ ，锚文本「N-Back」，rel 为 noopener noreferrer ugc nofollow。账号 @puzzlebento，展示名 PuzzleBento，邮箱 chicaizaelmo1999@gmail.com（魔法链接，无密码）。
 
 ---
 
@@ -191,10 +209,12 @@ Xing 为德语区职业资料页，Jugem 为日语博客，RocketPunch 为韩国
 | Dribbble | [dribbble.com](https://dribbble.com/) | - | [ ] | - | [ ] | [ ] |
 | Canva | [canva.com](https://www.canva.com/) | [ ] | [ ] | - | - | [ ] |
 | Lichess | [lichess.org](https://lichess.org/) | [ ] | - | - | - | - |
-| CakeResume | [cakeresume.com](https://www.cakeresume.com/) | [ ] | [ ] | [ ] | [ ] | [ ] |
-| sizu.me | [sizu.me](https://sizu.me/) | [ ] | [ ] | [ ] | [ ] | [ ] |
+| CakeResume | [cakeresume.com](https://www.cakeresume.com/) | [x] | [ ] | [ ] | [ ] | [ ] |
+| sizu.me | [sizu.me](https://sizu.me/) | [x] | [ ] | [ ] | [ ] | [ ] |
 
 sizu.me 请用日语；CakeResume 可用中英。Dribbble／Canva 更适合有视觉素材的 Chartseat 或 TikTomato。
+
+CakeResume 第 14 天已发布作品集（现域名为 cake.me）：[PuzzleBento · 蜘蛛紙牌](https://www.cake.me/portfolios/puzzlebento)。因首页外链接近 20% 上限，落地页改为 https://puzzlebento.com/zh/games/spider-solitaire/ ，锚文本「蜘蛛紙牌」。公开页外链经 l.cake.me 跳转，rel 为 nofollow noreferrer noopener。
 
 ## 提交时请自行补记（可选）
 

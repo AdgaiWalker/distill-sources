@@ -16,11 +16,11 @@
 
 | 状态 | 数量 |
 | --- | ---: |
-| 推荐-免费可用 | 114 |
-| 可用-有门槛 | 352 |
+| 推荐-免费可用 | 111 |
+| 可用-有门槛 | 354 |
 | 排除-新域名/低流量 | 21 |
 | 排除-付费 | 17 |
-| 排除-审核过严 | 12 |
+| 排除-审核过严 | 13 |
 | 排除-垃圾站/死站 | 17 |
 | **合计** | **533** |
 
@@ -51,7 +51,7 @@
 | KO / 韩国 | 37 |
 
 
-可用合计 466 条（推荐 114 + 有门槛 352）；排除 67 条。本库未混入简体中文站，也未纳入 Reddit 作为可提交渠道。第 4 批在 360 站基础上再增 173 站，重点补葡/丹/芬/比/奥/瑞、更多港澳台韩，以及英语解谜/桌游/教师/婚礼/小企业/问卷垂直社区和 HTML5、工具目录。
+可用合计 465 条（推荐 111 + 有门槛 354）；排除 68 条。本库未混入简体中文站，也未纳入 Reddit 作为可提交渠道。第 4 批在 360 站基础上再增 173 站，重点补葡/丹/芬/比/奥/瑞、更多港澳台韩，以及英语解谜/桌游/教师/婚礼/小企业/问卷垂直社区和 HTML5、工具目录。
 
 **补查原免费目录的域名年份后，有 7 个曾出现在可提交清单里的渠道被降级为「排除-新域名/低流量」：** Puzzle Hub（tappypotato.com，2026-08-28）、Foundplay（foundplay.io，2026-10-04）、IgnLab GameHub（ignlab.net，2024-08-22）、I Love Web Games（ilovewebgames.com，2026-10-19）、SlowDen（slowden.com，2026-06-15）、All Daily Puzzles（alldailypuzzles.com，2026-11-13）、Best Digital Launch（bestdigitallaunch.com，2026-09-21）。它们的提交页多数仍在且声称免费，但按规则暂不优先投放，详见 [excluded-log.md](excluded-log.md) 和 [free-directories.md](free-directories.md)。第 3 批又将 Underskog（underskog.no，2025-04-15）按同一规则排除。第 4 批将 OpenAlternative（openalternative.co，2024-02-29）按同一规则排除。
 

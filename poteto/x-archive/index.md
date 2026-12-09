@@ -1,6 +1,6 @@
 # @poteto X 归档索引
 
-抓取时间：2026-12-05 10:09 北京时间
+抓取时间：2026-12-09 10:10 北京时间
 
 ## 账号
 
@@ -28,8 +28,10 @@
 
 - 2026-12-05 增量：用 get_users_posts 加 since_id 补 2026-12-02 归档之后的新帖；仍按原文是否直接谈 Grok Bot / grokbot / @bot 分入 all.md 或 other.md。新增 21 条（相关 4，other 17）。
 
-已取到的帖时间范围（含更早补入的引用原文）：2017-05-27 15:27 北京时间 → 2026-12-05 09:33 北京时间。
-与 Grok Bot 相关帖范围：2026-08-12 01:20 北京时间 → 2026-12-05 05:51 北京时间。
+- 2026-12-09 增量：用 get_users_posts 加 since_id 补 2026-12-05 归档之后的新帖；仍按原文是否直接谈 Grok Bot / grokbot / @bot 分入 all.md 或 other.md。新增 21 条（相关 2，other 18，转帖 1）。
+
+已取到的帖时间范围（含更早补入的引用原文）：2017-05-27 15:27 北京时间 → 2026-12-09 09:32 北京时间。
+与 Grok Bot 相关帖范围：2026-08-12 01:20 北京时间 → 2026-12-09 02:57 北京时间。
 
 ## 计数
 
@@ -64,17 +66,17 @@
 辅料是有方法或观点的回复（reply）和引用（quote），由 agy 按「有没有可执行方法」筛；
 纯寒暄和转帖（retweet）不读。
 
-- 合计：2571
-- `original`（独立原创）：125
+- 合计：2592
+- `original`（独立原创）：126
 - `article`（X Article）：5
 - `long`（长帖）：164
 - `self-thread`（自回复线程）：117
-- `reply`（回复别人）：1412
+- `reply`（回复别人）：1431
 - `quote`（引用帖）：206
-- `retweet`（转帖）：542
-- 主料（original + article + long + self-thread）：411
-- 辅料候选（reply + quote）：1618
-- 蒸馏时默认不读（retweet）：542
+- `retweet`（转帖）：543
+- 主料（original + article + long + self-thread）：412
+- 辅料候选（reply + quote）：1637
+- 蒸馏时默认不读（retweet）：543
 
 <!-- END X TYPE TAGS -->
 

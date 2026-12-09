@@ -6616,3 +6616,16 @@ Use it to track workouts, sync data from other apps, and ask questions about yo�
 
 track your health with grok @bot! https://t.co/6oVgDmevNt
 
+## 2026-12-09 02:55 北京时间 · 回复 · 赞 5
+- 链接：https://x.com/poteto/status/2130375754114298200
+- 是否有全文：是（post.text）
+
+@redbottravels @bot thanks for sharing, we'll investigate!
+
+## 2026-12-09 02:57 北京时间 · 回复 · 赞 7
+- 链接：https://x.com/poteto/status/2130376229849354339
+- 是否有全文：是（post.text）
+
+@justdeepam @bot we have made a lot of improvements to usage! try adding my bot and asking it to optimize your usage, usually it comes from having too many routines
+
+https://t.co/zoR81NE2R2

@@ -10,7 +10,7 @@
 - `排除-审核过严`：发链极易删帖封号，或政策明确禁止自我推广 / 海外几乎无法完成实名。
 - `排除-垃圾站/死站`：404、停服、社区关停、证书失败，或已改行不再是外链渠道。
 
-本表合计 **65** 条。第 4 批新增排除：OpenAlternative（2024-02-29 新域名），以及 gamecreatorsguild.jp、launched.io、Ylilauta、Hochzeitsforum.ch、Startpagina.be、HotVsNot 等失效或低质站。
+本表合计 **68** 条。第 4 批新增排除：OpenAlternative（2024-02-29 新域名），以及 gamecreatorsguild.jp、launched.io、Ylilauta、Hochzeitsforum.ch、Startpagina.be、HotVsNot 等失效或低质站。
 
 ## 排除-新域名/低流量（21）
 
@@ -60,7 +60,7 @@
 | Wellfound | `wellfound.com` | 1998-12-17 | 200 | EN / US-Global | 本次补查域名创建时间为 1998-12-17。未能确认面向这五个站的免费产品提交通道。 |
 | Write.as | `write.as` | 2015-01-01 | 200 | EN / US-Global | 定价页 200。官方 Free 档标注 Closed for now，当前新用户只能走 Pro/Team 付费方案，故本批不作为免费渠道。 |
 
-## 排除-审核过严（12）
+## 排除-审核过严（13）
 
 | 名称 | 域名 | 域名创建 | HTTP | 语区 | 核实说明 |
 | --- | --- | ---: | ---: | --- | --- |
@@ -76,6 +76,7 @@
 | DCInside | `dcinside.com` | 2000-04-17 | 200 | KO / 韩国 | 首页 200，2000 年老站。部分图库允许非会员发帖，但广告和外链极易被删；正式账号、画廊管理通常需韩国本人认证。不适合作为稳定留链渠道。 |
 | FC2 Blog | `fc2.com` | 1999-05-20 | 200 | JA / 日本 | strict-ban。FC2ブログ利用規約禁止「検索最適化のみを目的としたブログ登録および記事の投稿」；帮助把 SEO 专用博客和仅以导流为目的的博客列为可冻结原因。Day 11 按条款跳过，未注册。来源：https://help.fc2.com/blog/tos/ja 、https://help.fc2.com/blog/manual/group112/1405?nc=1 。 |
 | TIGSource Forums | `tigsource.com` | 2005-01-08 | 403 (Cloudflare) | EN / US-Global | strict-ban。Day 11 在浏览器中阅读版规后跳过，未注册。Forum Rules https://forums.tigsource.com/index.php?topic=35038.0 禁止 AI 生成帖和由机器人控制的账号，并写明若首帖或第二帖是游戏链接将被删除。Permabans https://forums.tigsource.com/index.php?topic=35037.0 把 "Creating an account solely for the purpose of spamming." 列为永久封禁。 |
+| Godot Forum | `godotengine.org` | 2008-07-02 | 200 | EN / US-Global | Day 12 跳过并排除：PuzzleBento 不是 Godot 导出（站点为 TypeScript + React + Vite，见 AGENTS.md；package.json 无 Godot 依赖；Solitaire 是 TypeScript 模块）。Community Rules https://forum.godotengine.org/guidelines/ 要求 Showcase 只展示 Godot projects。日历仅当有 Godot 导出时才发。未注册。 |
 
 ## 排除-垃圾站/死站（17）
 

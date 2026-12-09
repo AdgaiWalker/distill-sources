@@ -1,6 +1,6 @@
 # @gengdaJ X 归档索引
 
-抓取时间：2026-12-05 10:07 北京时间
+抓取时间：2026-12-09 10:10 北京时间
 
 ## 账号
 
@@ -19,7 +19,8 @@
 
 - 使用 Grok Bot 内置 `x` 只读接口：`get_users_by_username`、`get_users_posts`（每页最多 25 条）、`get_posts_by_ids`、`search_posts_all`（含 `from:gengdaJ` 按月翻页，以及 `from:gengdaJ -is:reply -is:retweet` 原创检索）。未使用浏览器，未发帖、点赞、关注或发私信。
 - 资料页显示帖数为 **4493**，本次去重后取回 **693** 条，少 **3800** 条。差额主要来自：时间线与按月搜索均未翻完（回复密度高，每页 25 条）、部分早期月份检索为 0 或极少、搜索翻页偶发空页（需改用 end_time 续翻）、转帖与已删除帖。本次优先保证原创帖、X Article 与长帖尽量取全。
-- 已取到的时间范围：2025-04-06 18:01 北京时间 → 2026-12-04 22:32 北京时间。
+- 2026-12-09 增量：用 get_users_posts 加 since_id 补 2026-12-05 归档之后的新帖，新增 36 条（回复 19、转帖 10、长帖 7；纯转帖不写入 all.md）。
+- 已取到的时间范围：2025-04-06 18:01 北京时间 → 2026-12-09 09:50 北京时间。
 - 长帖使用 `note_tweet`/`note_post` 全文；X Article 使用 `article.plain_text` 全文。置顶帖接口返回不存在。
 - 速率限制：该只读接口约 30 次/分钟、1000 次/日、每次 25 条。`get_users_posts` 的 `max_results=100` 仍只返回 25 条。同一日另有任务在用同一额度。搜索翻页的 `next_token` 有时会返回空页，需用更早的 `end_time` 才能继续。
 
@@ -68,17 +69,17 @@
 辅料是有方法或观点的回复（reply）和引用（quote），由 agy 按「有没有可执行方法」筛；
 纯寒暄和转帖（retweet）不读。
 
-- 合计：693
+- 合计：729
 - `original`（独立原创）：43
 - `article`（X Article）：3
-- `long`（长帖）：85
-- `self-thread`（自回复线程）：32
-- `reply`（回复别人）：431
+- `long`（长帖）：92
+- `self-thread`（自回复线程）：33
+- `reply`（回复别人）：449
 - `quote`（引用帖）：72
-- `retweet`（转帖）：27
-- 主料（original + article + long + self-thread）：163
-- 辅料候选（reply + quote）：503
-- 蒸馏时默认不读（retweet）：27
+- `retweet`（转帖）：37
+- 主料（original + article + long + self-thread）：171
+- 辅料候选（reply + quote）：521
+- 蒸馏时默认不读（retweet）：37
 
 <!-- END X TYPE TAGS -->
 

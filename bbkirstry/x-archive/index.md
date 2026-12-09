@@ -1,6 +1,6 @@
 # @bbkirstry X 归档索引
 
-抓取时间：2026-12-05 10:07 北京时间
+抓取时间：2026-12-09 10:10 北京时间
 
 ## 账号
 
@@ -18,7 +18,8 @@
 
 - 使用 Grok Bot 内置 `x` 只读接口：`get_users_by_username`、`get_users_posts`（每页最多 25 条）、`get_posts_by_ids`、`search_posts_all`（含 `from:bbkirstry` 按月翻页，以及 `from:bbkirstry -is:reply -is:retweet` 原创检索）。未使用浏览器，未发帖、点赞、关注或发私信。
 - 资料页显示帖数为 **3286**，本次去重后取回 **1046** 条，少 **2240** 条。差额主要来自：时间线与按月搜索均未翻完（回复密度高，每页 25 条）、部分早期月份检索为 0 或极少、搜索翻页偶发空页（需改用 end_time 续翻）、转帖与已删除帖。本次优先保证原创帖、X Article 与长帖尽量取全。
-- 已取到的时间范围：2026-03-27 10:58 北京时间 → 2026-12-04 23:35 北京时间。
+- 2026-12-09 增量：用 get_users_posts 加 since_id 补 2026-12-05 归档之后的新帖，新增 118 条（回复 89、引用帖 12、原创 11、长帖 3、转帖 3；纯转帖不写入 all.md）。
+- 已取到的时间范围：2026-03-27 10:58 北京时间 → 2026-12-09 09:57 北京时间。
 - 长帖使用 `note_tweet`/`note_post` 全文；X Article 使用 `article.plain_text` 全文。置顶帖接口返回不存在。
 - 速率限制：该只读接口约 30 次/分钟、1000 次/日、每次 25 条。`get_users_posts` 的 `max_results=100` 仍只返回 25 条。同一日另有任务在用同一额度。搜索翻页的 `next_token` 有时会返回空页，需用更早的 `end_time` 才能继续。
 
@@ -63,17 +64,17 @@
 辅料是有方法或观点的回复（reply）和引用（quote），由 agy 按「有没有可执行方法」筛；
 纯寒暄和转帖（retweet）不读。
 
-- 合计：628
-- `original`（独立原创）：40
+- 合计：746
+- `original`（独立原创）：51
 - `article`（X Article）：11
-- `long`（长帖）：41
-- `self-thread`（自回复线程）：19
-- `reply`（回复别人）：447
-- `quote`（引用帖）：58
-- `retweet`（转帖）：12
-- 主料（original + article + long + self-thread）：111
-- 辅料候选（reply + quote）：505
-- 蒸馏时默认不读（retweet）：12
+- `long`（长帖）：44
+- `self-thread`（自回复线程）：23
+- `reply`（回复别人）：530
+- `quote`（引用帖）：72
+- `retweet`（转帖）：15
+- 主料（original + article + long + self-thread）：129
+- 辅料候选（reply + quote）：602
+- 蒸馏时默认不读（retweet）：15
 
 <!-- END X TYPE TAGS -->
 

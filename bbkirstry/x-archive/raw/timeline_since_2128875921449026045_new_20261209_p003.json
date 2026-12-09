@@ -1,0 +1,1918 @@
+{
+  "data": [
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129956330307760581",
+      "created_at": "2026-12-07T15:08:56.000Z",
+      "edit_history_tweet_ids": [
+        "2129956330307760581"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/bbkirstry/stat…",
+            "end": 159,
+            "expanded_url": "https://twitter.com/bbkirstry/status/2129942177547760032",
+            "start": 136,
+            "url": "https://t.co/n71cOip8hh"
+          }
+        ]
+      },
+      "id": "2129956330307760581",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "人声克隆使用的模型：Qwen3-TTS（1.7B-Base）\n\n为了让人声更真实自然\n我顺手做了三层优化，分享一下思路 👇🏻\n\n① 从大量原始素材里挑最松弛的音源 \n从平时录口播数据好的内容里捞一些优质的音源素材，让AI挑一段干净原速的，保证音色和松弛感\n\n② 前置提纯\n在参考音阶段把背景和底噪过滤干净，生成之后不再做过度降噪和动态压缩。噪点太多听感会脏，修过头又会发干发闷，尽可能保留人声的润感和自然起伏\n\n③ 从历史语料里反推自己的说话规律\n这一步绝对很多人忽略！！！\n\n我让AI分析了我自己大量真实语料的波形和声学特征，把我的语速、换气停顿、发音习惯和音调起伏拆成可复刻的节奏规则。在生成的时候要按自然段落连着读，不要把单独的句子切碎、也不要锁死在机械平均的语速，训练出比较真实的轻重缓急\n\n大家很爱问我怎么训练 AI，我想我可能有一套自己的逻辑吧！醉人模型一直在进化，但能让 AI 像真人的反而是前面这些对声音细节的拿捏 🥣"
+      },
+      "public_metrics": {
+        "bookmark_count": 195,
+        "impression_count": 12641,
+        "like_count": 115,
+        "quote_count": 6,
+        "reply_count": 12,
+        "retweet_count": 10
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129942177547760032",
+          "type": "quoted"
+        }
+      ],
+      "text": "人声克隆使用的模型：Qwen3-TTS（1.7B-Base）\n\n为了让人声更真实自然\n我顺手做了三层优化，分享一下思路 👇🏻\n\n① 从大量原始素材里挑最松弛的音源 \n从平时录口播数据好的内容里捞一些优质的音源素材，让AI挑一段干净原速的，保证音色和松弛感\n\n② 前置提纯 https://t.co/n71cOip8hh",
+      "url": "https://x.com/bbkirstry/status/2129956330307760581"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129588995487387809",
+      "created_at": "2026-12-07T14:37:36.000Z",
+      "edit_history_tweet_ids": [
+        "2129948443485569067"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "2021472629845262337",
+            "start": 0,
+            "username": "jojoygao"
+          }
+        ]
+      },
+      "id": "2129948443485569067",
+      "in_reply_to_user_id": "2021472629845262337",
+      "lang": "qme",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 63,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129945350018683264",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@jojoygao 😆✌🏻",
+      "url": "https://x.com/bbkirstry/status/2129948443485569067"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129942177547760032",
+      "created_at": "2026-12-07T14:37:21.000Z",
+      "edit_history_tweet_ids": [
+        "2129948383465144331"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "2113157018056118272",
+            "start": 0,
+            "username": "ononlab"
+          }
+        ]
+      },
+      "id": "2129948383465144331",
+      "in_reply_to_user_id": "2113157018056118272",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 353,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129946220382810489",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@ononlab 稍等，我捋一下我的过程总结了回复你！",
+      "url": "https://x.com/bbkirstry/status/2129948383465144331"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2129942109600026624",
+          "3_2129942109579063297"
+        ]
+      },
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129942177547760032",
+      "created_at": "2026-12-07T14:12:42.000Z",
+      "edit_history_tweet_ids": [
+        "2129942177547760032"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/JnyMMnyiNA",
+            "end": 172,
+            "expanded_url": "https://x.com/bbkirstry/status/2129942177547760032/video/1",
+            "media_key": "13_2129942109600026624",
+            "start": 149,
+            "url": "https://t.co/JnyMMnyiNA"
+          },
+          {
+            "display_url": "pic.x.com/JnyMMnyiNA",
+            "end": 172,
+            "expanded_url": "https://x.com/bbkirstry/status/2129942177547760032/photo/2",
+            "media_key": "3_2129942109579063297",
+            "start": 149,
+            "url": "https://t.co/JnyMMnyiNA"
+          }
+        ]
+      },
+      "id": "2129942177547760032",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 33,
+        "impression_count": 10465,
+        "like_count": 49,
+        "quote_count": 1,
+        "reply_count": 8,
+        "retweet_count": 1
+      },
+      "text": "闭关5天的☝🏼大成就\n搞定了我的真实人声克隆！！！\n\n终于完结了我从6月拖到现在的品牌媒介策略课程🫠这个课在小红书挂399，到现在还有人找我买！毕竟高客单品媒介策略很不一样\n\n在进行了多维度的充分优化之后，我的AI合成人声已经真假难辨…甚至可以拿去干YouTube和instagram ！！！！！ https://t.co/JnyMMnyiNA",
+      "url": "https://x.com/bbkirstry/status/2129942177547760032"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2129924674515824640"
+        ]
+      },
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129928241465208969",
+      "created_at": "2026-12-07T13:17:19.000Z",
+      "edit_history_tweet_ids": [
+        "2129928241465208969"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/c3ptQtwg68",
+            "end": 139,
+            "expanded_url": "https://x.com/bbkirstry/status/2129928241465208969/photo/1",
+            "media_key": "3_2129924674515824640",
+            "start": 116,
+            "url": "https://t.co/c3ptQtwg68"
+          }
+        ]
+      },
+      "id": "2129928241465208969",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2065,
+        "like_count": 9,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "text": "终于出门了！🍂\n跟博主朋友们高强度输出了一天…\n探讨了很多自媒体和商业的问题，本周的社交KPI完成了！\n\n今天收获的意外评价：\n1️⃣ 侧面看不到另一只眼睛之人\n2️⃣ 讲话风格和思维逻辑好像栋哥 😆开心！\n3️⃣ 有种淡淡的搞笑 https://t.co/c3ptQtwg68",
+      "url": "https://x.com/bbkirstry/status/2129928241465208969"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129588995487387809",
+      "created_at": "2026-12-07T12:11:08.000Z",
+      "edit_history_tweet_ids": [
+        "2129911584680235023"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "2027061126144704512",
+            "start": 0,
+            "username": "jedeeai"
+          }
+        ]
+      },
+      "id": "2129911584680235023",
+      "in_reply_to_user_id": "2027061126144704512",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 78,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129910802929037315",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@jedeeai 嘿嘿没有😆跟大家多交流",
+      "url": "https://x.com/bbkirstry/status/2129911584680235023"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2129901822852964352"
+        ]
+      },
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129901829916078434",
+      "created_at": "2026-12-07T11:32:22.000Z",
+      "edit_history_tweet_ids": [
+        "2129901829916078434"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/JKJknbiotz",
+            "end": 49,
+            "expanded_url": "https://x.com/bbkirstry/status/2129901829916078434/photo/1",
+            "media_key": "3_2129901822852964352",
+            "start": 26,
+            "url": "https://t.co/JKJknbiotz"
+          }
+        ]
+      },
+      "id": "2129901829916078434",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 2142,
+        "like_count": 6,
+        "quote_count": 1,
+        "reply_count": 3,
+        "retweet_count": 0
+      },
+      "text": "好几天没更新内容了\n为什么小红书突然酷酷涨粉啊？🤔 https://t.co/JKJknbiotz",
+      "url": "https://x.com/bbkirstry/status/2129901829916078434"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2129892903791300609"
+        ]
+      },
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129892911714345039",
+      "created_at": "2026-12-07T10:56:56.000Z",
+      "edit_history_tweet_ids": [
+        "2129892911714345039"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/IWSuuKWOKI",
+            "end": 86,
+            "expanded_url": "https://x.com/bbkirstry/status/2129892911714345039/photo/1",
+            "media_key": "3_2129892903791300609",
+            "start": 63,
+            "url": "https://t.co/IWSuuKWOKI"
+          },
+          {
+            "display_url": "x.com/bbkirstry/stat…",
+            "end": 110,
+            "expanded_url": "https://twitter.com/bbkirstry/status/2129588995487387809",
+            "start": 87,
+            "url": "https://t.co/yV3o3sMS1i"
+          }
+        ]
+      },
+      "id": "2129892911714345039",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 8,
+        "impression_count": 3965,
+        "like_count": 34,
+        "quote_count": 0,
+        "reply_count": 4,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129588995487387809",
+          "type": "quoted"
+        }
+      ],
+      "text": "好幸福啊！\n独立搞事业且被认可的感觉！\n\n昨晚课表发出去之后就有朋友报名了\n还有二话不说就打钱的😭\n太认可我了！谢谢！！☺️ https://t.co/IWSuuKWOKI https://t.co/yV3o3sMS1i",
+      "url": "https://x.com/bbkirstry/status/2129892911714345039"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129588995487387809",
+      "created_at": "2026-12-07T10:53:36.000Z",
+      "edit_history_tweet_ids": [
+        "2129892075583971702"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1932485993908883456",
+            "start": 0,
+            "username": "VaneAILab"
+          }
+        ]
+      },
+      "id": "2129892075583971702",
+      "in_reply_to_user_id": "1932485993908883456",
+      "lang": "qme",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 206,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129816667165536688",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@VaneAILab 🫶🏻",
+      "url": "https://x.com/bbkirstry/status/2129892075583971702"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129588995487387809",
+      "created_at": "2026-12-07T08:43:40.000Z",
+      "edit_history_tweet_ids": [
+        "2129859373560471878"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "2045135343108722689",
+            "start": 0,
+            "username": "leo_xiaolei"
+          }
+        ]
+      },
+      "id": "2129859373560471878",
+      "in_reply_to_user_id": "2045135343108722689",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 182,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129839821338374620",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@leo_xiaolei 谢谢刘老板夸奖😆",
+      "url": "https://x.com/bbkirstry/status/2129859373560471878"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129588995487387809",
+      "created_at": "2026-12-07T02:47:58.000Z",
+      "edit_history_tweet_ids": [
+        "2129769860796428786"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1988839296309293056",
+            "start": 0,
+            "username": "Eejoylove"
+          }
+        ]
+      },
+      "id": "2129769860796428786",
+      "in_reply_to_user_id": "1988839296309293056",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 165,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129748096209011036",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Eejoylove 😽😽嘿嘿 终于可以大胆去做自己喜欢的事情了",
+      "url": "https://x.com/bbkirstry/status/2129769860796428786"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129732403728117823",
+      "created_at": "2026-12-07T00:19:08.000Z",
+      "edit_history_tweet_ids": [
+        "2129732403728117823"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1249322582869852161",
+            "start": 3,
+            "username": "ianneo_ai"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Open-source liquid glass components for React: buttons, tabs, cards, sliders and menus drawn in WebGL2 with real refraction. Install with the shadcn CLI.",
+            "display_url": "liquidglass.onemorethink.dev",
+            "end": 58,
+            "expanded_url": "https://liquidglass.onemorethink.dev",
+            "start": 35,
+            "status": 200,
+            "title": "Liquid Glass UI",
+            "unwound_url": "https://liquidglass.onemorethink.dev",
+            "url": "https://t.co/OXA0CO34Fq"
+          }
+        ]
+      },
+      "id": "2129732403728117823",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 69
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129486007183761497",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @ianneo_ai: 喜欢苹果液态玻璃质感的，可以存了 👇\n\nhttps://t.co/OXA0CO34Fq",
+      "url": "https://x.com/bbkirstry/status/2129732403728117823"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2129624231252262912"
+        ]
+      },
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129606386304929830",
+      "created_at": "2026-12-06T17:09:19.000Z",
+      "edit_history_tweet_ids": [
+        "2129624237430432069"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "2108801330278273024",
+            "start": 0,
+            "username": "Lliangyu999"
+          }
+        ],
+        "urls": [
+          {
+            "display_url": "pic.x.com/12p0gJzIHu",
+            "end": 55,
+            "expanded_url": "https://x.com/bbkirstry/status/2129624237430432069/photo/1",
+            "media_key": "3_2129624231252262912",
+            "start": 32,
+            "url": "https://t.co/12p0gJzIHu"
+          }
+        ]
+      },
+      "id": "2129624237430432069",
+      "in_reply_to_user_id": "2108801330278273024",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 101,
+        "like_count": 3,
+        "quote_count": 1,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129621883863916655",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Lliangyu999 是的～多多表达自己，去看见更大的世界 https://t.co/12p0gJzIHu",
+      "url": "https://x.com/bbkirstry/status/2129624237430432069"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129600939833385086",
+      "created_at": "2026-12-06T15:59:05.000Z",
+      "edit_history_tweet_ids": [
+        "2129606561777828307"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1637740320829087745",
+            "start": 0,
+            "username": "wangdefou"
+          }
+        ]
+      },
+      "id": "2129606561777828307",
+      "in_reply_to_user_id": "1637740320829087745",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 21,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129605028390596827",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@wangdefou 那我要好好沉淀了！！",
+      "url": "https://x.com/bbkirstry/status/2129606561777828307"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2129606379577176064"
+        ]
+      },
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129606386304929830",
+      "created_at": "2026-12-06T15:58:23.000Z",
+      "edit_history_tweet_ids": [
+        "2129606386304929830"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/ti4L2kr2DD",
+            "end": 148,
+            "expanded_url": "https://x.com/bbkirstry/status/2129606386304929830/photo/1",
+            "media_key": "3_2129606379577176064",
+            "start": 125,
+            "url": "https://t.co/ti4L2kr2DD"
+          },
+          {
+            "display_url": "x.com/bbkirstry/stat…",
+            "end": 172,
+            "expanded_url": "https://twitter.com/bbkirstry/status/2129588995487387809",
+            "start": 149,
+            "url": "https://t.co/yV3o3sMS1i"
+          }
+        ]
+      },
+      "id": "2129606386304929830",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "哎 真的很神奇！！！！\n\n剑鱼老师是东京某高校的应用语言学博士，我之前随机在小红书标记的人类，他养了自己的几只毛绒玩具，刚好我之前就是做毛绒玩具、潮玩 IP 的\n\n我觉得他对于毛绒玩具有比较特别和深厚的感情，于是在我成为博主之后，才鼓起勇气跟他建联\n\n（其实也是想做一次很深入的用户调研，因为毛绒玩偶这个东西本身还牵扯到很多心理学和人深层次的需求）\n\n我们第一次电话就聊了一个半小时！！\n但说实话，如果不是成为博主，我可能也没有勇气跟很多我欣赏、认可的人建联\n\n他说他也是第一次接到了接触到这么系统的 IP 策划和内容营销的知识，觉得这一块非常有意思、非常的有趣\n\n再到后面我没怎么更新国内社媒、一直在推特，闷头探索 AI ，好在身边的朋友都很鼓励我、支持我，并且连我的老板也是！！\n\n他觉得AI一定是一个更有潜力、更值得去研究的领域，所以他希望我去发挥自己的创造力、做自己想做的事情，有需要的时候我们互相支持\n\n我觉得这就是这个时代、这个互联网特别有意义的事情☺️能让大家有更多被看见的可能性，也有更多机会互相链接！！"
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1615,
+        "like_count": 7,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129588995487387809",
+          "type": "quoted"
+        }
+      ],
+      "text": "哎 真的很神奇！！！！\n\n剑鱼老师是东京某高校的应用语言学博士，我之前随机在小红书标记的人类，他养了自己的几只毛绒玩具，刚好我之前就是做毛绒玩具、潮玩 IP 的\n\n我觉得他对于毛绒玩具有比较特别和深厚的感情，于是在我成为博主之后，才鼓起勇气跟他建联 https://t.co/ti4L2kr2DD https://t.co/yV3o3sMS1i",
+      "url": "https://x.com/bbkirstry/status/2129606386304929830"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129588995487387809",
+      "created_at": "2026-12-06T15:48:18.000Z",
+      "edit_history_tweet_ids": [
+        "2129603848709063157"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1890029305205608448",
+            "start": 0,
+            "username": "wsl8297"
+          }
+        ]
+      },
+      "id": "2129603848709063157",
+      "in_reply_to_user_id": "1890029305205608448",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 20,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129603732195410335",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@wsl8297 嘿嘿！用上3.0了吗😉",
+      "url": "https://x.com/bbkirstry/status/2129603848709063157"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2125807400301342968",
+      "created_at": "2026-12-06T15:47:40.000Z",
+      "edit_history_tweet_ids": [
+        "2129603688398516721"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 9,
+            "id": "2085730861371326464",
+            "start": 0,
+            "username": "xingh_AI"
+          }
+        ]
+      },
+      "id": "2129603688398516721",
+      "in_reply_to_user_id": "2085730861371326464",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129602966495911995",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@xingh_AI 我感觉目前达不到这个水平（虽然我最近非常喜欢）",
+      "url": "https://x.com/bbkirstry/status/2129603688398516721"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129588995487387809",
+      "created_at": "2026-12-06T15:43:42.000Z",
+      "edit_history_tweet_ids": [
+        "2129602692846854170"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1890029305205608448",
+            "start": 0,
+            "username": "wsl8297"
+          }
+        ]
+      },
+      "id": "2129602692846854170",
+      "in_reply_to_user_id": "1890029305205608448",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 313,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129601208205590956",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@wsl8297 我在努力😆",
+      "url": "https://x.com/bbkirstry/status/2129602692846854170"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129601748507742625",
+      "created_at": "2026-12-06T15:42:36.000Z",
+      "edit_history_tweet_ids": [
+        "2129602415683055833"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1890029305205608448",
+            "start": 0,
+            "username": "wsl8297"
+          }
+        ]
+      },
+      "id": "2129602415683055833",
+      "in_reply_to_user_id": "1890029305205608448",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 35,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129601748507742625",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@wsl8297 啊啊 谢谢分享！！❤️",
+      "url": "https://x.com/bbkirstry/status/2129602415683055833"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129600939833385086",
+      "created_at": "2026-12-06T15:42:11.000Z",
+      "edit_history_tweet_ids": [
+        "2129602312230547750"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1637740320829087745",
+            "start": 0,
+            "username": "wangdefou"
+          }
+        ]
+      },
+      "id": "2129602312230547750",
+      "in_reply_to_user_id": "1637740320829087745",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 45,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129600939833385086",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@wangdefou 哇～谢谢哥！！🥰",
+      "url": "https://x.com/bbkirstry/status/2129602312230547750"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129544370789679368",
+      "created_at": "2026-12-06T15:22:35.000Z",
+      "edit_history_tweet_ids": [
+        "2129597379443867679"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1977658403016368128",
+            "start": 0,
+            "username": "RingoDontpanic"
+          }
+        ]
+      },
+      "id": "2129597379443867679",
+      "in_reply_to_user_id": "1977658403016368128",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 45,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129567268237635630",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@RingoDontpanic 我努力",
+      "url": "https://x.com/bbkirstry/status/2129597379443867679"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129544370789679368",
+      "created_at": "2026-12-06T15:22:29.000Z",
+      "edit_history_tweet_ids": [
+        "2129597351472116041"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "2035032829999075328",
+            "start": 0,
+            "username": "Jack_FluxAI"
+          }
+        ]
+      },
+      "id": "2129597351472116041",
+      "in_reply_to_user_id": "2035032829999075328",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 38,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129556589334135140",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Jack_FluxAI SeeDance2.5！",
+      "url": "https://x.com/bbkirstry/status/2129597351472116041"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129544370789679368",
+      "created_at": "2026-12-06T15:22:10.000Z",
+      "edit_history_tweet_ids": [
+        "2129597272317108618"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "2057991076187934720",
+            "start": 0,
+            "username": "mianmianry3"
+          }
+        ]
+      },
+      "id": "2129597272317108618",
+      "in_reply_to_user_id": "2057991076187934720",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 36,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129558973292437885",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@mianmianry3 必须赞你一个",
+      "url": "https://x.com/bbkirstry/status/2129597272317108618"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129597194571550896",
+      "created_at": "2026-12-06T15:21:51.000Z",
+      "edit_history_tweet_ids": [
+        "2129597194571550896"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "x.com/bbkirstry/stat…",
+            "end": 39,
+            "expanded_url": "https://twitter.com/bbkirstry/status/2129544370789679368",
+            "start": 16,
+            "url": "https://t.co/DhzCJGgnYh"
+          }
+        ]
+      },
+      "id": "2129597194571550896",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1098,
+        "like_count": 4,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129544370789679368",
+          "type": "quoted"
+        }
+      ],
+      "text": "依旧是SeeDance2.5😉 https://t.co/DhzCJGgnYh",
+      "url": "https://x.com/bbkirstry/status/2129597194571550896"
+    },
+    {
+      "author_id": "1923981862273417222",
+      "conversation_id": "2129522485704188005",
+      "created_at": "2026-12-06T15:20:55.000Z",
+      "edit_history_tweet_ids": [
+        "2129596959287804337"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 16,
+            "id": "1947553138007019524",
+            "start": 0,
+            "username": "Ronnie927847080"
+          },
+          {
+            "end": 30,
+            "id": "1596695231717871616",
+            "start": 17,
+            "username": "dontbesilent"
+          }
+        ]
+      },
+      "id": "2129596959287804337",
+      "in_reply_to_user_id": "1947553138007019524",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 10,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129540997357199368",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Ronnie927847080 @dontbesilent 逆天",
+      "url": "https://x.com/bbkirstry/status/2129596959287804337"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "media_key": "13_2129942109600026624",
+        "type": "video"
+      },
+      {
+        "media_key": "3_2129942109579063297",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129924674515824640",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129901822852964352",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129892903791300609",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129624231252262912",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129606379577176064",
+        "type": "photo"
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2129942109600026624",
+            "3_2129942109579063297"
+          ]
+        },
+        "author_id": "1923981862273417222",
+        "conversation_id": "2129942177547760032",
+        "created_at": "2026-12-07T14:12:42.000Z",
+        "edit_history_tweet_ids": [
+          "2129942177547760032"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/JnyMMnyiNA",
+              "end": 172,
+              "expanded_url": "https://x.com/bbkirstry/status/2129942177547760032/video/1",
+              "media_key": "13_2129942109600026624",
+              "start": 149,
+              "url": "https://t.co/JnyMMnyiNA"
+            },
+            {
+              "display_url": "pic.x.com/JnyMMnyiNA",
+              "end": 172,
+              "expanded_url": "https://x.com/bbkirstry/status/2129942177547760032/photo/2",
+              "media_key": "3_2129942109579063297",
+              "start": 149,
+              "url": "https://t.co/JnyMMnyiNA"
+            }
+          ]
+        },
+        "id": "2129942177547760032",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 33,
+          "impression_count": 10465,
+          "like_count": 49,
+          "quote_count": 1,
+          "reply_count": 8,
+          "retweet_count": 1
+        },
+        "text": "闭关5天的☝🏼大成就\n搞定了我的真实人声克隆！！！\n\n终于完结了我从6月拖到现在的品牌媒介策略课程🫠这个课在小红书挂399，到现在还有人找我买！毕竟高客单品媒介策略很不一样\n\n在进行了多维度的充分优化之后，我的AI合成人声已经真假难辨…甚至可以拿去干YouTube和instagram ！！！！！ https://t.co/JnyMMnyiNA"
+      },
+      {
+        "author_id": "2021472629845262337",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-07T14:25:18.000Z",
+        "edit_history_tweet_ids": [
+          "2129945350018683264"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129945350018683264",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 75,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 真的牛🐮"
+      },
+      {
+        "author_id": "2113157018056118272",
+        "conversation_id": "2129942177547760032",
+        "created_at": "2026-12-07T14:28:46.000Z",
+        "edit_history_tweet_ids": [
+          "2129946220382810489"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129946220382810489",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 383,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129942177547760032",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 小晚老师用的什么克隆的呀，克隆的太自然了"
+      },
+      {
+        "author_id": "2027061126144704512",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-07T12:08:01.000Z",
+        "edit_history_tweet_ids": [
+          "2129910802929037315"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129910802929037315",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 93,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 这就厉害了👍小晚老师"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "3_2129588985760788481"
+          ]
+        },
+        "author_id": "1923981862273417222",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-06T14:49:17.000Z",
+        "edit_history_tweet_ids": [
+          "2129588995487387809"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/gqJ1aVAHcd",
+              "end": 151,
+              "expanded_url": "https://x.com/bbkirstry/status/2129588995487387809/photo/1",
+              "media_key": "3_2129588985760788481",
+              "start": 128,
+              "url": "https://t.co/gqJ1aVAHcd"
+            }
+          ]
+        },
+        "id": "2129588995487387809",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "🥣上好！\n我终于有空开线下课了！🥳\n\n这半年小红书、推特很快干到了万粉，开源了《赛博小晚》，我对 AI、内容和商业化也攒了一套更深层次的理解、构建了一套更自主独立的创作系统，所以打算直接在线下跟大家分享这些经验和方法论\n\n不想开大班，不然照顾不到每个人🙂‍↔️所以打算开个小而美的沙龙！大概两天一夜，晚上一起吃饭、1v1答疑\n\n已经有朋友报名了，安排在下半月➕杭州～具体哪两天还没拍板，想看最终报名情况和人数再定档！！\n\n地点在杭州，完整课表看图👇🏻\n有兴趣直接扫码报名，或者私聊我了解更多～"
+        },
+        "public_metrics": {
+          "bookmark_count": 22,
+          "impression_count": 12475,
+          "like_count": 62,
+          "quote_count": 4,
+          "reply_count": 16,
+          "retweet_count": 1
+        },
+        "text": "🥣上好！\n我终于有空开线下课了！🥳\n\n这半年小红书、推特很快干到了万粉，开源了《赛博小晚》，我对 AI、内容和商业化也攒了一套更深层次的理解、构建了一套更自主独立的创作系统，所以打算直接在线下跟大家分享这些经验和方法论\n\n不想开大班，不然照顾不到每个人🙂 https://t.co/gqJ1aVAHcd"
+      },
+      {
+        "author_id": "1932485993908883456",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-07T05:53:58.000Z",
+        "edit_history_tweet_ids": [
+          "2129816667165536688"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129816667165536688",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 273,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 这就叫做专业！"
+      },
+      {
+        "author_id": "2045135343108722689",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-07T07:25:58.000Z",
+        "edit_history_tweet_ids": [
+          "2129839821338374620"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129839821338374620",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 215,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry wow！！小晚老师太棒了"
+      },
+      {
+        "author_id": "1988839296309293056",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-07T01:21:29.000Z",
+        "edit_history_tweet_ids": [
+          "2129748096209011036"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129748096209011036",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "ja",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 210,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 很棒！！"
+      },
+      {
+        "author_id": "1249322582869852161",
+        "conversation_id": "2129486007183761497",
+        "created_at": "2026-12-06T08:00:02.000Z",
+        "edit_history_tweet_ids": [
+          "2129485967778258962",
+          "2129486007183761497"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Open-source liquid glass components for React: buttons, tabs, cards, sliders and menus drawn in WebGL2 with real refraction. Install with the shadcn CLI.",
+              "display_url": "liquidglass.onemorethink.dev",
+              "end": 43,
+              "expanded_url": "https://liquidglass.onemorethink.dev",
+              "start": 20,
+              "status": 200,
+              "title": "Liquid Glass UI",
+              "unwound_url": "https://liquidglass.onemorethink.dev",
+              "url": "https://t.co/OXA0CO34Fq"
+            }
+          ]
+        },
+        "id": "2129486007183761497",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1126,
+          "impression_count": 228218,
+          "like_count": 763,
+          "quote_count": 4,
+          "reply_count": 30,
+          "retweet_count": 69
+        },
+        "text": "喜欢苹果液态玻璃质感的，可以存了 👇\n\nhttps://t.co/OXA0CO34Fq"
+      },
+      {
+        "author_id": "2108801330278273024",
+        "conversation_id": "2129606386304929830",
+        "created_at": "2026-12-06T16:59:58.000Z",
+        "edit_history_tweet_ids": [
+          "2129621883863916655"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129621883863916655",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129606386304929830",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 是的 小晚老师也说出了我的心声 其实有很多想主动建联的人 成为博主所带来的价值可能就是比较好破冰的一个台阶~ all in"
+      },
+      {
+        "author_id": "1637740320829087745",
+        "conversation_id": "2129600939833385086",
+        "created_at": "2026-12-06T15:52:59.000Z",
+        "edit_history_tweet_ids": [
+          "2129605028390596827"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129605028390596827",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 38,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129602312230547750",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 快快报满，然后我就可以取取经了"
+      },
+      {
+        "author_id": "1890029305205608448",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-06T15:47:50.000Z",
+        "edit_history_tweet_ids": [
+          "2129603732195410335"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129603732195410335",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129602692846854170",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 继续加油！赛博小晚超级好用！"
+      },
+      {
+        "author_id": "2085730861371326464",
+        "conversation_id": "2125807400301342968",
+        "created_at": "2026-12-06T15:44:47.000Z",
+        "edit_history_tweet_ids": [
+          "2129602966495911995"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129602966495911995",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 15,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125877483534967003",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 牛逼，不过我在想，gemini neon能不能做这种呢？"
+      },
+      {
+        "author_id": "1890029305205608448",
+        "conversation_id": "2129588995487387809",
+        "created_at": "2026-12-06T15:37:48.000Z",
+        "edit_history_tweet_ids": [
+          "2129601208205590956"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129601208205590956",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 359,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 小晚老师太强了！！！"
+      },
+      {
+        "author_id": "1890029305205608448",
+        "conversation_id": "2129601748507742625",
+        "created_at": "2026-12-06T15:39:57.000Z",
+        "edit_history_tweet_ids": [
+          "2129601748507742625"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bbkirstry/stat…",
+              "end": 47,
+              "expanded_url": "https://twitter.com/bbkirstry/status/2129588995487387809",
+              "start": 24,
+              "url": "https://t.co/bqF8eOhSLB"
+            }
+          ]
+        },
+        "id": "2129601748507742625",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1012,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "quoted"
+          }
+        ],
+        "text": "在杭州的有福了，智慧与美貌并存的小晚老师开课了 https://t.co/bqF8eOhSLB"
+      },
+      {
+        "author_id": "1637740320829087745",
+        "conversation_id": "2129600939833385086",
+        "created_at": "2026-12-06T15:36:44.000Z",
+        "edit_history_tweet_ids": [
+          "2129600939833385086"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/bbkirstry/stat…",
+              "end": 59,
+              "expanded_url": "https://twitter.com/bbkirstry/status/2129588995487387809",
+              "start": 36,
+              "url": "https://t.co/kxEC3mnkns"
+            }
+          ]
+        },
+        "id": "2129600939833385086",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 819,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129588995487387809",
+            "type": "quoted"
+          }
+        ],
+        "text": "吾辈楷模啊，得给小晚老师扩散一下，无论在不在杭州的，感兴趣的都可以报名 https://t.co/kxEC3mnkns"
+      },
+      {
+        "author_id": "1977658403016368128",
+        "conversation_id": "2129544370789679368",
+        "created_at": "2026-12-06T13:22:56.000Z",
+        "edit_history_tweet_ids": [
+          "2129567268237635630"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129567268237635630",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 98,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129544370789679368",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 赛博小晚视频模型"
+      },
+      {
+        "author_id": "2035032829999075328",
+        "conversation_id": "2129544370789679368",
+        "created_at": "2026-12-06T12:40:30.000Z",
+        "edit_history_tweet_ids": [
+          "2129556589334135140"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129556589334135140",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 75,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129544370789679368",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry MUSE"
+      },
+      {
+        "author_id": "2057991076187934720",
+        "conversation_id": "2129544370789679368",
+        "created_at": "2026-12-06T12:49:59.000Z",
+        "edit_history_tweet_ids": [
+          "2129558973292437885"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1923981862273417222",
+              "start": 0,
+              "username": "bbkirstry"
+            }
+          ]
+        },
+        "id": "2129558973292437885",
+        "in_reply_to_user_id": "1923981862273417222",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 63,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129544370789679368",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@bbkirstry 阿拉丁神灯许愿出的"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2129544338174828544"
+          ]
+        },
+        "author_id": "1923981862273417222",
+        "conversation_id": "2129544370789679368",
+        "created_at": "2026-12-06T11:51:57.000Z",
+        "edit_history_tweet_ids": [
+          "2129544370789679368"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/npp5Awr9f0",
+              "end": 31,
+              "expanded_url": "https://x.com/bbkirstry/status/2129544370789679368/video/1",
+              "media_key": "13_2129544338174828544",
+              "start": 8,
+              "url": "https://t.co/npp5Awr9f0"
+            }
+          ]
+        },
+        "id": "2129544370789679368",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 2978,
+          "like_count": 30,
+          "quote_count": 1,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "text": "猜猜是什么模型 https://t.co/npp5Awr9f0"
+      },
+      {
+        "author_id": "1947553138007019524",
+        "conversation_id": "2129522485704188005",
+        "created_at": "2026-12-06T11:38:33.000Z",
+        "edit_history_tweet_ids": [
+          "2129540997357199368"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1596695231717871616",
+              "start": 0,
+              "username": "dontbesilent"
+            }
+          ]
+        },
+        "id": "2129540997357199368",
+        "in_reply_to_user_id": "1596695231717871616",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 141,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129522485704188005",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@dontbesilent 哥哥好快"
+      }
+    ],
+    "users": [
+      {
+        "id": "1923981862273417222",
+        "name": "小晚不在",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2059964490326880256/hPFkU6wC_normal.jpg",
+        "username": "bbkirstry",
+        "verified": false
+      },
+      {
+        "id": "2021472629845262337",
+        "name": "首悦",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2052426809111965699/vRmxXsnE_normal.jpg",
+        "username": "jojoygao",
+        "verified": false
+      },
+      {
+        "id": "2113157018056118272",
+        "name": "onon",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115672210212110337/wVzgcGy8_normal.jpg",
+        "username": "ononlab",
+        "verified": false
+      },
+      {
+        "id": "2027061126144704512",
+        "name": "琳小航",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100519613641687040/of4NVUmm_normal.jpg",
+        "username": "jedeeai",
+        "verified": false
+      },
+      {
+        "id": "1932485993908883456",
+        "name": "不叫韦恩",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120134736396144640/zfbjV-5S_normal.jpg",
+        "username": "VaneAILab",
+        "verified": false
+      },
+      {
+        "id": "2045135343108722689",
+        "name": "刘老板",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113155075942285312/dYkpa2QZ_normal.jpg",
+        "username": "leo_xiaolei",
+        "verified": false
+      },
+      {
+        "id": "1988839296309293056",
+        "name": "文子🔆",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2047525637888598016/jKvx08U1_normal.jpg",
+        "username": "Eejoylove",
+        "verified": false
+      },
+      {
+        "id": "2108801330278273024",
+        "name": "玉米",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109683854902714368/gU1zMpZs_normal.jpg",
+        "username": "Lliangyu999",
+        "verified": false
+      },
+      {
+        "id": "1637740320829087745",
+        "name": "得否",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2129828377964216320/82bYkvpl_normal.jpg",
+        "username": "wangdefou",
+        "verified": false
+      },
+      {
+        "id": "1890029305205608448",
+        "name": "Joruno",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1890029372645720064/E4FVs5WU_normal.jpg",
+        "username": "wsl8297",
+        "verified": false
+      },
+      {
+        "id": "2085730861371326464",
+        "name": "小煋AI",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111762611067031554/Z5x7Kqtb_normal.jpg",
+        "username": "xingh_AI",
+        "verified": false
+      },
+      {
+        "id": "1977658403016368128",
+        "name": "Ringo",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096114389237784576/jFgvOy9s_normal.jpg",
+        "username": "RingoDontpanic",
+        "verified": false
+      },
+      {
+        "id": "2035032829999075328",
+        "name": "Jack Flux",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118990068748816384/b_0iLgGY_normal.jpg",
+        "username": "Jack_FluxAI",
+        "verified": false
+      },
+      {
+        "id": "2057991076187934720",
+        "name": "mianmian",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111415957772275712/ezIX75j9_normal.jpg",
+        "username": "mianmianry3",
+        "verified": false
+      },
+      {
+        "id": "1947553138007019524",
+        "name": "自然界的电子羊",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077065974386479104/snyFuStE_normal.jpg",
+        "username": "Ronnie927847080",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2129956330307760581",
+    "next_token": "7140dibdnow9c7btwp0gmm9eiv8lz2454n2heelk4pd87",
+    "oldest_id": "2129596959287804337",
+    "previous_token": "77qpymm88g5h9vqkmfps31sy9idr78gmb66vu909l1eep",
+    "result_count": 25
+  }
+}

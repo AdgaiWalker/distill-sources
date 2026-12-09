@@ -4335,3 +4335,11 @@ Both launching agy from a third-party app (Orca) and having an external AI agent
 GPT-6.2-Astra 从上周的某一天开始 突然变得非常快、 非常智能。
 
 是不是因为最近弃用 GPT 的人太多了，因此 OpenAI 把以前的降智策略给回滚了？
+
+## 2026-12-08 15:42 北京时间 · 帖子 · 赞 88
+- 链接：https://x.com/bourneliu66/status/2130206454603038934
+- 是否有全文：是（post.text）
+
+Raphael AI 在11月的访问量超过了我的偶像产品 Lovart ! 
+✌️耶！
+数据来源： SimilarWeb https://t.co/keOgT3uAPC

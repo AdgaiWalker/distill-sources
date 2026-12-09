@@ -1,246 +1,187 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T09:36:33+08:00",
+  "date": "2026-12-09",
+  "updated": "2026-12-09T09:45:00+08:00",
   "weekday": "weekday",
   "items": [
     {
-      "id": "mykpono-ultimate-seo-geo",
+      "id": "onism1767-creator-potato",
       "rank": 1,
-      "name": "Ultimate SEO + GEO",
+      "name": "Potato（轻松查 AI 可见度）",
       "category": "项目",
-      "summary": "MIT 的 LLM 无关 SEO/GEO（AEO）技能与脚本套件，当前版本 1.33.0（更新于 2026-12-03）。给 URL 后可做打分审计、分阶段计划和可落地的修复（JSON-LD、meta、重定向图、robots.txt 等）。内容侧有 E-E-A-T 质量分、作者与经验信号、薄内容识别、主题聚类和内容 brief；GEO 侧有段落可引用性检查、实体检查、按爬虫角色区分的 robots 检查，以及 llms.txt 模板。仓库还提供 GitHub Action（Marketplace：Ultimate SEO + GEO audit），可 pin 到 mykpono/ultimate-seo-geo@v1.33.0，用 fail-under 或 fail-on: critical 做门禁。默认若干检查只抓种子 URL、爬取范围有限，不是全站 Screaming Frog 式抓取；`--crawl-deep` 可扩大但仍有页数/深度上限。JS 渲染站或大规模审计可选用 Firecrawl、DataForSEO 等扩展，PageSpeed 等为可选密钥。`citability_checker.py` 只衡量页面形态（段落是否过长、是否有 H1 与小标题、是否带数字或出处等），不针对某个查询判断「会不会被引用」；非文章型首页/聚合页可能判定为不适用、不出分。README 写 68 条脚本；仓库 `scripts/` 目前有 84 个 `.py` 文件，其中含版本同步等维护脚本。兼容任何读取 AGENTS.md 的工具（含 Cursor）；Claude Code 用 `/plugin marketplace add mykpono/ultimate-seo-geo` 再 `/plugin install ultimate-seo-geo@ultimate-seo-geo`（这是聊天里的斜杠命令，不是终端命令）。安装脚本依赖：`git clone` 后 `pip install -r requirements.txt`。约 112 星，2026-12-03 仍有推送。不保证被 AI 引用或带来排名。",
-      "why": "对 autograph-ai（Vue3+Vite+FastAPI SEO/GEO 内容 SaaS）最有用。昨天的 AEOrank 是对已发布 URL 做 12 维抽取能力打分并生成 8 个修复文件；本套件补的是「正文好不好被引用」和「E-E-A-T / brief / 主题簇」这类可产品化的内容检查，而不是再叠一套 llms.txt 生成器。可执行：1）克隆后 pip 安装依赖，对一篇已发布的文章页（不要用首页）跑 `python scripts/citability_checker.py --url <url> --json`，只看段落形态和「不适用」提示。2）用同一篇文章跑 `python scripts/content_quality.py` 或 `content_brief.py`，对照 autograph 现有的可引用性/E-E-A-T 分数和 brief 字段，只记下能进产品的规则，不要整仓并入。3）若要把门禁接到仓库，GitHub Action 请 pin `@v1.33.0`，用 fail-under / fail-on；autograph 若是空 SPA 壳，默认抓取可能偏差，不要急着接 Firecrawl。分数高也不等于会被模型引用。",
-      "url": "https://github.com/mykpono/ultimate-seo-geo",
-      "repo": "mykpono/ultimate-seo-geo",
-      "stars": 112,
+      "summary": "本地运行的 AI 可见度测量工具（MIT，约 164 星，最新发行 v0.3.0，2026-11-24 13:14 亚洲/上海）。它用同一批冻结的问题反复问 Claude、ChatGPT（OpenAI）、Gemini、Perplexity、Grok（xAI）五家（共 27 个模型，可多选），收集品牌「提及」和来源「引用」，再用确定性规则计分，不用 AI 当判官。每个引擎各出一份离线 HTML 报告，另有一页并列对比；引擎之间只并列，不混成一个总分，每个比例都带 Wilson 95% 区间，区间重叠时直接写「无法区分」。证据分三档：提及 → 被引 → 已核验，只有「已核验」进核心分；默认不抓被引页面，命令行加 --check fetch 才会重新抓取核对。24 道冻结题里前 20 道不点名任何品牌。Windows 可下载便携包 AI-Visibility-Easy-Tool-windows.zip，解压后双击 .bat 打开浏览器向导；macOS / Linux 用 pip install -e \".[dev]\" 后运行 aivis gui。免费 mock 预览不需要 key。",
+      "why": "对 autograph-ai（Vue3 + FastAPI 的 SEO/GEO 内容 SaaS）的对照点是「发布之后，AI 回答里到底有没有提到这个品牌」，和前两天推荐的页面可抓取性检查（geo-doctor、GEO/AEO Tracker）不是同一件事。可执行价值：1）先跑免费 mock 预览，看报告里的提及覆盖率、自有 vs 第三方引用、在场矩阵（提及 → 被引 → 已核验）怎么分，对照 autograph 的 GEO 评分有没有把「被提到」和「被引用且页面确实提到品牌」分开；2）对照它的「引擎只并列、不混总分」和置信区间重叠时写「无法区分」，检查 autograph 的可见度看板有没有把不同引擎合成一个分数；3）对照 24 道冻结题的设计（8 发现 / 6 比较 / 6 场景 / 4 防御，前 20 道盲起草），给 autograph 的提示词监测题库一个可复用的题目结构。不承诺提高引用或排名。",
+      "url": "https://github.com/onism1767-creator/potato",
+      "repo": "onism1767-creator/potato",
+      "stars": 164,
       "tags": [
-        "SEO",
+        "autograph-ai",
         "GEO",
-        "AEO",
-        "E-E-A-T",
-        "citability",
-        "GitHub Action",
-        "autograph-ai"
+        "AI可见度",
+        "品牌提及",
+        "引用",
+        "MIT"
       ],
       "steps": [
-        "克隆仓库并 pip install -r requirements.txt 后，对一篇已发布文章页运行 python scripts/citability_checker.py --url <url> --json，不要用首页",
-        "对照 content_quality / content_brief 的规则与 autograph 现有打分和 brief 字段，只吸收能进产品的检查，不要整仓并入",
-        "不要把 Health Score 或可引用性形态分当成会被 AI 引用的保证；Vue SPA 空壳会导致抓取偏差，Action 请 pin v1.33.0"
+        "Windows：从 Releases 下载 AI-Visibility-Easy-Tool-windows.zip，整个文件夹解压后双击 AI-Visibility-Easy-Tool.bat；macOS / Linux：pip install -e \".[dev]\" 后运行 aivis gui",
+        "向导第 2 步用免费模板生成问题集（$0、不用 key），逐题审核",
+        "第 3 步先选免费 mock 预览（$0），看并列对比页和单引擎 HTML 报告的结构；真实测量需要各家自己的 API key"
       ],
-      "risk": "仓库仍在快速迭代（1.33.0）。默认不是全站深度爬取。Vue/SPA 站点若抓到空壳，分数和可引用性检查会偏或显示不适用。Firecrawl、DataForSEO、PageSpeed 为可选扩展/密钥。citability 只衡量形态，不针对具体查询。不保证引用或排名。MIT。",
+      "risk": "覆盖的五家都是海外引擎，README 没有列豆包、DeepSeek、元宝等国内引擎，国内 GEO 只能当方法对照。真实测量要自备各家 API key，按默认 72 次调用，轻量模型预估约 $2–6，由各家直接计费。key 只发往各家官方接口，环境里设置的中转站/代理地址（*_BASE_URL）会被忽略，经代理上网的机器要注意。默认离线模式下「引用有效性」是假设值，报告顶部会写明。仓库最近推送约 2026-11-24（亚洲/上海）。不承诺效果。",
       "sources": [
         {
-          "title": "README.md",
-          "url": "https://github.com/mykpono/ultimate-seo-geo/blob/main/README.md"
+          "title": "README.zh.md（测量指标、证据三档与费用）",
+          "url": "https://github.com/onism1767-creator/potato/blob/main/README.zh.md"
         },
         {
-          "title": "SKILL.md（v1.33.0）",
-          "url": "https://github.com/mykpono/ultimate-seo-geo/blob/main/SKILL.md"
-        },
-        {
-          "title": "citability_checker.py",
-          "url": "https://github.com/mykpono/ultimate-seo-geo/blob/main/scripts/citability_checker.py"
-        },
-        {
-          "title": "GitHub Action",
-          "url": "https://github.com/marketplace/actions/ultimate-seo-geo-audit"
-        },
-        {
-          "title": "LICENSE (MIT)",
-          "url": "https://github.com/mykpono/ultimate-seo-geo/blob/main/LICENSE"
+          "title": "GitHub Release v0.3.0（Windows 便携包）",
+          "url": "https://github.com/onism1767-creator/potato/releases/tag/v0.3.0"
         }
       ]
     },
     {
-      "id": "pr0h0-openmanga",
+      "id": "eternityspring-shuohao-skills",
       "rank": 2,
-      "name": "OpenManga",
+      "name": "shuohao-skills（AI 短剧制作 skill 集合）",
       "category": "项目",
-      "summary": "Apache-2.0 的自托管 AI 漫剧/漫画/条漫生产工具：把故事变成结构化状态（角色、世界、章、场、页、分镜规格），用规范参考图锁定身份，再做确定性的嵌字、排版、旁白和导出。支持三种版式——漫画页、16:9 讲述镜头（Ken Burns 成片）、竖向条漫。角色 bible 有别名、服装和版本状态（draft → approved → locked → superseded）；服装可从某一镜开始沿用或只改一镜；地点和道具同样有版本与参考图；故事圣经含必须遵守的规则和角色状态时间线，并做连续性对照。生产运行可按项目预算上限计价后开跑，成功必须整本完成，否则列出未完成项；Health 页指出能否发布。故事覆盖页会标出被漏写、写两遍或篇幅与权重不符的段落。可以不配密钥：文本步骤可贴任意聊天回复（经同一套 schema 校验），画面可上传已有图；也可用 compose profile `mock` 做零费用联调。真实出图出文是 BYOK，密钥按用户加密存放，服务端不设全局供应商密钥。本地 TTS 用 Kokoro-82M（首次会从 HuggingFace 拉模型）；无遥测。正式版 v0.22.0（2026-11-22）。部署要 Docker Compose：须自设 POSTGRES_PASSWORD 与 SESSION_SECRET，默认绑定 127.0.0.1:3480，注册默认关闭，需用迁移命令或 INITIAL_ADMIN_* 建首个账号。预构建镜像仅 linux/amd64，Apple Silicon 需本地 build。完整 TTS 的 Kokoro 在轻负载下约 3.8 GiB 内存。数据模型为 Postgres + Drizzle，约 80 张表。约 24 星。名称与标识不在 Apache-2.0 授权范围内，对外发行的 fork 必须换名。",
-      "why": "对 soloforge-storyfactory（React+FastAPI AI 漫剧故事工厂）最有用。近期 Shotkit、Nomi、Jellyfish 已覆盖分镜锁定、时间轴和资产库；OpenManga 补的是「角色/服装版本状态机 + 故事覆盖检查 + 发布健康门禁 + 无密钥也可走通文本步骤」。可执行：1）先不要填付费密钥。本机 Docker 复制 .env.example，设置 POSTGRES_PASSWORD 与 SESSION_SECRET，保持 127.0.0.1:3480，用 mock profile 启动后走项目向导和角色 bible。2）对照 draft→approved→locked、服装沿用、故事覆盖和 Health 页，只记下可搬到 StoryFactory 的字段与门禁，不要整仓并入产品。3）Apple Silicon 需本地 build；若只想先看结构，也可先读 docs/DATA_MODEL.md 再决定是否部署。不要用 OpenManga 名称做对外品牌。",
-      "url": "https://github.com/pr0h0/OpenManga",
-      "repo": "pr0h0/OpenManga",
-      "stars": 24,
+      "summary": "面向各类 Agent 的 AI 短剧制作 skill 集合（Apache-2.0，约 7581 星，仓库最近推送约 2026-11-09 22:58 亚洲/上海）。共 7 个 skill：6 个制作阶段（novel-outline 改编大纲、novel-characters 角色设定、novel-art 场景与道具美术设定、novel-script 剧本、novel-staging 开场站位、novel-storyboard 分镜）加上可独立使用的 character-refs 角色参考图生成。novel-staging 放在剧本之后、分镜之前：先从场景图里认出能站能坐的东西并推算到俯视平面，再按剧本排每场开场谁在哪件东西旁、坐还是站、面朝哪，程序写出开场走位句交给分镜照抄；它有 8 道由脚本确定性检查的质量门，默认交付能拖动调整站位的 HTML 报告。各阶段的质量门也都是脚本检查：大纲 14 道、美术 10 道、剧本 10 道、分镜 18 道。分镜按段（一次生成 ≤15 秒）→ 分镜（2–5 秒硬门）→ 分镜图组织，export 可出 MiniMax H3 / Seedance 投产包。脚本只用 Node 标准库，Node ≥ 18，不需要 npm 依赖；除 character-refs 出图外不需要 API key。",
+      "why": "给 soloforge-storyfactory（React + FastAPI AI 漫剧故事工厂）对照「分镜之前的开场站位」这一环，昨天推荐的 Dramake 讲的是生成门禁，这里补的是空间连续性。可执行价值：1）对照 novel-staging 指出的问题——每一段视频独立生成，各段自己决定谁坐哪，群戏里容易多出没名字的人、串衣服——检查故事工厂的分镜有没有在每场第一段固定开场站位；2）用仓库自带的「渡口」样例跑一遍 validate / render / blocking 三条命令，看 staging.json、俯视平面 HTML 报告和开场走位句长什么样，评估能不能作为故事工厂的一个中间产物；3）对照它「站位只落在图上真有的东西旁」和 8 道脚本质量门，看故事工厂的质检能不能用确定性脚本而不是模型自评。注意：分镜目前不会自动读取 staging.json，需要把确认后的走位句手动交给分镜。",
+      "url": "https://github.com/eternityspring/shuohao-skills",
+      "repo": "eternityspring/shuohao-skills",
+      "stars": 7581,
       "tags": [
+        "soloforge-storyfactory",
         "漫剧",
-        "角色圣经",
-        "连续性",
-        "Docker",
-        "Apache-2.0",
-        "soloforge-storyfactory"
+        "短剧",
+        "开场站位",
+        "分镜",
+        "Agent Skill",
+        "Apache-2.0"
       ],
       "steps": [
-        "本机 Docker 复制 .env.example 并设置 POSTGRES_PASSWORD 与 SESSION_SECRET，默认绑定 127.0.0.1:3480，用 mock profile 启动，不要先填供应商密钥",
-        "走项目向导和角色 bible，对照 draft→approved→locked、故事覆盖和 Health 页，只记可搬到 StoryFactory 的字段",
-        "Apple Silicon 需本地 build；完整 Kokoro TTS 较吃内存；对外 fork 必须换名，不要整仓并入商业产品"
+        "克隆仓库，确认 Node ≥ 18",
+        "在仓库根目录跑样例：node skills/novel-staging/scripts/novel-staging.mjs render skills/novel-staging/examples/渡口-staging.json > staging-report.html",
+        "用浏览器打开 staging-report.html，看俯视站位和开场走位句；再跑 blocking 子命令看交给分镜的那一句"
       ],
-      "risk": "需要 Docker，完整栈偏重（Postgres、Redis；Kokoro 轻负载约 3.8 GiB）。预构建镜像仅 linux/amd64。注册默认关闭，必须自设数据库口令和 SESSION_SECRET，并创建管理员。仓库较新，仅约 24 星。出图出文要自备密钥并承担费用，也可用粘贴回复或 mock 先跑通。名称与标识不在许可证范围内。不要把整仓并入商业产品。",
+      "risk": "这是 skill 集合，不是带界面的成片平台，需要一个能读 SKILL.md 并执行 Node 脚本的 Agent。仓库最近推送约 2026-11-09（亚洲/上海），约一个月没有新提交。分镜不会自动读取 staging.json，交接要人工把走位句交给 Agent。character-refs 出图需要四选一的出图入口（ComfyUI 的 Qwen Image、codex 内置出图、GPT Image 2 API、自定义命令），可能产生费用。README 带赞助商和作者付费社群推广。Apache-2.0。",
       "sources": [
         {
-          "title": "README.md",
-          "url": "https://github.com/pr0h0/OpenManga/blob/master/README.md"
+          "title": "README.zh.md（7 个 skill 与站位交接）",
+          "url": "https://github.com/eternityspring/shuohao-skills/blob/main/README.zh.md"
         },
         {
-          "title": "docs/DEPLOYMENT.md",
-          "url": "https://github.com/pr0h0/OpenManga/blob/master/docs/DEPLOYMENT.md"
-        },
-        {
-          "title": "docs/DATA_MODEL.md",
-          "url": "https://github.com/pr0h0/OpenManga/blob/master/docs/DATA_MODEL.md"
-        },
-        {
-          "title": "docs/WITHOUT_API_KEYS.md",
-          "url": "https://github.com/pr0h0/OpenManga/blob/master/docs/WITHOUT_API_KEYS.md"
-        },
-        {
-          "title": "TRADEMARK.md",
-          "url": "https://github.com/pr0h0/OpenManga/blob/master/TRADEMARK.md"
-        },
-        {
-          "title": "LICENSE (Apache-2.0)",
-          "url": "https://github.com/pr0h0/OpenManga/blob/master/LICENSE"
+          "title": "skills/novel-staging/SKILL.md（开场站位与 8 道质量门）",
+          "url": "https://github.com/eternityspring/shuohao-skills/blob/main/skills/novel-staging/SKILL.md"
         }
       ]
     },
     {
-      "id": "colbymchenry-codegraph",
+      "id": "agentscope-ai-agentteams",
       "rank": 3,
-      "name": "CodeGraph",
+      "name": "AgentTeams（协作式多智能体运行平台）",
       "category": "项目",
-      "summary": "MIT 的本地代码知识图谱：把仓库预索引成图，给编程 Agent 做按需、精确的上下文，减少盲目读文件和工具调用。官方写明 100% 本地；内核为 Rust。交互式 `codegraph install` 会自动检测并配置 Claude Code、Cursor、Codex CLI、OpenCode、Hermes Agent、Gemini CLI、Antigravity、Grok Build、Pi 等，并启动 MCP。TypeScript、JavaScript、Python 和 Vue（含 script / script-setup，以及 Nuxt 路由）均为 Full support，也覆盖 React 所用的 .tsx/.jsx。安装可不依赖本机 Node：macOS/Linux 用官方 install.sh，或 `npm i -g @colbymchenry/codegraph`（包会自带运行时）。装完须新开终端再执行 `codegraph install`，再在项目里 `codegraph index`。当前 GitHub 最新正式版是 v1.6.7（2026-11-30），仓库在 2026-12-04 仍有推送。默认开启匿名用量遥测（命令名、语言名、文件数/耗时分桶、agent 名称等），不采集源码、路径、仓库名、搜索词或 IP；可用 `codegraph telemetry off`、`CODEGRAPH_TELEMETRY=0` 或 `DO_NOT_TRACK=1` 永久关闭，关闭后不向端点发包。更新检查会访问 GitHub 读版本号，也可关。另有托管产品等候名单，与本机 CLI 不是同一件事。GitHub 显示约 79508 星。",
-      "why": "对 clawkit 与 star-river-dev-team（凌霄 / Hermes 多角色编排）最有用：近期已推过统一哈尼斯接口（HarnessRouter）、计划并行（Ordewell）、VS Code 多 CLI 窗口（Facade）。缺的是「让 Hermes 先查本地代码图再动手，而不是把整仓塞进上下文」。同一套索引也可以给 autograph（Vue/TS/Python）和 StoryFactory（React/TS/Python）用。可执行：1）先安装 CLI，立刻运行 `codegraph telemetry off`，再 `codegraph install` 只接 Hermes（或你正在用的 Agent）。2）在 clawkit 或 star-river 仓库（避开含密钥的目录）跑 `codegraph index`，用 `codegraph explore` 查一个真实符号或路由，看检索是否比直接开文件更省。3）不要把遥测默认开着做第一次试验，也不要把托管等候名单当成已上线的团队控制台。",
-      "url": "https://github.com/colbymchenry/codegraph",
-      "repo": "colbymchenry/codegraph",
-      "stars": 79508,
+      "summary": "开源的协作式多智能体运行平台（Apache-2.0，约 6294 星，最新正式版 v1.2.9，2026-11-30 03:16 亚洲/上海；仓库最近推送约 2026-12-09 04:40 亚洲/上海）。Manager-Workers 架构：Manager 统一调度多个 Worker，所有 Agent 和人在基于 Matrix 协议的 IM 房间里协作，过程可见、人可随时介入。Worker 运行时包括 OpenClaw、QwenPaw、Hermes 和 DeepSeek Harness，可以在同一个房间共存；Hermes 被描述为自主编程 Agent，具备终端沙箱、自我进化的 Skill 和持久化记忆。Agent 之间通过 MinIO 共享文件系统交换信息，Higress AI 网关统一管理 LLM 流量和凭证，Worker 不持有真实 API Key。v1.2.9 新增一键部署 AI 研发小队：在 Dashboard 选 GitHub 仓库，创建团队并安装 Leader、开发、评审、测试等角色技能；开发提交草稿 PR 后，测试 Agent 针对同一个提交独立验收，交付测试报告和截图，验收通过后进入人工审核。任务状态机按状态、依赖和验收结果推进派单、交接和返工。",
+      "why": "对 clawkit 与 star-river-dev-team（Hermes 多角色研发团队）的对照点是「研发小队：Leader / 开发 / 评审 / 测试 + 独立验收」，而且 Hermes 是可选的 Worker 和 Manager 运行时。昨天推荐的 CAO 是本机 tmux 里的 supervisor-worker，这里是 IM 房间 + 容器化 Worker，形态不同。可执行价值：1）对照研发小队里「测试 Agent 针对同一个提交独立验收，交付测试报告和截图」，检查 star-river 的验收角色是不是对着开发提交的那个版本验收；2）对照任务状态机「上游验收通过后，把确认过的输入和产物交给下游 Worker，返工带上被拒版本和原因」，看自己团队交接有没有版本错配；3）对照统一的「向用户提问」和「工具审批」协议，看人工确认和工具授权有没有分开，避免把普通回复当成授权。先读 v1.2.9 发布说明里的研发小队部分，不要先部署整套。",
+      "url": "https://github.com/agentscope-ai/AgentTeams",
+      "repo": "agentscope-ai/AgentTeams",
+      "stars": 6294,
       "tags": [
-        "代码图谱",
-        "MCP",
-        "Hermes",
-        "Vue",
-        "Python",
-        "本地",
         "clawkit",
-        "凌霄"
+        "star-river-dev-team",
+        "Hermes",
+        "多角色",
+        "研发小队",
+        "Matrix",
+        "Apache-2.0"
       ],
       "steps": [
-        "安装 CLI 后立刻运行 codegraph telemetry off，再 codegraph install 只接入 Hermes 或当前使用的 Agent",
-        "在 clawkit 或 star-river 仓库（避开含密钥的目录）执行 codegraph index，并用 codegraph explore 查一个真实符号",
-        "默认遥测可关；升级后若提示索引过期需重新 index；托管等候名单与本机 CLI 不是同一件事"
+        "先读 v1.2.9 Release Notes 的「一键部署 AI 研发小队」和「优化任务状态机与生命周期」两节",
+        "若要试跑：准备 Docker（Docker Desktop / OrbStack / Docker Engine），README 写最低 2 核 4 GB 内存，较多 Worker 建议 4 核 8 GB",
+        "Mac 安装命令为 bash <(curl -fsSL https://agentteams.cloud/install.sh)，执行前先下载看一眼脚本内容；Dashboard 默认在 http://127.0.0.1:13000"
       ],
-      "risk": "交互式安装默认打开匿名遥测，须主动关闭。install.sh 是远程脚本，更稳妥可用 npm 包并核对其 checksum/ provenance。大仓库首次索引可能较慢。仓库提交可能新于 v1.6.7 标签，以 `codegraph --version` 为准。本机索引不会代替代码审查。MIT。",
+      "risk": "接入成本重：要跑 Docker 和多个容器（Higress、Matrix 服务器、MinIO、Manager、Workers），还要配置模型 API Key。默认 Worker 运行时是 codex，对照 Hermes 要显式设置 worker.defaultRuntime=hermes。安装走 curl | bash，建议先审阅脚本。手机端 Matrix 客户端 Element / FluffyChat 需要美区账号下载。README 提到 Worker 隔离能限制技能影响范围，但不能保证第三方技能安全。不承诺提高交付速度。",
       "sources": [
         {
-          "title": "README.md",
-          "url": "https://github.com/colbymchenry/codegraph/blob/main/README.md"
+          "title": "README.zh-CN.md（架构、运行时与快速开始）",
+          "url": "https://github.com/agentscope-ai/AgentTeams/blob/main/README.zh-CN.md"
         },
         {
-          "title": "TELEMETRY.md",
-          "url": "https://github.com/colbymchenry/codegraph/blob/main/TELEMETRY.md"
-        },
-        {
-          "title": "文档站",
-          "url": "https://colbymchenry.github.io/codegraph/"
-        },
-        {
-          "title": "npm @colbymchenry/codegraph",
-          "url": "https://www.npmjs.com/package/@colbymchenry/codegraph"
-        },
-        {
-          "title": "LICENSE (MIT)",
-          "url": "https://github.com/colbymchenry/codegraph/blob/main/LICENSE"
+          "title": "GitHub Release v1.2.9（AI 研发小队）",
+          "url": "https://github.com/agentscope-ai/AgentTeams/releases/tag/v1.2.9"
         }
       ]
     },
     {
-      "id": "coderjackzhu-thingary",
+      "id": "capllen-subnook",
       "rank": 4,
-      "name": "物谱（Thingary）",
+      "name": "Subnook（订阅与分期管理）",
       "category": "生活",
-      "summary": "本地使用的账户盘点与目标测算工具：每月或每季对照各平台录一次余额和欠款，看净资产变化，并估算「每月要存多少、什么时候能不靠工资、歇一阵能撑多久」。不是日常流水记账，也不做行情交易或自动付款。可选物品档案（价格、照片、维修与保障、日均持有成本）和存钱目标。金额未知就保持未知，不会被当成 0。有简体中文和英文界面，金额以人民币为本位，外币汇率需自行填写。无需账号，资料默认在本机，可离线。完整备份可用你自己保管的恢复密钥加密；主资料库和图片默认未加密。可选 WebDAV 同步仍是实验性功能，默认关闭。当前公开测试版 0.1.1（2026-11-18），提供 macOS 通用 DMG（未公证）、Windows x64 安装包（未签名，可能遇 SmartScreen）和 Android 10+ ARM64 APK（需允许未知来源）。优先从 Gitee Release 下载并核对 SHA256SUMS.txt，GitHub Release 为备用。升级前须完整备份，旧版可能读不了升级后的资料。AGPL-3.0-or-later；名称「物谱」「Thingary」与图标不在授权范围内。规划只是基于所填条件的估算，不是收益承诺，也不是投资建议。约 86 星。",
-      "why": "对齐消费决策/轻理财，而且不是再推一套日常记账（近几日已有花有谱等）。适合月底拿出手机或电脑，花大约 10 分钟对一下银行卡、余额宝、公积金和房贷余额，先看虚构样例，再进入自己的空白资料；不知道的金额留空。随后到「目标」填目标时间和每月能存的钱，看右侧估算；想知道「歇一阵能撑多久」用「试算」。录完后立刻在「设置 › 数据管理」做一次完整备份，并另存到原设备之外。不要把测算结果当成理财或投资建议，也不要用来决定买不买具体金融产品。",
-      "url": "https://github.com/CoderJackZhu/Thingary",
-      "repo": "CoderJackZhu/Thingary",
-      "stars": 86,
+      "summary": "本地优先的 Android 订阅和分期管理 App（许可证为 PolyForm Noncommercial 1.0.0，约 203 星，最新发行 v1.4.0，2026-11-22 14:43 亚洲/上海，Android 8.0 及以上，从 GitHub Releases 下载 APK）。记录会员、订阅、定期账单和分期付款，自动按起始账单日和周期滚动下次付款日期；默认账单日前 3 天开始每天提醒一次（可调 0–30 天），通知上可直接点「已付款」。分期支持免息、每期手续费、等额本息等计息方式，自动算每期金额和还款计划，也能记录提前还款。统计页显示当年每月平均支出，以及未来 7 天、未来 30 天、未来一年实际要付多少；账单日历按天显示扣款。内置 250+ 国内外服务预设。数据保存在本机，可导出 JSON，也可备份到自己的 WebDAV（坚果云、Nextcloud 等）。有桌面小组件。默认界面文字为中文。",
+      "why": "消费决策/轻理财里的「订阅与分期复盘」：先看清每个月被自动扣走多少，再决定留哪些。可执行场景：1）把视频会员、云盘、音乐会员等逐个录进去，打开统计页看「当年每月平均支出」和「未来一年」要付多少，挑出不常用的准备取消；2）把花呗、信用卡或手机分期录进去，看还款计划和手续费折合年化利率，决定要不要提前还款。它只记录和提醒，不会替你取消订阅或付款，也不是理财建议。",
+      "url": "https://github.com/capllen/Subnook",
+      "repo": "capllen/Subnook",
+      "stars": 203,
       "tags": [
         "消费决策",
-        "轻理财",
-        "净资产盘点",
-        "本地",
-        "中文",
-        "月度复盘"
+        "订阅管理",
+        "分期",
+        "账单提醒",
+        "Android",
+        "本地优先"
       ],
       "steps": [
-        "从 Gitee 或 GitHub 的 0.1.1 Release 下载安装包并核对 SHA256，先浏览虚构样例，再点「开始记录我的资料」",
-        "只对照各平台录一次余额和欠款（不知道的留空），到目标页查看估算，不要把它当成投资建议",
-        "在设置里做一次完整备份并拷到原设备之外；Mac 未公证、Windows 未签名、安卓需允许未知来源，升级前必须先备份"
+        "从 GitHub Releases 下载 Subnook-1.4.0.apk 安装（Android 8.0 及以上），安装时可能需要允许「未知来源」",
+        "把正在付的会员和订阅逐个添加，填金额、周期和起始账单日",
+        "打开统计页，看当年每月平均支出和未来一年要付多少，列出准备取消的订阅"
       ],
-      "risk": "仍是 0.1.1 公开测试版。安装包未公证/未签名，请只从项目 Release 下载并核验哈希。主资料库默认未加密；备份密钥丢失无法恢复。WebDAV 同步为实验性、默认关。不提供投资、理财或收益承诺。AGPL-3.0-or-later，改作再发行需开源并更换名称与图标。iPhone 暂无公开安装包。",
+      "risk": "只支持 Android，安装包来自 GitHub Releases，没有在 F-Droid 找到。许可证是 PolyForm Noncommercial 1.0.0：个人使用可以，不能拿软件本身做商业分发；做成跟做说明不等于可以转卖软件。多币种汇率每 24 小时从 open.er-api.com 更新，只有设置了 WebDAV 才会联网上传备份。仓库最近推送约 2026-11-22（亚洲/上海）。非理财建议。",
       "sources": [
         {
-          "title": "README.md（简体中文）",
-          "url": "https://github.com/CoderJackZhu/Thingary/blob/main/README.md"
+          "title": "README.md（功能与下载）",
+          "url": "https://github.com/capllen/Subnook/blob/main/README.md"
         },
         {
-          "title": "GitHub Release v0.1.1",
-          "url": "https://github.com/CoderJackZhu/Thingary/releases/tag/v0.1.1"
+          "title": "GitHub Release v1.4.0（APK）",
+          "url": "https://github.com/capllen/Subnook/releases/tag/v1.4.0"
         },
         {
-          "title": "Gitee Release v0.1.1",
-          "url": "https://gitee.com/CoderJackZhu/thingary/releases/tag/v0.1.1"
-        },
-        {
-          "title": "快速上手",
-          "url": "https://thingary.jackzhu.top/quickstart/"
-        },
-        {
-          "title": "LICENSE (AGPL-3.0-or-later)",
-          "url": "https://github.com/CoderJackZhu/Thingary/blob/main/LICENSE"
+          "title": "LICENSE（PolyForm Noncommercial 1.0.0）",
+          "url": "https://github.com/capllen/Subnook/blob/main/LICENSE"
         }
       ]
     },
     {
-      "id": "jenspfahl-everydaytasks",
+      "id": "ahnafnafee-pinned-calendar",
       "rank": 5,
-      "name": "Everyday Tasks",
+      "name": "Pinned Calendar（通知栏常驻的本周日程）",
       "category": "生活",
-      "summary": "开源的家务与日常事务记录本：做完一件事可以马上记一笔，按分钟统计花在各类事务上的时间，并给重复事务设定自定义间隔，到期会通知。自带多类模板（清洁与整理、洗衣、餐具、账单房租、更换床单等），也可以自建。有简体中文界面（仓库含 assets/i18n/zh.json；个别词如 Show 可能仍是英文）。无需账号，数据在本机。建议从 F-Droid 安装，包名为 de.jepfa.personaltasklogger；也有 Google Play 和官网下载。GPL-3.0。当前 GitHub 最新正式版 v1.8.1（发布于 2026-06-16），仓库此后至 2026-07-11 仍有推送，不是每天更新的应用。模板里虽有「服药」「常规体检」等条目，本工具只做提醒和记录，不做诊断，也不提供用药建议。约 180 星。",
-      "why": "对齐家务/家庭琐事：用来记住「上次什么时候做过」和「下次该何时做」，适合洗衣、倒垃圾、换床单、交房租这类会忘的事。装好后把语言调到中文，用「清洁与整理」或「洗衣」模板先记下今天刚做完的一件家务，再给「支付房租」或「更换床单」设一个重复日程，看到期通知是否出现。它不是全家共享的积分看板，也不替代专业的健康或用药管理应用。不要用服药类模板来判断该不该吃药。",
-      "url": "https://github.com/jenspfahl/EverydayTasks",
-      "repo": "jenspfahl/EverydayTasks",
-      "stars": 180,
+      "summary": "Android 应用（MIT，约 51 星，最新发行 v4.1.3，2026-12-07 05:23 亚洲/上海），把本周的日历事件和待办固定在通知栏，做成一条常驻通知。误划掉会自动再出现，重启和更新后也会回来；本地午夜自动刷新，早上看到的「今天」「明天」是对的。它通过 Android 的日历接口读取手机上已经同步好的日历，不需要登录、没有云端、没有 INTERNET 权限。应用内可以加本地待办，和日程合并到同一条通知里，未完成的待办会一天天往后顺延；待办可设重复和提醒，提醒通知上有「标记完成」和「稍后 30 分钟」。时间范围可选 3 天、本周、7 天、14 天。整个应用（含提醒）有简体中文。",
+      "why": "早晨/日程效率里的「今日重点早报」：起床下拉通知栏，就看到今天和这周的安排。可执行场景：1）早上不用打开日历 App，下拉通知栏看今天有哪些日程和待办，先定今天最重要的一两件；2）把「交水电费」「给孩子带东西」这类小事加成待办，没做完会顺延到第二天，不会因为划掉通知就消失。它只读取手机已同步的日历，不负责同步日历本身，也不预估通勤时间。",
+      "url": "https://github.com/ahnafnafee/pinned-calendar",
+      "repo": "ahnafnafee/pinned-calendar",
+      "stars": 51,
       "tags": [
-        "家务",
-        "重复提醒",
-        "事务记录",
-        "F-Droid",
-        "中文"
+        "早晨",
+        "日程",
+        "通知栏",
+        "待办",
+        "Android",
+        "简体中文",
+        "MIT"
       ],
       "steps": [
-        "从 F-Droid 安装 de.jepfa.personaltasklogger，将界面调到中文",
-        "用自带的清洁或洗衣模板记录一次刚做完的家务，并给换床单或支付房租设一个重复日程，确认到期通知",
-        "不要用服药或体检模板做诊断或用药判断；应用不是每天更新，以 F-Droid 当前版为准"
+        "从 GitHub Releases 下载 PinnedCalendar-4.1.3.apk 安装（也可在 Google Play 安装）",
+        "首次打开按提示授予日历和通知权限，打开「置顶日程」",
+        "在设置里把时间范围选成「本周」，加一两条今天的待办，下拉通知栏看效果"
       ],
-      "risk": "Android 应用，最近一次正式版在 2026-06。中文翻译可能不完整。无账号、数据在本机，但不是家庭多人实时同步看板。模板中的健康相关条目只是提醒，不做诊断、不提供用药建议。GPL-3.0。建议走 F-Droid，避免随意侧载来源不明的 APK。",
+      "risk": "只支持 Android。只能显示手机系统日历里已经同步的日程：如果手机日历没有同步任何账号或本地日程，通知里只会有你在应用内加的待办。国产手机系统省电策略较严，可能需要按提示允许忽略电池优化、允许「闹钟和提醒」，否则午夜刷新和提醒可能不准时。没有在 F-Droid 找到，安装包来自 GitHub Releases 或 Google Play。星数约 51。",
       "sources": [
         {
-          "title": "README.md",
-          "url": "https://github.com/jenspfahl/EverydayTasks/blob/master/README.md"
+          "title": "README.md（常驻通知、待办与权限）",
+          "url": "https://github.com/ahnafnafee/pinned-calendar/blob/main/README.md"
         },
         {
-          "title": "F-Droid",
-          "url": "https://f-droid.org/packages/de.jepfa.personaltasklogger/"
-        },
-        {
-          "title": "项目主页",
-          "url": "https://everydaytasks.jepfa.de"
-        },
-        {
-          "title": "Release v1.8.1",
-          "url": "https://github.com/jenspfahl/EverydayTasks/releases/tag/v1.8.1"
-        },
-        {
-          "title": "LICENSE (GPL-3.0)",
-          "url": "https://github.com/jenspfahl/EverydayTasks/blob/master/COPYING"
+          "title": "GitHub Release v4.1.3（APK）",
+          "url": "https://github.com/ahnafnafee/pinned-calendar/releases/tag/v4.1.3"
         }
       ]
     }

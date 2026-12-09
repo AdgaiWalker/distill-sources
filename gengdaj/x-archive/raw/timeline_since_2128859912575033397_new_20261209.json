@@ -1,0 +1,2182 @@
+{
+  "data": [
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130480047156846905",
+      "created_at": "2026-12-09T01:50:00.000Z",
+      "edit_history_tweet_ids": [
+        "2130480048079552902"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "description": "Zero-Shot Classification model with 2B parameters. Download, explore files and run it on Hugging Face.",
+            "display_url": "huggingface.co/omlab/VLX-Deci…",
+            "end": 48,
+            "expanded_url": "https://huggingface.co/omlab/VLX-Decide-1.0-2B",
+            "images": [
+              {
+                "height": 648,
+                "url": "https://pbs.twimg.com/news_img/2130317170261512192/u2kRSdr_?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130317170261512192/u2kRSdr_?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 25,
+            "status": 200,
+            "title": "omlab/VLX-Decide-1.0-2B · Hugging Face",
+            "unwound_url": "https://huggingface.co/omlab/VLX-Decide-1.0-2B",
+            "url": "https://t.co/h6FmHHgixP"
+          },
+          {
+            "description": "Zero-Shot Classification model with 26B parameters. Download, explore files and run it on Hugging Face.",
+            "display_url": "huggingface.co/omlab/VLX-Deci…",
+            "end": 80,
+            "expanded_url": "https://huggingface.co/omlab/VLX-Decide-1.0-27B",
+            "images": [
+              {
+                "height": 648,
+                "url": "https://pbs.twimg.com/news_img/2130317167606513664/xaVw7HXW?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2130317167606513664/xaVw7HXW?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 57,
+            "status": 200,
+            "title": "omlab/VLX-Decide-1.0-27B · Hugging Face",
+            "unwound_url": "https://huggingface.co/omlab/VLX-Decide-1.0-27B",
+            "url": "https://t.co/0wmqKbeoPA"
+          }
+        ]
+      },
+      "id": "2130480048079552902",
+      "in_reply_to_user_id": "1897545708770840576",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 144,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130480047156846905",
+          "type": "replied_to"
+        }
+      ],
+      "text": "HuggingFace 开源权重：\n2B 端侧版：https://t.co/h6FmHHgixP\n27B 满血版：https://t.co/0wmqKbeoPA",
+      "url": "https://x.com/gengdaJ/status/2130480048079552902"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "13_2130317251110940672"
+        ]
+      },
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130480047156846905",
+      "created_at": "2026-12-09T01:50:00.000Z",
+      "edit_history_tweet_ids": [
+        "2130480047156846905"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/9cruV1evy3",
+            "end": 166,
+            "expanded_url": "https://x.com/gengdaJ/status/2130480047156846905/video/1",
+            "media_key": "13_2130317251110940672",
+            "start": 143,
+            "url": "https://t.co/9cruV1evy3"
+          },
+          {
+            "display_url": "x.com/OmAI_lab/statu…",
+            "end": 190,
+            "expanded_url": "https://twitter.com/OmAI_lab/status/2130316469560852683",
+            "start": 167,
+            "url": "https://t.co/uJNP2mb9vW"
+          }
+        ]
+      },
+      "id": "2130480047156846905",
+      "lang": "zh",
+      "note_tweet": {
+        "entities": {
+          "mentions": [
+            {
+              "end": 214,
+              "id": "1844182002276388864",
+              "start": 205,
+              "username": "OmAI_lab"
+            }
+          ]
+        },
+        "text": "离谱🫪具身智能时代已经来了吗？Hugging Face出现了一个比硅谷 Jev 更聪明的极速决策模型，直接拔掉网线塞进机器狗里离线驱动！\n\n前阵子爆火的 Jev 开创了“不写字直接打分”的决策模式，但完全闭源在云端，根本没法进入具身智能场景——工厂车间、医院、救人现场、大街小巷。。。\n\n但决策模型对具身智能场景非常重要——影响机器在现实中的及时判断，直接关联任务的成功率，任务失败与否又直接作用于个人。\n\n而@OmAI_lab开源的这颗硬核炸弹—— VLX-Decide（2B和27B两个版本），直接把决策能力塞进离线具身大脑在端侧运行！！！\n\n三个最关键的突破：\n\n1、让机器真正看懂三维物理空间：原版 Jev 主打纯软件文本，考机器人选路只有 50 分出头；而VLX-Decide 仅 2B 的轻量版就干到了 88.7 分，而且同样能放电脑里给 Agent 判断调工具（When2Call），准确率高达 94.2%。\n\n2、2B 参数就能离线运行：无需联网、零云端 Token 费，直接装进机器狗或无人机本地芯片就能跑，即使进地下车库没信号、去户外断网，照样不到 0.1 秒就能实现决策。\n\n3、硬核多模态老兵出品：背后是 CMU 博士赵天成带队的 OmAI Lab（GitHub 近 1.5 万 Star），之前 6000+ Star 的爆款 VLM-R1 和并入 HuggingFace 官方 transformers 库的 OmDet 全是他们做的。\n\n为了让大家一眼看懂这个模型有多猛，请看机器狗遇上急倒大货车，装上VLX-Decide的前后对比👇\n\n第一遍传统大模型还在后台思考憋分析，2000 毫秒没想完就被撞散架；倒回同一刻换上 VLX-Decide，不写字直接给左拐（0.91）、急停（0.04）、右绕（0.05），打完分，97 毫秒左拐切上人行道，救回小命！\n\n现在是软件革命时代，接着就是具身智能时代、机器人时代，有了技术的革新，确实能减少很多生活和工作事故的发生，科技改变世界！\n\nVLX-Decide 开源地址我放评论区啦～🔗"
+      },
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 356,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130316469560852683",
+          "type": "quoted"
+        }
+      ],
+      "text": "离谱🫪具身智能时代已经来了吗？Hugging Face出现了一个比硅谷 Jev 更聪明的极速决策模型，直接拔掉网线塞进机器狗里离线驱动！\n\n前阵子爆火的 Jev 开创了“不写字直接打分”的决策模式，但完全闭源在云端，根本没法进入具身智能场景——工厂车间、医院、救人现场、大街小巷。。。 https://t.co/9cruV1evy3 https://t.co/uJNP2mb9vW",
+      "url": "https://x.com/gengdaJ/status/2130480047156846905"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130316359884296468",
+      "created_at": "2026-12-08T14:59:34.000Z",
+      "edit_history_tweet_ids": [
+        "2130316359884296468"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1524764097841094660",
+            "start": 3,
+            "username": "notjazii"
+          }
+        ]
+      },
+      "id": "2130316359884296468",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 124,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 40
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130273939939315996",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @notjazii: Opus Next (5.6): murmuration of stone animation\n\neverything you see was made with pure code by routed opus model. no external…",
+      "url": "https://x.com/gengdaJ/status/2130316359884296468"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130302015502958905",
+      "created_at": "2026-12-08T14:02:34.000Z",
+      "edit_history_tweet_ids": [
+        "2130302015502958905"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1213745322410725377",
+            "start": 3,
+            "username": "axultan"
+          }
+        ]
+      },
+      "id": "2130302015502958905",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 109,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 291
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130282653769490548",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @axultan: This really looks like a solid blockbuster scene to me. \n\nHiggsfield HappyWan is genuinely very straightforward to prompt. htt…",
+      "url": "https://x.com/gengdaJ/status/2130302015502958905"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130301533929472359",
+      "created_at": "2026-12-08T14:00:39.000Z",
+      "edit_history_tweet_ids": [
+        "2130301533929472359"
+      ],
+      "id": "2130301533929472359",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "最近实践了好久，分享一下我用的最丝滑的多Agent协作流程。\n\n先说说几个模型的优缺点。\n\nGemini 4 Neon Extra high+土豆姐10000×提示词在任何领域“开疆拓土”都非常丝滑，而不像Claude和GPT被做了太多约束，束手束脚不敢发挥。\n\nGemini 4 Carbon 开创性比Neon略差一些，但是完成任何的精准度会高一些，整体感觉和Opus5.5差不多，严谨性强一些的任务只有AGY订阅的朋友，就用Carbon。\n\nGPT Astra6.2依旧说不出来人话，所以绝对不能让它主控，要不然作为控制者的普通人类就完蛋了，但是Astra非常适合当审核代码的角色，可以吹毛求疵挑出一大堆极限情况的毛病，在支付环节非常有用。\n\nGPT Terra6.1 /fast 控制原生Computer Use特别爽，操作iPhone镜像速度很快，感兴趣的朋友可以试试，大部分任务就能胜任。\n\nClaude Fable5.2依旧是最均衡、最有智慧的大脑。能够同时驾驭脱缰野马般的Neon和死板但智商高的Astra，非常适合当中控大脑。\n\nClaude Opus5.5相对性价比更方面更加均衡。有Claude订阅，最推荐用这个处理各种综合任务，我的开发主力是Opus5.5。\n\n所以我一般的开发方案是：\n在Claude Code桌面端（调用另外两家CLI）：Fable5.2和Neon探讨方案，Opus5.5执行+Astra审核。\n\n在AGY桌面端：Neon制作方案，Carbon执行+Astra审核。这个是在用完Claude订阅的情况下的备用方案。。。\n\n正常的话，我还是用Antigravity桌面端多一些（我两个Ultra订阅），加上今天刚更新分支功能和/btw，用好这些，体验也不比Claude Code差。"
+      },
+      "public_metrics": {
+        "bookmark_count": 151,
+        "impression_count": 10383,
+        "like_count": 108,
+        "quote_count": 0,
+        "reply_count": 8,
+        "retweet_count": 6
+      },
+      "text": "最近实践了好久，分享一下我用的最丝滑的多Agent协作流程。\n\n先说说几个模型的优缺点。\n\nGemini 4 Neon Extra high+土豆姐10000×提示词在任何领域“开疆拓土”都非常丝滑，而不像Claude和GPT被做了太多约束，束手束脚不敢发挥。\n\nGemini 4 Carbon",
+      "url": "https://x.com/gengdaJ/status/2130301533929472359"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130293233192493246",
+      "created_at": "2026-12-08T13:27:40.000Z",
+      "edit_history_tweet_ids": [
+        "2130293233192493246"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 17,
+            "id": "2042947172350468096",
+            "start": 3,
+            "username": "adilinthewild"
+          }
+        ]
+      },
+      "id": "2130293233192493246",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 118,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 306
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130272031354847465",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @adilinthewild: This rooster fight took me 5 hours and 73 failed attempts to make with Higgsfield HappyWan  \n\nSometimes it gets ridiculo…",
+      "url": "https://x.com/gengdaJ/status/2130293233192493246"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129747218160582854",
+      "created_at": "2026-12-08T08:17:48.000Z",
+      "edit_history_tweet_ids": [
+        "2130215251736231944"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1570859054322577408",
+            "start": 0,
+            "username": "geesehowardt7"
+          }
+        ]
+      },
+      "id": "2130215251736231944",
+      "in_reply_to_user_id": "1570859054322577408",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 27,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130208370808463715",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@geesehowardt7 所以他们是卖课的，你和他们一样吗",
+      "url": "https://x.com/gengdaJ/status/2130215251736231944"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129747218160582854",
+      "created_at": "2026-12-08T07:46:31.000Z",
+      "edit_history_tweet_ids": [
+        "2130207380650774619"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 14,
+            "id": "1570859054322577408",
+            "start": 0,
+            "username": "geesehowardt7"
+          }
+        ]
+      },
+      "id": "2130207380650774619",
+      "in_reply_to_user_id": "1570859054322577408",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 292,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130204745780560261",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@geesehowardt7 肯定不行啊。你都没让Agent跑通过就开始写脚本，不就等于一个项目没做成功就开始卖课？",
+      "url": "https://x.com/gengdaJ/status/2130207380650774619"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130201328718942673",
+      "created_at": "2026-12-08T07:22:28.000Z",
+      "edit_history_tweet_ids": [
+        "2130201328718942673"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "2832427459",
+            "start": 3,
+            "username": "poteto"
+          }
+        ]
+      },
+      "id": "2130201328718942673",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 97,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 1076
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130046873268334977",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @poteto: here's the last thing i'll say about \"software factory\" - a term that has been so semantically diffused to become a meaningless…",
+      "url": "https://x.com/gengdaJ/status/2130201328718942673"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130119428226568567",
+      "created_at": "2026-12-08T04:11:44.000Z",
+      "edit_history_tweet_ids": [
+        "2130153327233315256"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 8,
+            "id": "1869683226178146304",
+            "start": 0,
+            "username": "Saccc_c"
+          }
+        ]
+      },
+      "id": "2130153327233315256",
+      "in_reply_to_user_id": "1869683226178146304",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 525,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130119428226568567",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Saccc_c 学废了",
+      "url": "https://x.com/gengdaJ/status/2130153327233315256"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130008191815864408",
+      "created_at": "2026-12-08T04:03:38.000Z",
+      "edit_history_tweet_ids": [
+        "2130151290890318021"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "1939084397044740096",
+            "start": 0,
+            "username": "shengkunye"
+          },
+          {
+            "end": 23,
+            "id": "2014504062797152256",
+            "start": 12,
+            "username": "typesafeai"
+          }
+        ]
+      },
+      "id": "2130151290890318021",
+      "in_reply_to_user_id": "1939084397044740096",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 181,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2130008191815864408",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@shengkunye @typesafeai Crazyyyy! Try it now!",
+      "url": "https://x.com/gengdaJ/status/2130151290890318021"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130123235329282392",
+      "created_at": "2026-12-08T02:12:09.000Z",
+      "edit_history_tweet_ids": [
+        "2130123235329282392"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "34713362",
+            "start": 3,
+            "username": "business"
+          }
+        ],
+        "urls": [
+          {
+            "description": "Higgsfield Inc. is preparing to close new funding that would value the artificial intelligence video startup at about $15 billion, according to people familiar with the matter, almost tripling its valuation in four months.",
+            "display_url": "bloomberg.com/news/articles/…",
+            "end": 109,
+            "expanded_url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation?taid=6b16c67701c9f80001b739bf&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter",
+            "images": [
+              {
+                "height": 800,
+                "url": "https://pbs.twimg.com/news_img/2129950357182656512/eSoJjcnZ?format=jpg&name=orig",
+                "width": 1200
+              },
+              {
+                "height": 150,
+                "url": "https://pbs.twimg.com/news_img/2129950357182656512/eSoJjcnZ?format=jpg&name=150x150",
+                "width": 150
+              }
+            ],
+            "start": 86,
+            "status": 200,
+            "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
+            "unwound_url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation?taid=6b16c67701c9f80001b739bf&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter",
+            "url": "https://t.co/9v4e4lGv2x"
+          }
+        ]
+      },
+      "id": "2130123235329282392",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 115,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 122
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129950354708013439",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @business: AI video startup Higgsfield raises new money at a $15 billion valuation https://t.co/9v4e4lGv2x",
+      "url": "https://x.com/gengdaJ/status/2130123235329282392"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2130123215594999846",
+      "created_at": "2026-12-08T02:12:05.000Z",
+      "edit_history_tweet_ids": [
+        "2130123215594999846"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "2028490833172090881",
+            "start": 3,
+            "username": "KalshiAI"
+          }
+        ]
+      },
+      "id": "2130123215594999846",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 114,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 144
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129925321113649393",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @KalshiAI: JUST IN: AI video startup Higgsfield is closing in on a deal that would stretch its $400M Series B past $1.5B and value the c…",
+      "url": "https://x.com/gengdaJ/status/2130123215594999846"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129961011318825453",
+      "created_at": "2026-12-07T17:17:25.000Z",
+      "edit_history_tweet_ids": [
+        "2129988662427607109"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1339460127691218945",
+            "start": 0,
+            "username": "Scenario_gg"
+          }
+        ]
+      },
+      "id": "2129988662427607109",
+      "in_reply_to_user_id": "1339460127691218945",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 439,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129961011318825453",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Scenario_gg great!",
+      "url": "https://x.com/gengdaJ/status/2129988662427607109"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129925380928917804",
+      "created_at": "2026-12-07T13:05:57.000Z",
+      "edit_history_tweet_ids": [
+        "2129925380928917804"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 17,
+            "id": "1712267009483022336",
+            "start": 3,
+            "username": "higgsfield_ai"
+          }
+        ]
+      },
+      "id": "2129925380928917804",
+      "lang": "en",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 144,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 223
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129908805203050599",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @higgsfield_ai: The Higgsfield $500,000 RUN:TIME Hackathon starts now.\n\n&gt; 5 grand prizes of $50,000 and 50 prizes of $5,000\n&gt; 45-90 seco…",
+      "url": "https://x.com/gengdaJ/status/2129925380928917804"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129790078797168829",
+      "created_at": "2026-12-07T06:16:39.000Z",
+      "edit_history_tweet_ids": [
+        "2129822377697804404"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1792608085409939456",
+            "start": 0,
+            "username": "Astronaut_1216"
+          }
+        ]
+      },
+      "id": "2129822377697804404",
+      "in_reply_to_user_id": "1792608085409939456",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 4585,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129790078797168829",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Astronaut_1216 真的起飞！！！",
+      "url": "https://x.com/gengdaJ/status/2129822377697804404"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129747218160582854",
+      "created_at": "2026-12-07T05:04:14.000Z",
+      "edit_history_tweet_ids": [
+        "2129804153224572952"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 10,
+            "id": "1968958366639910912",
+            "start": 0,
+            "username": "huzaofeng"
+          }
+        ]
+      },
+      "id": "2129804153224572952",
+      "in_reply_to_user_id": "1968958366639910912",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 3527,
+        "like_count": 2,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129766380522308088",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@huzaofeng 是的，数字的背后其实有很多隐形提示词，其实提示词越简单/目标越清晰越好",
+      "url": "https://x.com/gengdaJ/status/2129804153224572952"
+    },
+    {
+      "attachments": {
+        "media_keys": [
+          "3_2129583075202146304",
+          "3_2129583075193708544",
+          "3_2129583075193753600",
+          "3_2129583075231477760"
+        ]
+      },
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129747218160582854",
+      "created_at": "2026-12-07T01:18:00.000Z",
+      "edit_history_tweet_ids": [
+        "2129747218160582854"
+      ],
+      "entities": {
+        "urls": [
+          {
+            "display_url": "pic.x.com/fnB6jHlhOX",
+            "end": 132,
+            "expanded_url": "https://x.com/gengdaJ/status/2129747218160582854/photo/1",
+            "media_key": "3_2129583075202146304",
+            "start": 109,
+            "url": "https://t.co/fnB6jHlhOX"
+          },
+          {
+            "display_url": "pic.x.com/fnB6jHlhOX",
+            "end": 132,
+            "expanded_url": "https://x.com/gengdaJ/status/2129747218160582854/photo/2",
+            "media_key": "3_2129583075193708544",
+            "start": 109,
+            "url": "https://t.co/fnB6jHlhOX"
+          },
+          {
+            "display_url": "pic.x.com/fnB6jHlhOX",
+            "end": 132,
+            "expanded_url": "https://x.com/gengdaJ/status/2129747218160582854/photo/3",
+            "media_key": "3_2129583075193753600",
+            "start": 109,
+            "url": "https://t.co/fnB6jHlhOX"
+          },
+          {
+            "display_url": "pic.x.com/fnB6jHlhOX",
+            "end": 132,
+            "expanded_url": "https://x.com/gengdaJ/status/2129747218160582854/photo/4",
+            "media_key": "3_2129583075231477760",
+            "start": 109,
+            "url": "https://t.co/fnB6jHlhOX"
+          }
+        ]
+      },
+      "id": "2129747218160582854",
+      "lang": "zh",
+      "note_tweet": {
+        "text": "朋友，一定要放肆、大胆地对你的Agent疯狂许愿！×100，×1000，×10000...你会得到前所未有的提升！\n\n放一下我的性能优化提示词（带优化截图）：\n\n“分析我这台电脑上面所有常用的东西。不管是Skill、 MCP、脚本，都必须按照能写脚本必须优化脚本来操作，然后再是Skill，只有一些不确定性的任务，只有封装不了这个脚本和Skill的才让Agent自由探索解决方案。我要让你全面优化一下我的系统，按照提效10000倍的标准来进行整个电脑系统的优化”\n\n那啥，虽然这套提示词很强，但是如果没有给Agent足够多的上下文，慎用在人生系统上，可能会让你走偏。\n\n因为我这套提示词管的都是有日志的电脑操作，而你可能许愿走上的是邪路。。。"
+      },
+      "public_metrics": {
+        "bookmark_count": 595,
+        "impression_count": 103143,
+        "like_count": 435,
+        "quote_count": 10,
+        "reply_count": 32,
+        "retweet_count": 51
+      },
+      "text": "朋友，一定要放肆、大胆地对你的Agent疯狂许愿！×100，×1000，×10000...你会得到前所未有的提升！\n\n放一下我的性能优化提示词（带优化截图）：\n\n“分析我这台电脑上面所有常用的东西。不管是Skill、 https://t.co/fnB6jHlhOX",
+      "url": "https://x.com/gengdaJ/status/2129747218160582854"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129404586700230959",
+      "created_at": "2026-12-06T05:23:29.000Z",
+      "edit_history_tweet_ids": [
+        "2129446609398428080"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1856637230854590464",
+            "start": 0,
+            "username": "zhuguangatri"
+          },
+          {
+            "end": 19,
+            "id": "1720665183188922368",
+            "start": 14,
+            "username": "grok"
+          }
+        ]
+      },
+      "id": "2129446609398428080",
+      "in_reply_to_user_id": "1856637230854590464",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 1,
+        "impression_count": 72,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129428662118424963",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@zhuguangatri @grok 可以自己搞个开源的哈哈，结合一下指纹和 Agent 群控",
+      "url": "https://x.com/gengdaJ/status/2129446609398428080"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129404586700230959",
+      "created_at": "2026-12-06T05:23:07.000Z",
+      "edit_history_tweet_ids": [
+        "2129446517920723070"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1836284868034023424",
+            "start": 0,
+            "username": "Allen058804614"
+          }
+        ]
+      },
+      "id": "2129446517920723070",
+      "in_reply_to_user_id": "1836284868034023424",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1279,
+        "like_count": 1,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129439055540560297",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Allen058804614 就是速度加快 100 倍，各种性能提升 100 倍，当然你可以加速 10000 倍，因为我就是这样做的",
+      "url": "https://x.com/gengdaJ/status/2129446517920723070"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129431747117072555",
+      "created_at": "2026-12-06T04:24:26.000Z",
+      "edit_history_tweet_ids": [
+        "2129431747117072555"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 12,
+            "id": "1194729893554245633",
+            "start": 3,
+            "username": "EcomRyuk"
+          }
+        ]
+      },
+      "id": "2129431747117072555",
+      "lang": "fr",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 144,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 720
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129213518591250734",
+          "type": "retweeted"
+        }
+      ],
+      "text": "RT @EcomRyuk: Finalement les vrais génies de l’entreprenariat, ce sont ceux qui inventes des produits qui n’existent pas, à potentiel de fa…",
+      "url": "https://x.com/gengdaJ/status/2129431747117072555"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129424563213828599",
+      "created_at": "2026-12-06T04:06:53.000Z",
+      "edit_history_tweet_ids": [
+        "2129427331836215547"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 13,
+            "id": "1822141194404593664",
+            "start": 0,
+            "username": "Yiwei_growth"
+          },
+          {
+            "end": 24,
+            "id": "1936480895692869633",
+            "start": 14,
+            "username": "Leobai825"
+          }
+        ]
+      },
+      "id": "2129427331836215547",
+      "in_reply_to_user_id": "1822141194404593664",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 29,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129425118292242608",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Yiwei_growth @Leobai825 yiwei带带我🥹",
+      "url": "https://x.com/gengdaJ/status/2129427331836215547"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129404586700230959",
+      "created_at": "2026-12-06T04:04:14.000Z",
+      "edit_history_tweet_ids": [
+        "2129426663947829682"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "721751179055599617",
+            "start": 0,
+            "username": "EasyZhuang"
+          }
+        ]
+      },
+      "id": "2129426663947829682",
+      "in_reply_to_user_id": "721751179055599617",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 165,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129425913385451547",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@EasyZhuang 阻挡我们的就是硬件设备",
+      "url": "https://x.com/gengdaJ/status/2129426663947829682"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2124138464434364909",
+      "created_at": "2026-12-06T03:56:58.000Z",
+      "edit_history_tweet_ids": [
+        "2129424836556660980"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 15,
+            "id": "1792608085409939456",
+            "start": 0,
+            "username": "Astronaut_1216"
+          }
+        ]
+      },
+      "id": "2129424836556660980",
+      "in_reply_to_user_id": "1792608085409939456",
+      "lang": "ja",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 363,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 0,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129423574725525705",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@Astronaut_1216 小招👌",
+      "url": "https://x.com/gengdaJ/status/2129424836556660980"
+    },
+    {
+      "author_id": "1897545708770840576",
+      "conversation_id": "2129404586700230959",
+      "created_at": "2026-12-06T03:56:40.000Z",
+      "edit_history_tweet_ids": [
+        "2129424760782405755"
+      ],
+      "entities": {
+        "mentions": [
+          {
+            "end": 11,
+            "id": "721751179055599617",
+            "start": 0,
+            "username": "EasyZhuang"
+          }
+        ]
+      },
+      "id": "2129424760782405755",
+      "in_reply_to_user_id": "721751179055599617",
+      "lang": "zh",
+      "public_metrics": {
+        "bookmark_count": 0,
+        "impression_count": 1491,
+        "like_count": 0,
+        "quote_count": 0,
+        "reply_count": 1,
+        "retweet_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "id": "2129421518899909013",
+          "type": "replied_to"
+        }
+      ],
+      "text": "@EasyZhuang 我48个G，基本没啥感觉，一个Profile600MB左右",
+      "url": "https://x.com/gengdaJ/status/2129424760782405755"
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "media_key": "13_2130317251110940672",
+        "type": "video"
+      },
+      {
+        "media_key": "3_2129583075202146304",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129583075193708544",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129583075193753600",
+        "type": "photo"
+      },
+      {
+        "media_key": "3_2129583075231477760",
+        "type": "photo"
+      }
+    ],
+    "tweets": [
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2130317251110940672"
+          ]
+        },
+        "author_id": "1897545708770840576",
+        "conversation_id": "2130480047156846905",
+        "created_at": "2026-12-09T01:50:00.000Z",
+        "edit_history_tweet_ids": [
+          "2130480047156846905"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/9cruV1evy3",
+              "end": 166,
+              "expanded_url": "https://x.com/gengdaJ/status/2130480047156846905/video/1",
+              "media_key": "13_2130317251110940672",
+              "start": 143,
+              "url": "https://t.co/9cruV1evy3"
+            },
+            {
+              "display_url": "x.com/OmAI_lab/statu…",
+              "end": 190,
+              "expanded_url": "https://twitter.com/OmAI_lab/status/2130316469560852683",
+              "start": 167,
+              "url": "https://t.co/uJNP2mb9vW"
+            }
+          ]
+        },
+        "id": "2130480047156846905",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 214,
+                "id": "1844182002276388864",
+                "start": 205,
+                "username": "OmAI_lab"
+              }
+            ]
+          },
+          "text": "离谱🫪具身智能时代已经来了吗？Hugging Face出现了一个比硅谷 Jev 更聪明的极速决策模型，直接拔掉网线塞进机器狗里离线驱动！\n\n前阵子爆火的 Jev 开创了“不写字直接打分”的决策模式，但完全闭源在云端，根本没法进入具身智能场景——工厂车间、医院、救人现场、大街小巷。。。\n\n但决策模型对具身智能场景非常重要——影响机器在现实中的及时判断，直接关联任务的成功率，任务失败与否又直接作用于个人。\n\n而@OmAI_lab开源的这颗硬核炸弹—— VLX-Decide（2B和27B两个版本），直接把决策能力塞进离线具身大脑在端侧运行！！！\n\n三个最关键的突破：\n\n1、让机器真正看懂三维物理空间：原版 Jev 主打纯软件文本，考机器人选路只有 50 分出头；而VLX-Decide 仅 2B 的轻量版就干到了 88.7 分，而且同样能放电脑里给 Agent 判断调工具（When2Call），准确率高达 94.2%。\n\n2、2B 参数就能离线运行：无需联网、零云端 Token 费，直接装进机器狗或无人机本地芯片就能跑，即使进地下车库没信号、去户外断网，照样不到 0.1 秒就能实现决策。\n\n3、硬核多模态老兵出品：背后是 CMU 博士赵天成带队的 OmAI Lab（GitHub 近 1.5 万 Star），之前 6000+ Star 的爆款 VLM-R1 和并入 HuggingFace 官方 transformers 库的 OmDet 全是他们做的。\n\n为了让大家一眼看懂这个模型有多猛，请看机器狗遇上急倒大货车，装上VLX-Decide的前后对比👇\n\n第一遍传统大模型还在后台思考憋分析，2000 毫秒没想完就被撞散架；倒回同一刻换上 VLX-Decide，不写字直接给左拐（0.91）、急停（0.04）、右绕（0.05），打完分，97 毫秒左拐切上人行道，救回小命！\n\n现在是软件革命时代，接着就是具身智能时代、机器人时代，有了技术的革新，确实能减少很多生活和工作事故的发生，科技改变世界！\n\nVLX-Decide 开源地址我放评论区啦～🔗"
+        },
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 356,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130316469560852683",
+            "type": "quoted"
+          }
+        ],
+        "text": "离谱🫪具身智能时代已经来了吗？Hugging Face出现了一个比硅谷 Jev 更聪明的极速决策模型，直接拔掉网线塞进机器狗里离线驱动！\n\n前阵子爆火的 Jev 开创了“不写字直接打分”的决策模式，但完全闭源在云端，根本没法进入具身智能场景——工厂车间、医院、救人现场、大街小巷。。。 https://t.co/9cruV1evy3 https://t.co/uJNP2mb9vW"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2130287098137923584"
+          ]
+        },
+        "author_id": "1844182002276388864",
+        "conversation_id": "2130316469560852683",
+        "created_at": "2026-12-08T15:00:00.000Z",
+        "edit_history_tweet_ids": [
+          "2130316469560852683"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Rda8ubri98",
+              "end": 302,
+              "expanded_url": "https://x.com/OmAI_lab/status/2130316469560852683/video/1",
+              "media_key": "13_2130287098137923584",
+              "start": 279,
+              "url": "https://t.co/Rda8ubri98"
+            }
+          ]
+        },
+        "id": "2130316469560852683",
+        "lang": "en",
+        "note_tweet": {
+          "text": "🚀 Introducing VLX-Decide: Millisecond Decisions for Physical AI.\n\nThe real world doesn't wait for AI to finish thinking.\nToday, we're releasing VLX-Decide, a system 1 device-native decision model for multimodal agents in physical and digital environment. \n\nFrom robots selecting their next move and drones navigating complex environments to AI agents routing support tickets, selecting GUI actions, and evaluating business decisions — VLX-Decide brings fast, structured decision-making to a wide range of applications. ⚡\n\n1/97ms decision latency — approximately 20× faster, reducing median end-to-end latency from 2,000ms to 97ms.\n2/Single forward pass — directly scores all candidates and selects the best option without autoregressive token generation.\n3/Mixture of Readouts (MoR) — combines global reasoning with fine-grained analysis, balancing decision speed and accuracy.\n4/Recursive Self-Improvement (RSI) — leverages decision feedback to continuously improve decision-making capabilities.\n5/Unified decision-making — one framework for both physical and digital environments.\n\nVLX-Decide is now open-weight in 2B and 27B variants.\n\nFrom understanding the world to making decisions within it, we're taking another step toward device-native Physical AI."
+        },
+        "public_metrics": {
+          "bookmark_count": 21,
+          "impression_count": 26312,
+          "like_count": 28,
+          "quote_count": 21,
+          "reply_count": 10,
+          "retweet_count": 4
+        },
+        "text": "🚀 Introducing VLX-Decide: Millisecond Decisions for Physical AI.\n\nThe real world doesn't wait for AI to finish thinking.\nToday, we're releasing VLX-Decide, a system 1 device-native decision model for multimodal agents in physical and digital environment. \n\nFrom robots selecting https://t.co/Rda8ubri98"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2130272734328573952"
+          ]
+        },
+        "author_id": "1524764097841094660",
+        "conversation_id": "2130273939939315996",
+        "created_at": "2026-12-08T12:11:00.000Z",
+        "edit_history_tweet_ids": [
+          "2130273939939315996"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/Kv0sp9u1pj",
+              "end": 290,
+              "expanded_url": "https://x.com/notjazii/status/2130273939939315996/video/1",
+              "media_key": "13_2130272734328573952",
+              "start": 267,
+              "url": "https://t.co/Kv0sp9u1pj"
+            }
+          ]
+        },
+        "id": "2130273939939315996",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 279,
+          "impression_count": 67178,
+          "like_count": 787,
+          "quote_count": 18,
+          "reply_count": 75,
+          "retweet_count": 40
+        },
+        "text": "Opus Next (5.6): murmuration of stone animation\n\neverything you see was made with pure code by routed opus model. no external models, textures or sound samples were used\n\njust crazy what next generation claude models can do. anthropic is really winning big this year https://t.co/Kv0sp9u1pj"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2130282548014305280"
+          ]
+        },
+        "author_id": "1213745322410725377",
+        "conversation_id": "2130282653769490548",
+        "created_at": "2026-12-08T12:45:38.000Z",
+        "edit_history_tweet_ids": [
+          "2130282653769490548"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/r7uWCpkyKo",
+              "end": 146,
+              "expanded_url": "https://x.com/axultan/status/2130282653769490548/video/1",
+              "media_key": "13_2130282548014305280",
+              "start": 123,
+              "url": "https://t.co/r7uWCpkyKo"
+            },
+            {
+              "display_url": "x.com/higgsfield/sta…",
+              "end": 170,
+              "expanded_url": "https://twitter.com/higgsfield/status/2129964158141775933",
+              "start": 147,
+              "url": "https://t.co/Zj7v6bv8ZH"
+            }
+          ]
+        },
+        "id": "2130282653769490548",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 82,
+          "impression_count": 41541,
+          "like_count": 433,
+          "quote_count": 3,
+          "reply_count": 25,
+          "retweet_count": 291
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129964158141775933",
+            "type": "quoted"
+          }
+        ],
+        "text": "This really looks like a solid blockbuster scene to me. \n\nHiggsfield HappyWan is genuinely very straightforward to prompt. https://t.co/r7uWCpkyKo https://t.co/Zj7v6bv8ZH"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2130271921258532867"
+          ]
+        },
+        "author_id": "2042947172350468096",
+        "conversation_id": "2130272031354847465",
+        "created_at": "2026-12-08T12:03:25.000Z",
+        "edit_history_tweet_ids": [
+          "2130272031354847465"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/fdve0KRG0F",
+              "end": 199,
+              "expanded_url": "https://x.com/adilinthewild/status/2130272031354847465/video/1",
+              "media_key": "13_2130271921258532867",
+              "start": 176,
+              "url": "https://t.co/fdve0KRG0F"
+            },
+            {
+              "display_url": "x.com/higgsfield/sta…",
+              "end": 223,
+              "expanded_url": "https://twitter.com/higgsfield/status/2129964158141775933",
+              "start": 200,
+              "url": "https://t.co/6H5H1Dr7CE"
+            }
+          ]
+        },
+        "id": "2130272031354847465",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 132,
+          "impression_count": 54793,
+          "like_count": 622,
+          "quote_count": 4,
+          "reply_count": 48,
+          "retweet_count": 306
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129964158141775933",
+            "type": "quoted"
+          }
+        ],
+        "text": "This rooster fight took me 5 hours and 73 failed attempts to make with Higgsfield HappyWan  \n\nSometimes it gets ridiculously hard to nail it, AI video is not that easy at all. https://t.co/fdve0KRG0F https://t.co/6H5H1Dr7CE"
+      },
+      {
+        "author_id": "1570859054322577408",
+        "conversation_id": "2129747218160582854",
+        "created_at": "2026-12-08T07:50:27.000Z",
+        "edit_history_tweet_ids": [
+          "2130208370808463715"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2130208370808463715",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 23,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130207380650774619",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ 为什么不行？ 例如干某个步骤前， 必须先做一个skill，然后必须调用这个skill 干这个步骤， 而不是先干，干完在整理出skill\n\n“等于一个项目没做成功就开始卖课？” 卖课的不都是这么做的吗？"
+      },
+      {
+        "author_id": "1570859054322577408",
+        "conversation_id": "2129747218160582854",
+        "created_at": "2026-12-08T07:36:03.000Z",
+        "edit_history_tweet_ids": [
+          "2130204745780560261"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/geesehowardt7/…",
+              "end": 56,
+              "expanded_url": "https://x.com/geesehowardt7/status/2130196416291303517",
+              "start": 33,
+              "url": "https://t.co/Y8Ra7Re8yj"
+            }
+          ]
+        },
+        "id": "2130204745780560261",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 404,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130196416291303517",
+            "type": "quoted"
+          },
+          {
+            "id": "2129747218160582854",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ 这套提示词放到项目干活的最前面是不是效果更好？\nhttps://t.co/Y8Ra7Re8yj"
+      },
+      {
+        "author_id": "2832427459",
+        "conversation_id": "2130046873268334977",
+        "created_at": "2026-12-07T21:08:43.000Z",
+        "edit_history_tweet_ids": [
+          "2130046873268334977"
+        ],
+        "id": "2130046873268334977",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "youtube.com/watch?v=O_zcc6…",
+                "end": 2909,
+                "expanded_url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+                "start": 2886,
+                "url": "https://t.co/hkaqqXt5wo"
+              }
+            ]
+          },
+          "text": "here's the last thing i'll say about \"software factory\" - a term that has been so semantically diffused to become a meaningless weasel word. i really hope that this term dies off soon. it was perhaps useful a couple of months ago, but these days i think it's worth being more concrete and to talk about concrete techniques you can use to actually improve outcomes with agents. \n\nhere's a big (not exhaustive) list of things i extracted from my AIE talk you can ask your agents to research for you and explain. the best part is that you as a software engineer can upgrade your craft and learn about these things and implement it yourself in your codebase. \n\nmost of these techniques push agent judgment into determinism, leading to more predictable results, and much more token efficiency as your codebase governs itself. and it doesn't lock you into any vendor's proprietary products, since it's code you own yourself. \n\nthere is a tiny sliver of things that require agent judgment in the form of rules or skills. these need to be eval-ed so you can rigorously confirm if they actually improve outcomes or not. but you can build an eval suite for this yourself easily with any harness, just ask your agent\n\nthe best \"factories\" are the ones you build and design yourself with your own code! \n\n---\n\n1. Codebase shape (the right thing is the easy thing)\n\n• Type systems, making illegal states unrepresentable, refinement types\n• Refactoring, deep modules, clear module boundaries\n• Codemods for repo-wide changes, done with tools that edit the syntax tree instead of find-and-replace\n• Deleting dead code and legacy APIs so agents can't copy the wrong pattern\n\n2. Static analysis (catches problems before anything runs)\n\n• Type checking, custom lint rules, formatters\n• Architecture and import-boundary checks, dependency rules\n• Dead code and unused-export detection\n\n3. Testing (checks behavior on examples)\n\n• Integration, and end-to-end tests (less unit tests)\n• Snapshot/expect and golden tests\n• Property-based testing, fuzzing\n• Model-based testing, differential testing (comparing two implementations), contract tests\n• Mutation testing, which checks whether your tests would actually catch a bug\n\n4. Formal methods (proves behavior on all inputs)\n\n• Model checking with TLA+\n• Proof assistants like Lean or Coq\n• SMT solvers like Z3, design by contract\n\n5. Runtime (checks what actually happens in production)\n\n• Runtime verification, assertions, invariants\n• Deterministic simulation testing (FoundationDB and Antithesis do this), record and replay\n• Observability and tracing, feature flags, canary releases\n\n6. The feedback loop (what makes all of the above usable by agents)\n\n• CI gates, hermetic and reproducible builds, sandboxed environments\n• Fast test loops, evals\n\n7. Agent judgment\n\n• Rules, skills, prompts, and code review, only for things no tool above can decide\n\nhttps://t.co/hkaqqXt5wo"
+        },
+        "public_metrics": {
+          "bookmark_count": 23155,
+          "impression_count": 2276371,
+          "like_count": 13298,
+          "quote_count": 287,
+          "reply_count": 442,
+          "retweet_count": 1076
+        },
+        "text": "here's the last thing i'll say about \"software factory\" - a term that has been so semantically diffused to become a meaningless weasel word. i really hope that this term dies off soon. it was perhaps useful a couple of months ago, but these days i think it's worth being more"
+      },
+      {
+        "article": {
+          "cover_media": "3_2130117798890549248",
+          "entities": {
+            "mentions": [
+              {
+                "end": 67,
+                "start": 52,
+                "username": "hi_personality"
+              }
+            ],
+            "urls": [
+              {
+                "text": "https://github.com/toyxyz/toyxyz_RGBMocap"
+              },
+              {
+                "text": "https://x.com/hi_personality/status/2124993051554890212"
+              },
+              {
+                "text": "https://renoise.onelink.me/Gxyb?pid=xcom&c=saccc-c-chen-202612&af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dsaccc-c-chen-202612"
+              },
+              {
+                "text": "https://renoise.onelink.me/Gxyb?pid=xcom&c=saccc-c-chen-202612&af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dsaccc-c-chen-202612"
+              },
+              {
+                "text": "https://renoise.onelink.me/Gxyb?pid=xcom&c=saccc-c-chen-202612&af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dsaccc-c-chen-202612"
+              },
+              {
+                "text": "https://renoise.onelink.me/Gxyb?pid=xcom&c=saccc-c-chen-202612&af_web_dp=https%3A%2F%2Frenoise.ai%2F%3Futm_medium%3Dxcom%26utm_source%3Dsaccc-c-chen-202612"
+              }
+            ]
+          },
+          "media_entities": [
+            "3_2130117213311148033",
+            "3_2130116837396680704",
+            "3_2130116871970316288",
+            "13_2130117414516109312",
+            "13_2130116694429609984",
+            "13_2130117989467074560",
+            "13_2130117070046347264"
+          ],
+          "plain_text": "最近我用 Fable 5.2 + 6.2 Astra + Renoise + Blender + RGB MoCap + Three.js，在浏览器里做出了一款可玩的 3D 梦幻风滑板小游戏。\n \n这次我跑通了一套用视频制作可玩 3D 游戏的全流程，称为 Video to Game。相比传统制作方法，以视频作为制作复刻基准有两个明显优势。场景上，视频能直接呈现整条路线的建筑布局、光影变化和镜头衔接，抽帧后就能作为 3D 复刻的直观参考；动作上，可以把定制动作视频转为 3D 骨骼，做出翻板抓板这类更复杂的角色动作。\n下面把整套制作流程和可参考的提示词全部开源，方便大家搭建自己的 3D 游戏。全篇分为五个部分。\n0、整体流程与特别工具\n1、生成游戏的完整参考视频\n2、根据视频进行场景搭建\n3、根据视频进行人物的动作添加\n4、最后生成完整游戏\n0、整体流程与特别工具\n整体开发流程如下。Fable 5.2 梳理 PRD → Renoise 生成参考图与路线参考视频 → 6.2 Astra 操控 Blender 和 Three.js 搭建场景 → Blender 基础绑骨，Renoise 生成动作视频并经 RGB MoCap 转为角色动作 → 整合为浏览器可玩的 3D 游戏。\n其中需要特别准备的工具只有三个。\nRenoise：聚合了 GPT Image 2.6、Seedance 2.5、HappyWan等主流图像与视频模型的生成平台，用来生成设计参考图、路线参考视频和人物动作视频。\nBlender，用于场景建模与人物基础绑骨。\nRGB MoCap（https://github.com/toyxyz/toyxyz_RGBMocap），开源 AI 动捕工具，可将视频转为 3D 骨骼动画。\n1、生成游戏的完整参考视频\n流程顺序具体为：Fable 5.2 梳理 PRD → Renoise 生成参考图和路线参考视频。\n首先利用 Fable 5.2 梳理一份游戏 PRD，明确关卡路线与动作清单。在这里，画面实现上主要参考了@hi_personality 的梦幻感风格，例如：https://x.com/hi_personality/status/2124993051554890212\n接下来重点讲讲用 Renoise 生成游戏场景参考视频的两个核心步骤：\n(1) 生成设计参考图\n先利用 Renoise 内置的 GPT Image 2.6 生成游戏设计参考图，包括俯视关卡平面图、路线关键帧和滑板主角四视图。\n \n \n(2) 用 HappyWan 生成路线参考视频\n接着将关键帧和角色图上传到 Renoise，选用最新推出的 HappyWan 模型生成路线参考视频，主要有两方面原因： \n1、支持最长 45 秒的视频生成，长镜头能一次生成更完整的路线段。而且实测下来，模型在运镜和画面一致性方面表现优秀，非常适合作为游戏场景复刻的动态参考。\n2、画面质感和参考还原度高，由于 HappyWan 单次最多支持 50 张参考图，可以把整条路线的关键帧和角色图一次全部传入，路线各段的还原相比其他模型更准确，生成的场景细节也更丰富。\n参考提示词：\n参考上传的路线关键帧和角色图，生成一段 35 秒、一镜到底的追尾视角滑板视频。镜头保持在主角身后稳定跟拍，按关键帧顺序一路下冲穿梭，保持自然光照与平滑运镜，不做硬切。\n \n2、根据视频进行场景搭建\n拿到参考视频后，使用 6.2 Astra 对视频抽帧获取各段场景参考图，再以此为基准搭建 Three.js 场景和 Blender 资产。因为所有参考图都出自同一段视频，整条路线的比例、光影和画风天然一致；场景搭好后，还可以用相同机位的游戏截图与视频原帧并排对照，直观检查还原度，方便及时微调游戏细节。\n参考提示词：\n请根据参考视频搭建 3D 游戏场景。先对视频抽帧整理出各关键路段的场景参考图，再结合平面图在 Three.js 中搭建路线和追尾机位，并用 Blender 脚本逐段复刻场景资产。每轮完成后在同机位自动截图，与视频原帧并排对比，按偏差逐项修正。\n \n3、根据视频进行人物的动作添加\n流程顺序为：Blender 基础绑骨 → Renoise 生成动作视频 → RGB MoCap 转为 3D 骨骼并接入主角。\n根据前面的四视图准备好主角 3D 模型后，先在 Blender 中完成基础绑骨与蒙皮，确保站立、下蹲、滑行等基础姿势没有穿模和变形。\n之后，对于蹬地、普通跳、翻板抓板这类动作，可以直接在 Renoise 中继续调用 HappyWan，生成固定机位、素色背景、全身入画的写实成年人滑板视频，方便后续动捕稳定识别人体骨骼。用定制视频来做动作，重心过渡和运动节奏更贴近真实物理，也不用消耗大量 Token 让 AI 反复调整动作，十分方便。\n参考提示词（以普通跳为例，更换动作描述即可生成翻板抓板等其他招式）：\n写实风格视频，正常原速，三脚架固定机位不移动。广角全身侧面镜头，一名成年滑板手在浅灰色素墙和平整水泥地上从左向右滑行，全身和滑板全程在画面内，头顶留足空白。动作依次为平滑滑入、下蹲蓄力、拍板起跳带起滑板、空中收腿、屈膝落地并滑出，滑板全程不翻转，禁止慢动作、剪辑和卡通比例。\n \n拿到动作视频后，让 6.2 Astra 调用开源动捕工具 RGB MoCap 的 CLI，将视频动作提取为 3D 骨骼动画并接入主角模型，合并导出为 GLB 动作包即可。\n \n4、最后生成完整游戏\n让 6.2 Astra 将主角动作包接入 Three.js 场景，绑定键盘操控和追尾镜头，再结合试玩反复微调下坡速度、动作衔接与镜头跟随，让整体滑行体验顺滑自然。至此，我们就完成了游戏的全部制作。",
+          "preview_text": "最近我用 Fable 5.2 + 6.2 Astra + Renoise + Blender + RGB MoCap + Three.js，在浏览器里做出了一款可玩的 3D 梦幻风滑板小游戏。\n \n这次我跑通了一套用视频制作可玩 3D 游戏的全流程，称为 Video to",
+          "title": "开源一套用视频制作可玩 3D 游戏的全流程"
+        },
+        "author_id": "1869683226178146304",
+        "conversation_id": "2130119428226568567",
+        "created_at": "2026-12-08T01:57:02.000Z",
+        "edit_history_tweet_ids": [
+          "2130119428226568567"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/i/article/2130…",
+              "end": 23,
+              "expanded_url": "https://x.com/i/article/2130116566478127104",
+              "start": 0,
+              "status": 404,
+              "unwound_url": "https://x.com/i/article/2130116566478127104",
+              "url": "https://t.co/Nrs3zRlgQT"
+            }
+          ]
+        },
+        "id": "2130119428226568567",
+        "lang": "zxx",
+        "public_metrics": {
+          "bookmark_count": 416,
+          "impression_count": 47986,
+          "like_count": 293,
+          "quote_count": 6,
+          "reply_count": 25,
+          "retweet_count": 27
+        },
+        "text": "https://t.co/Nrs3zRlgQT"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2130007379190173696"
+          ]
+        },
+        "author_id": "1939084397044740096",
+        "conversation_id": "2130008191815864408",
+        "created_at": "2026-12-07T18:35:01.000Z",
+        "edit_history_tweet_ids": [
+          "2130008191815864408"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 178,
+              "id": "2014504062797152256",
+              "start": 167,
+              "username": "typesafeai"
+            }
+          ],
+          "urls": [
+            {
+              "description": "One skill unlocks 4,300+ tools & APIs. No per-tool sign-ups, no subscriptions.",
+              "display_url": "freeapi.so",
+              "end": 127,
+              "expanded_url": "https://freeapi.so",
+              "images": [
+                {
+                  "height": 900,
+                  "url": "https://pbs.twimg.com/news_img/2130008196421144577/-7G-ZjjJ?format=jpg&name=orig",
+                  "width": 1600
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2130008196421144577/-7G-ZjjJ?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 104,
+              "status": 200,
+              "title": "Monid | Connect your agent to every tool it needs",
+              "unwound_url": "https://monid.ai/lp/free-social-api?utm_source=freeapi.so",
+              "url": "https://t.co/OJXgdV67Fu"
+            },
+            {
+              "display_url": "pic.x.com/uyjglq8BNl",
+              "end": 306,
+              "expanded_url": "https://x.com/shengkunye/status/2130008191815864408/video/1",
+              "media_key": "13_2130007379190173696",
+              "start": 283,
+              "url": "https://t.co/uyjglq8BNl"
+            }
+          ]
+        },
+        "id": "2130008191815864408",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "mentions": [
+              {
+                "end": 175,
+                "id": "2014504062797152256",
+                "start": 164,
+                "username": "typesafeai"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "freeapi.so",
+                "end": 127,
+                "expanded_url": "http://freeapi.so",
+                "start": 104,
+                "url": "https://t.co/Xa93pUcPTh"
+              }
+            ]
+          },
+          "text": "Introducing Free Social API.\n\nYour agent can now read Reddit, TikTok, and YouTube 100% free.\n\nTry it at https://t.co/Xa93pUcPTh\n\n> Find and vet creators, scored by @typesafeai Jev\n> Track mentions of you and your competitors\n> Spot trending posts and hooks\n\nOpen Source. No subscriptions. Just free."
+        },
+        "public_metrics": {
+          "bookmark_count": 34107,
+          "impression_count": 2425830,
+          "like_count": 16262,
+          "quote_count": 602,
+          "reply_count": 1049,
+          "retweet_count": 1220
+        },
+        "text": "Introducing Free Social API.\n\nYour agent can now read Reddit, TikTok, and YouTube 100% free.\n\nTry it at https://t.co/OJXgdV67Fu\n\n&gt; Find and vet creators, scored by @typesafeai Jev\n&gt; Track mentions of you and your competitors\n&gt; Spot trending posts and hooks\n\nOpen Source. No https://t.co/uyjglq8BNl"
+      },
+      {
+        "author_id": "34713362",
+        "conversation_id": "2129950354708013439",
+        "created_at": "2026-12-07T14:45:11.000Z",
+        "edit_history_tweet_ids": [
+          "2129950354708013439"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Higgsfield Inc. is preparing to close new funding that would value the artificial intelligence video startup at about $15 billion, according to people familiar with the matter, almost tripling its valuation in four months.",
+              "display_url": "bloomberg.com/news/articles/…",
+              "end": 95,
+              "expanded_url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation?taid=6b16c67701c9f80001b739bf&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter",
+              "images": [
+                {
+                  "height": 800,
+                  "url": "https://pbs.twimg.com/news_img/2129950357182656512/eSoJjcnZ?format=jpg&name=orig",
+                  "width": 1200
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129950357182656512/eSoJjcnZ?format=jpg&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 72,
+              "status": 200,
+              "title": "AI Video Startup Higgsfield Nears $15 Billion Valuation",
+              "unwound_url": "https://www.bloomberg.com/news/articles/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation?taid=6b16c67701c9f80001b739bf&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter",
+              "url": "https://t.co/9v4e4lGv2x"
+            }
+          ]
+        },
+        "id": "2129950354708013439",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 69,
+          "impression_count": 159539,
+          "like_count": 345,
+          "quote_count": 30,
+          "reply_count": 18,
+          "retweet_count": 122
+        },
+        "text": "AI video startup Higgsfield raises new money at a $15 billion valuation https://t.co/9v4e4lGv2x"
+      },
+      {
+        "author_id": "2028490833172090881",
+        "conversation_id": "2129925321113649393",
+        "created_at": "2026-12-07T13:05:43.000Z",
+        "edit_history_tweet_ids": [
+          "2129925321113649393"
+        ],
+        "id": "2129925321113649393",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 97,
+          "impression_count": 119318,
+          "like_count": 509,
+          "quote_count": 60,
+          "reply_count": 50,
+          "retweet_count": 144
+        },
+        "text": "JUST IN: AI video startup Higgsfield is closing in on a deal that would stretch its $400M Series B past $1.5B and value the company near $15B, nearly triple its $5.4B mark from August"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2129960766153297920"
+          ]
+        },
+        "author_id": "1339460127691218945",
+        "conversation_id": "2129961011318825453",
+        "created_at": "2026-12-07T15:27:32.000Z",
+        "edit_history_tweet_ids": [
+          "2129961011318825453"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later. - scenario-labs/blender-plugin",
+              "display_url": "github.com/scenario-labs/…",
+              "end": 125,
+              "expanded_url": "https://github.com/scenario-labs/blender-plugin",
+              "images": [
+                {
+                  "height": 640,
+                  "url": "https://pbs.twimg.com/news_img/2129563769671942144/bcxk14FP?format=png&name=orig",
+                  "width": 1280
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2129563769671942144/bcxk14FP?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 102,
+              "status": 200,
+              "title": "GitHub - scenario-labs/blender-plugin: Scenario for Blender: AI images, video, 3D and PBR materials in the viewport, plus a local MCP server for agents. Blender 5.0+ extension, GPL-3.0-or-later.",
+              "unwound_url": "https://github.com/scenario-labs/blender-plugin",
+              "url": "https://t.co/nUv9CBZDNg"
+            },
+            {
+              "display_url": "pic.x.com/tM5ROa6Uu2",
+              "end": 294,
+              "expanded_url": "https://x.com/Scenario_gg/status/2129961011318825453/video/1",
+              "media_key": "13_2129960766153297920",
+              "start": 271,
+              "url": "https://t.co/tM5ROa6Uu2"
+            }
+          ]
+        },
+        "id": "2129961011318825453",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "github.com/scenario-labs/…",
+                "end": 125,
+                "expanded_url": "https://github.com/scenario-labs/blender-plugin",
+                "start": 102,
+                "url": "https://t.co/Mu9x2enpyx"
+              }
+            ]
+          },
+          "text": "We just open-sourced a whole creative studio for Blender.\n\nMeet Blender OS by Scenario.\n\nGitHub repo: https://t.co/Mu9x2enpyx\n\nYour Blender viewport gets 6 departments and 9 creation tabs.\n\n📁 Blender OS\n┃\n┣ 📁 Animation\n┃ ┣ 📁 Rig Your Selected Character\n┃ ┗ 📁 Motion From a Prompt\n┃\n┣ 📁 Layout\n┃ ┣ 📁 Blockout From a Description\n┃ ┗ 📁 360 Skies as Your World\n┃\n┣ 📁 Modeling\n┃ ┣ 📁 Props From Text or a Photo\n┃ ┗ 📁 Remesh, 3D Edit or Split Into Parts\n┃\n┣ 📁 Look Dev\n┃ ┣ 📁 Seamless PBR Materials From Text\n┃ ┗ 📁 Retexture Your Selected Mesh\n┃\n┣ 📁 Camera and Render\n┃ ┣ 📁 Camera Paths From a Sentence\n┃ ┗ 📁 Playblast to Finished Film Shot\n┃\n┣ 📁 Sound\n┃ ┣ 📁 Music, Dialogue and SFX\n┃ ┗ 📁 Dropped Onto Your Sequencer\n┃\n┗ 📁 Expert Tools\n   ┣ 📁 Claude Code, Codex and Cursor in Your Scene\n   ┗ 📁 Shot Recipes on a Timeline\n\nEach department passes its work to the next, taking one sentence all the way to a finished asset, world or shot without leaving Blender.\n\nOr let Claude Code, Codex or Cursor run every department for you, right inside your open scene.\n\nOne Blender file, a whole creative studio behind it.\n\nWorks in Blender 5.0 and up."
+        },
+        "public_metrics": {
+          "bookmark_count": 934,
+          "impression_count": 45390,
+          "like_count": 630,
+          "quote_count": 11,
+          "reply_count": 34,
+          "retweet_count": 61
+        },
+        "text": "We just open-sourced a whole creative studio for Blender.\n\nMeet Blender OS by Scenario.\n\nGitHub repo: https://t.co/nUv9CBZDNg\n\nYour Blender viewport gets 6 departments and 9 creation tabs.\n\n📁 Blender OS\n┃\n┣ 📁 Animation\n┃ ┣ 📁 Rig Your Selected Character\n┃ ┗ 📁 Motion From https://t.co/tM5ROa6Uu2"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2129903940690944000"
+          ]
+        },
+        "author_id": "1712267009483022336",
+        "conversation_id": "2129908805203050599",
+        "created_at": "2026-12-07T12:00:05.000Z",
+        "edit_history_tweet_ids": [
+          "2129908805203050599"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/UI3S6DMZo0",
+              "end": 307,
+              "expanded_url": "https://x.com/higgsfield_ai/status/2129908805203050599/video/1",
+              "media_key": "13_2129903940690944000",
+              "start": 284,
+              "url": "https://t.co/UI3S6DMZo0"
+            }
+          ]
+        },
+        "id": "2129908805203050599",
+        "lang": "en",
+        "public_metrics": {
+          "bookmark_count": 1010,
+          "impression_count": 208955,
+          "like_count": 1663,
+          "quote_count": 165,
+          "reply_count": 300,
+          "retweet_count": 223
+        },
+        "text": "The Higgsfield $500,000 RUN:TIME Hackathon starts now.\n\n&gt; 5 grand prizes of $50,000 and 50 prizes of $5,000\n&gt; 45-90 seconds, film in any style\n&gt; Post it on X and submit the link\n\nSecret assignment: have a green color in your film.\n\nThe contest starts now. You have 48 hours. https://t.co/UI3S6DMZo0"
+      },
+      {
+        "author_id": "1792608085409939456",
+        "conversation_id": "2129790078797168829",
+        "created_at": "2026-12-07T04:08:19.000Z",
+        "edit_history_tweet_ids": [
+          "2129790078797168829"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/gengdaJ/status…",
+              "end": 162,
+              "expanded_url": "https://twitter.com/gengdaJ/status/2129747218160582854",
+              "start": 139,
+              "url": "https://t.co/LzAkgC0RXx"
+            }
+          ]
+        },
+        "id": "2129790078797168829",
+        "lang": "zh",
+        "note_tweet": {
+          "text": "接下来请你务必打开ORCA接入Gemini 4 Neon xhigh模式，打开任意一个Bot，发下述内容：\n\n请你对我当前这台电脑和工作区的整套系统做一次彻底的架构级压缩与优化，目标不是小修小补，而是按照提效 10000倍的标准来重构效率上限\n\n排查与压缩范围覆盖四层：\n1. 系统级工具链：分析所有常用的脚本、技能（Skill）、外部连接器（MCP）、钩子（Hooks）与后台定时任务；\n2. 记忆系统：压缩常驻上下文和启动提示词税，清理重复、冲突和过期的记忆挂载；\n3. 库存整理：盘点现有知识库、技能库、脚本库与素材目录，找出重复版本、空壳目录、僵尸配置与高频摩擦点；\n4. 持续集成与自动化（CI）：压缩冗长低效的检查、构建和同步流程，剔除无效空跑和重复校验\n\n执行必须死守四条硬铁律：\n1. 三层降维顺序：凡是确定性、重复性的步骤，能写脚本必须写成确定性脚本，绝不靠大模型每轮重新摸索；脚本覆盖不了的流程经验，再压缩成极轻的按需技能；只有真正高度不确定性的任务，才留给 Agent 自由探索\n2. 压缩大于新建：优先做减法、合并、归档和按需加载，先把每轮启动必背的固定上下文税和僵尸进程砍掉，严禁为了优化又造出一堆新包装层和维护债\n3. 零干扰并行边界：先排查当前正在运行的其他任务和冻结目录，严禁干扰正在执行的会话，严禁触碰隐私目录和任何密钥凭据\n4. 先体检后落盘，绝不盲删：第一步先做全量只读量化体检，给出压缩前后的具体数字对照；本机可逆、零风险的体检和确定性脚本直接落地并跑通单测；凡涉及修改全局配置、禁用连接器、摘除钩子或清理旧技能的动作，必须全部做成“只归档不删除、带全量快照、带自动断言校验、支持一键回滚”的执行包，备齐到 99% 后停在最后 1 秒等我确认，我一点批准立刻执行并复验\n\n现在先从只读体检和量化账单开始，按最高杠杆优先顺序推进"
+        },
+        "public_metrics": {
+          "bookmark_count": 1903,
+          "impression_count": 103557,
+          "like_count": 927,
+          "quote_count": 8,
+          "reply_count": 41,
+          "retweet_count": 113
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129747218160582854",
+            "type": "quoted"
+          }
+        ],
+        "text": "接下来请你务必打开ORCA接入Gemini 4 Neon xhigh模式，打开任意一个Bot，发下述内容：\n\n请你对我当前这台电脑和工作区的整套系统做一次彻底的架构级压缩与优化，目标不是小修小补，而是按照提效 10000倍的标准来重构效率上限\n\n排查与压缩范围覆盖四层：\n1. https://t.co/LzAkgC0RXx"
+      },
+      {
+        "author_id": "1968958366639910912",
+        "conversation_id": "2129747218160582854",
+        "created_at": "2026-12-07T02:34:08.000Z",
+        "edit_history_tweet_ids": [
+          "2129766380522308088"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2129766380522308088",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4289,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129747218160582854",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ 这一点我很认同，完全是我们的思维限制了AI的发挥"
+      },
+      {
+        "author_id": "1856637230854590464",
+        "conversation_id": "2129404586700230959",
+        "created_at": "2026-12-06T04:12:10.000Z",
+        "edit_history_tweet_ids": [
+          "2129428662118424963"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            },
+            {
+              "end": 14,
+              "id": "1720665183188922368",
+              "start": 9,
+              "username": "grok"
+            }
+          ]
+        },
+        "id": "2129428662118424963",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 780,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129404586700230959",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ @grok ego要是能有指纹浏览器的功能就好了"
+      },
+      {
+        "author_id": "1836284868034023424",
+        "conversation_id": "2129404586700230959",
+        "created_at": "2026-12-06T04:53:28.000Z",
+        "edit_history_tweet_ids": [
+          "2129439055540560297"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2129439055540560297",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1372,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129404586700230959",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ 土豆姐的加快一百倍的提示词是什么啊"
+      },
+      {
+        "attachments": {
+          "media_keys": [
+            "13_2129213481190600704"
+          ]
+        },
+        "author_id": "1194729893554245633",
+        "conversation_id": "2129213518591250734",
+        "created_at": "2026-12-05T13:57:16.000Z",
+        "edit_history_tweet_ids": [
+          "2129213518591250734"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/czlRYtVn7G",
+              "end": 240,
+              "expanded_url": "https://x.com/EcomRyuk/status/2129213518591250734/video/1",
+              "media_key": "13_2129213481190600704",
+              "start": 217,
+              "url": "https://t.co/czlRYtVn7G"
+            }
+          ]
+        },
+        "id": "2129213518591250734",
+        "lang": "fr",
+        "public_metrics": {
+          "bookmark_count": 3368,
+          "impression_count": 1544682,
+          "like_count": 5629,
+          "quote_count": 115,
+          "reply_count": 189,
+          "retweet_count": 720
+        },
+        "text": "Finalement les vrais génies de l’entreprenariat, ce sont ceux qui inventes des produits qui n’existent pas, à potentiel de faire des millions et qui chiffre en organique / no ship dessus (les produits sont trop cool) https://t.co/czlRYtVn7G"
+      },
+      {
+        "author_id": "1822141194404593664",
+        "conversation_id": "2129424563213828599",
+        "created_at": "2026-12-06T03:58:05.000Z",
+        "edit_history_tweet_ids": [
+          "2129425118292242608"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1936480895692869633",
+              "start": 0,
+              "username": "Leobai825"
+            }
+          ]
+        },
+        "id": "2129425118292242608",
+        "in_reply_to_user_id": "1936480895692869633",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1159,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129424563213828599",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@Leobai825 应该80万views打底，我之前也爆过一个"
+      },
+      {
+        "author_id": "721751179055599617",
+        "conversation_id": "2129404586700230959",
+        "created_at": "2026-12-06T04:01:15.000Z",
+        "edit_history_tweet_ids": [
+          "2129425913385451547"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2129425913385451547",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 173,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129424760782405755",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ 羡慕大佬，我现在是 24G 的 MacBookPro，一旦任务一多，内存直接报警，主要是 Chrome 太吃内存了，Codex 和 Antigravity 也很占内存"
+      },
+      {
+        "author_id": "1792608085409939456",
+        "conversation_id": "2124138464434364909",
+        "created_at": "2026-12-06T03:51:57.000Z",
+        "edit_history_tweet_ids": [
+          "2129423574725525705"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2129423574725525705",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 411,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124138464434364909",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ 又又又又放大招了"
+      },
+      {
+        "author_id": "721751179055599617",
+        "conversation_id": "2129404586700230959",
+        "created_at": "2026-12-06T03:43:47.000Z",
+        "edit_history_tweet_ids": [
+          "2129421518899909013"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 8,
+              "id": "1897545708770840576",
+              "start": 0,
+              "username": "gengdaJ"
+            }
+          ]
+        },
+        "id": "2129421518899909013",
+        "in_reply_to_user_id": "1897545708770840576",
+        "lang": "zh",
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1572,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129404586700230959",
+            "type": "replied_to"
+          }
+        ],
+        "text": "@gengdaJ 电脑内存会爆炸吗😂"
+      }
+    ],
+    "users": [
+      {
+        "id": "1897545708770840576",
+        "name": "逸尘",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1976552498564579328/SFfHx_IG_normal.jpg",
+        "username": "gengdaJ",
+        "verified": false
+      },
+      {
+        "id": "1570859054322577408",
+        "name": "Nina小娜学AI",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1708107464519069696/a5sASCWt_normal.jpg",
+        "username": "geesehowardt7",
+        "verified": false
+      },
+      {
+        "id": "1869683226178146304",
+        "name": "Sac",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2081939362808520704/FwzCMH0g_normal.jpg",
+        "username": "Saccc_c",
+        "verified": false
+      },
+      {
+        "id": "1939084397044740096",
+        "name": "Shengkun",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2084850383487475712/waac6ALE_normal.jpg",
+        "username": "shengkunye",
+        "verified": false
+      },
+      {
+        "id": "1339460127691218945",
+        "name": "Scenario",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2032395756527550464/v8avKR4H_normal.jpg",
+        "username": "Scenario_gg",
+        "verified": true
+      },
+      {
+        "id": "1792608085409939456",
+        "name": "叫我阿杭",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1994286771832557568/wUaZfjN5_normal.jpg",
+        "username": "Astronaut_1216",
+        "verified": false
+      },
+      {
+        "id": "1968958366639910912",
+        "name": "恭喜发财",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2077748891060236288/aC0TabIH_normal.jpg",
+        "username": "huzaofeng",
+        "verified": false
+      },
+      {
+        "id": "1856637230854590464",
+        "name": "逐光atri",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098445292333051905/28YX3agN_normal.jpg",
+        "username": "zhuguangatri",
+        "verified": false
+      },
+      {
+        "id": "1836284868034023424",
+        "name": "Allen",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1836284944944877568/Ztp2Zd8I_normal.jpg",
+        "username": "Allen058804614",
+        "verified": false
+      },
+      {
+        "id": "1822141194404593664",
+        "name": "Yiwei",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2000773346309627909/OVO92sQo_normal.jpg",
+        "username": "Yiwei_growth",
+        "verified": false
+      },
+      {
+        "id": "721751179055599617",
+        "name": "Easy zhuang",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2072717455424991234/nQI554iL_normal.jpg",
+        "username": "EasyZhuang",
+        "verified": false
+      }
+    ]
+  },
+  "meta": {
+    "newest_id": "2130480048079552902",
+    "next_token": "7140dibdnow9c7btwp0gmm93ft2t461i7yot9kuiw7z1x",
+    "oldest_id": "2129424760782405755",
+    "result_count": 25
+  }
+}

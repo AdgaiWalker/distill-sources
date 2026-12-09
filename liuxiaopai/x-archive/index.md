@@ -1,6 +1,6 @@
 # @bourneliu66 X 归档索引
 
-抓取时间：2026-12-05 10:07 北京时间
+抓取时间：2026-12-09 10:10 北京时间
 
 ## 账号
 
@@ -18,7 +18,8 @@
 
 - 使用 Grok Bot 内置 `x` 只读接口：`get_users_by_username`、`get_users_posts`（每页最多 25 条）、`get_posts_by_ids`、`search_posts_all`（含 `from:bourneliu66` 按月翻页，以及 `from:bourneliu66 -is:reply -is:retweet` 原创检索）。未使用浏览器，未发帖、点赞、关注或发私信。
 - 资料页显示帖数为 **500**，本次去重后取回 **470** 条，少 **30** 条。差额主要来自：时间线与按月搜索均未翻完（回复密度高，每页 25 条）、部分早期月份检索为 0 或极少、搜索翻页偶发空页（需改用 end_time 续翻）、转帖与已删除帖。本次优先保证原创帖、X Article 与长帖尽量取全。
-- 已取到的时间范围：2014-10-28 15:28 北京时间 → 2026-11-29 09:53 北京时间。
+- 2026-12-09 增量：用 get_users_posts 加 since_id 补 2026-12-05 归档之后的新帖，新增 1 条（原创 1）。
+- 已取到的时间范围：2014-10-28 15:28 北京时间 → 2026-12-08 15:42 北京时间。
 - 长帖使用 `note_tweet`/`note_post` 全文；X Article 使用 `article.plain_text` 全文。置顶帖接口返回不存在。
 - 速率限制：该只读接口约 30 次/分钟、1000 次/日、每次 25 条。`get_users_posts` 的 `max_results=100` 仍只返回 25 条。同一日另有任务在用同一额度。搜索翻页的 `next_token` 有时会返回空页，需用更早的 `end_time` 才能继续。
 
@@ -75,15 +76,15 @@
 辅料是有方法或观点的回复（reply）和引用（quote），由 agy 按「有没有可执行方法」筛；
 纯寒暄和转帖（retweet）不读。
 
-- 合计：470
-- `original`（独立原创）：301
+- 合计：471
+- `original`（独立原创）：302
 - `article`（X Article）：5
 - `long`（长帖）：34
 - `self-thread`（自回复线程）：21
 - `reply`（回复别人）：53
 - `quote`（引用帖）：55
 - `retweet`（转帖）：1
-- 主料（original + article + long + self-thread）：361
+- 主料（original + article + long + self-thread）：362
 - 辅料候选（reply + quote）：108
 - 蒸馏时默认不读（retweet）：1
 

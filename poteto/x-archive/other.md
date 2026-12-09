@@ -10718,3 +10718,110 @@ We built a custom Project to help you migrate.…
 
 @sundarpichai @antigravity congrats!
 
+## 2026-12-09 03:14 北京时间 · 回复 · 赞 197
+- 链接：https://x.com/poteto/status/2130380605074604506
+- 是否有全文：是（post.text）
+
+@southpolesteve im doing my part
+
+## 2026-12-09 03:39 北京时间 · 回复 · 赞 33
+- 链接：https://x.com/poteto/status/2130386717831999780
+- 是否有全文：是（post.text）
+
+@chrispark @foil @alain @nikitabier congrats! a very important problem to solve
+
+## 2026-12-09 03:42 北京时间 · 回复 · 赞 49
+- 链接：https://x.com/poteto/status/2130387630336667679
+- 是否有全文：是（post.text）
+
+@dedene true
+
+## 2026-12-09 04:09 北京时间 · 回复 · 赞 77
+- 链接：https://x.com/poteto/status/2130394434311254155
+- 是否有全文：是（post.text）
+
+@OfficialLoganK congrats!!
+
+## 2026-12-09 04:32 北京时间 · 回复 · 赞 5
+- 链接：https://x.com/poteto/status/2130400086610063457
+- 是否有全文：是（post.text）
+
+@AnujFulari @southpolesteve imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified
+
+## 2026-12-09 04:47 北京时间 · 回复 · 赞 2643
+- 链接：https://x.com/poteto/status/2130403886582378900
+- 是否有全文：是（post.text）
+
+@luisbarragan guys the next version number after 1.9.0 is 1.10.0
+
+## 2026-12-09 05:05 北京时间 · 回复 · 赞 159
+- 链接：https://x.com/poteto/status/2130408343391076561
+- 是否有全文：是（post.text）
+
+@GergelyOrosz yes, it’s a golden age for software engineering and testing!
+
+## 2026-12-09 05:37 北京时间 · 帖子 · 赞 879
+- 链接：https://x.com/poteto/status/2130416612415328414
+- 是否有全文：是（post.text）
+
+help me name my new programming language
+
+## 2026-12-09 05:48 北京时间 · 回复 · 赞 88
+- 链接：https://x.com/poteto/status/2130419173142712498
+- 是否有全文：是（post.text）
+
+@FP_ASI lol the idea there was distilled poteto = vodka/soju
+
+## 2026-12-09 06:19 北京时间 · 回复 · 赞 14
+- 链接：https://x.com/poteto/status/2130427031381012924
+- 是否有全文：是（post.text）
+
+@Dayhaysoos not bad
+
+## 2026-12-09 06:20 北京时间 · 回复 · 赞 1
+- 链接：https://x.com/poteto/status/2130427201288057124
+- 是否有全文：是（post.text）
+
+@tziporarosie 💀
+
+## 2026-12-09 06:25 北京时间 · 回复 · 赞 20
+- 链接：https://x.com/poteto/status/2130428624067322362
+- 是否有全文：是（post.text）
+
+@DavidKPiano 💀
+
+## 2026-12-09 07:40 北京时间 · 回复 · 赞 4
+- 链接：https://x.com/poteto/status/2130447437747703910
+- 是否有全文：是（post.text）
+
+@infinterenders 🤫
+
+## 2026-12-09 09:04 北京时间 · 回复 · 赞 6
+- 链接：https://x.com/poteto/status/2130468615451455917
+- 是否有全文：是（post.text）
+
+@kepano ooh cute one
+
+## 2026-12-09 09:05 北京时间 · 回复 · 赞 4
+- 链接：https://x.com/poteto/status/2130468737090486703
+- 是否有全文：是（post.text）
+
+@DenisLabelle what the heck
+
+## 2026-12-09 09:15 北京时间 · 回复 · 赞 55
+- 链接：https://x.com/poteto/status/2130471438939521262
+- 是否有全文：是（post.text）
+
+@InterTesla 감자 무시하지 마라 ㅋㅋ
+
+## 2026-12-09 09:23 北京时间 · 回复 · 赞 108
+- 链接：https://x.com/poteto/status/2130473257619149079
+- 是否有全文：是（post.text）
+
+@matanSF @factory but what do @lilpump and @clavicular think about software factories?
+
+## 2026-12-09 09:32 北京时间 · 回复 · 赞 17
+- 链接：https://x.com/poteto/status/2130475562875703367
+- 是否有全文：是（post.text）
+
+@teej_dv https://t.co/ymbohM5juA
